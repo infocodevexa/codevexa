@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CODEVEXA Technologies – Digital Solutions</title>
+  <meta name="description" content="CODEVEXA Technologies – Digital Solutions provides website development, Android and iOS applications, and result-driven digital marketing for growing businesses." />
+  <meta name="theme-color" content="#635BFF" />
+  <link rel="canonical" href="https://novaedge.example.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CODEVEXA Technologies" />
+  <meta property="og:title" content="CODEVEXA Technologies – Digital Solutions" />
+  <meta property="og:description" content="Websites, Android &amp; iOS apps, and digital marketing built by a team that cares about outcomes." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:url" content="https://novaedge.example.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- Site styles -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <link rel="icon" href="assets/images/logo.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "CODEVEXA Technologies",
+    "description": "Digital solutions and IT services agency specialising in website development, Android and iOS app development, and digital marketing.",
+    "url": "https://novaedge.example.com/",
+    "telephone": "+91-98765-43210",
+    "email": "hello@novaedge.example.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4th Floor, Tech Park One",
+      "addressLocality": "Bengaluru",
+      "addressRegion": "Karnataka",
+      "postalCode": "560103",
+      "addressCountry": "IN"
+    },
+    "sameAs": [
+      "https://facebook.com/",
+      "https://instagram.com/",
+      "https://linkedin.com/",
+      "https://youtube.com/"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<!-- ============================ PAGE LOADER ============================ -->
+<div class="loader" id="pageLoader" role="status" aria-live="polite" aria-label="Loading CODEVEXA Technologies">
+  <div class="loader__inner">
+    <div class="loader__logo">
+      <img class="loader__mark" src="assets/images/logo.png" alt="CODEVEXA Technologies logo" />
+      <span class="loader__name">CODE<span class="brand__accent">VEXA</span> Technologies</span>
+    </div>
+    <div class="loader__bar"><span></span></div>
+  </div>
+</div>
+
+<a class="visually-hidden-focusable" href="#main">Skip to main content</a>
+
+<!-- ============================ HEADER ============================ -->
+<header class="site-header" id="siteHeader">
+  <div class="site-header__inner">
+    <a class="brand" href="index.html" aria-label="CODEVEXA Technologies home">
+      <img class="brand__mark" src="assets/images/logo.png" alt="" />
+      <span class="brand__text">
+        <span class="brand__name">CODE<span class="brand__accent">VEXA</span> Technologies</span>
+        <span class="brand__tag">Digital Solutions</span>
+      </span>
+    </a>
+
+    <nav aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li><a href="index.html" data-nav-link>Home</a></li>
+        <li><a href="about.html" data-nav-link>About Us</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="projects.html" data-nav-link>Projects</a></li>
+        <li><a href="index.html#pricing">Pricing</a></li>
+        <li><a href="enquiry.html" data-nav-link>Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <a class="btn btn-primary-cf" href="enquiry.html">
+        <i class="bi bi-send-fill" aria-hidden="true"></i><span>Get Free Quote</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation menu" aria-controls="mobileNav" aria-expanded="false">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile drawer -->
+<div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+<aside class="mobile-nav" id="mobileNav" aria-hidden="true" aria-label="Mobile navigation">
+  <div class="mobile-nav__head">
+    <a class="brand" href="index.html">
+      <img class="brand__mark" src="assets/images/logo.png" alt="" />
+      <span class="brand__text">
+        <span class="brand__name">CODE<span class="brand__accent">VEXA</span> Technologies</span>
+        <span class="brand__tag">Digital Solutions</span>
+      </span>
+    </a>
+    <button class="mobile-nav__close" id="navClose" type="button" aria-label="Close navigation menu">
+      <i class="bi bi-x-lg" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <ul class="mobile-nav__list">
+    <li><a href="index.html" data-nav-link>Home <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+    <li><a href="about.html" data-nav-link>About Us <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+    <li><a href="index.html#services">Services <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+    <li><a href="projects.html" data-nav-link>Projects <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+    <li><a href="index.html#pricing">Pricing <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+    <li><a href="enquiry.html" data-nav-link>Contact <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+  </ul>
+
+  <div class="mobile-nav__foot">
+    <a class="btn btn-primary-cf btn-block-cf" href="enquiry.html">
+      <i class="bi bi-send-fill" aria-hidden="true"></i><span>Get Free Quote</span>
+    </a>
+    <div class="mobile-nav__contact">
+      <a href="tel:+919876543210"><i class="bi bi-telephone-fill" aria-hidden="true"></i> +91 98765 43210</a>
+      <a href="mailto:hello@novaedge.example.com"><i class="bi bi-envelope-fill" aria-hidden="true"></i> hello@novaedge.example.com</a>
+    </div>
+  </div>
+</aside>
+
+<main id="main">
+
+  <!-- ============================ 1. HERO ============================ -->
+  <section class="hero">
+    <span class="blob blob--1" aria-hidden="true"></span>
+    <span class="blob blob--2" aria-hidden="true"></span>
+
+    <div class="container">
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <div class="hero__badge hero-anim hero-anim--1">
+            <span class="hero__badge-pill"><span class="dot" aria-hidden="true"></span> Available for new projects</span>
+            <span>Web · Android · iOS · Marketing</span>
+          </div>
+
+          <h1 class="hero-anim hero-anim--2">
+            Transform Your Ideas Into
+            <span class="gradient-text">Powerful Digital Experiences</span>
+          </h1>
+
+          <p class="hero__desc hero-anim hero-anim--3">
+            We help businesses grow with modern websites, powerful mobile applications,
+            and result-driven digital marketing solutions.
+          </p>
+
+          <div class="hero__cta hero-anim hero-anim--4">
+            <a class="btn btn-primary-cf btn-lg-cf" href="projects.html">
+              <i class="bi bi-collection-fill" aria-hidden="true"></i><span>Explore Our Projects</span>
+            </a>
+            <a class="btn btn-outline-cf btn-lg-cf" href="enquiry.html">
+              <i class="bi bi-chat-dots-fill" aria-hidden="true"></i><span>Get Free Consultation</span>
+            </a>
+          </div>
+
+          <div class="hero__proof hero-anim hero-anim--5">
+            <div class="hero__avatars">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&h=120&q=80" alt="Client portrait" width="42" height="42" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&h=120&q=80" alt="Client portrait" width="42" height="42" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&h=120&q=80" alt="Client portrait" width="42" height="42" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=120&h=120&q=80" alt="Client portrait" width="42" height="42" loading="lazy" />
+            </div>
+            <div class="hero__proof-text">
+              <strong>Trusted by 30+ growing businesses</strong>
+              <span class="hero__stars" aria-label="Rated 5 out of 5">★★★★★</span>
+              <span>4.9 average client rating</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual hero-visual-anim">
+          <span class="hero__glow" aria-hidden="true"></span>
+
+          <figure class="hero__frame m-0">
+            <img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80"
+              alt="Laptop displaying a website analytics dashboard built by CODEVEXA Technologies"
+              width="1000" height="688" fetchpriority="high" />
+          </figure>
+
+          <div class="hero__phone">
+            <img
+              src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=320&h=600&q=80"
+              alt="Mobile application interface displayed on a smartphone"
+              width="320" height="600" loading="lazy" />
+          </div>
+
+          <div class="float-card float-card--a">
+            <i class="bi bi-code-slash" style="color:#635BFF" aria-hidden="true"></i>
+            <span>Clean Code<small>TypeScript · Bootstrap</small></span>
+          </div>
+
+          <div class="float-card float-card--b">
+            <i class="bi bi-phone" style="color:#00C2A8" aria-hidden="true"></i>
+            <span>Mobile First<small>Android &amp; iOS ready</small></span>
+          </div>
+
+          <div class="float-card float-card--c">
+            <i class="bi bi-graph-up-arrow" style="color:#3DDC84" aria-hidden="true"></i>
+            <span>+148% Growth<small>Organic traffic uplift</small></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 2. STATS ============================ -->
+  <section class="stats" aria-label="Company achievements">
+    <div class="container">
+      <div class="stats__panel" data-reveal="up">
+        <div class="stat">
+          <div class="stat__icon"><i class="bi bi-rocket-takeoff-fill" aria-hidden="true"></i></div>
+          <div class="stat__value"><span data-counter="50">0</span><span class="suffix">+</span></div>
+          <div class="stat__label">Projects Delivered</div>
+        </div>
+        <div class="stat">
+          <div class="stat__icon"><i class="bi bi-emoji-smile-fill" aria-hidden="true"></i></div>
+          <div class="stat__value"><span data-counter="30">0</span><span class="suffix">+</span></div>
+          <div class="stat__label">Happy Clients</div>
+        </div>
+        <div class="stat">
+          <div class="stat__icon"><i class="bi bi-award-fill" aria-hidden="true"></i></div>
+          <div class="stat__value"><span data-counter="4">0</span><span class="suffix">+</span></div>
+          <div class="stat__label">Years of Experience</div>
+        </div>
+        <div class="stat">
+          <div class="stat__icon"><i class="bi bi-cpu-fill" aria-hidden="true"></i></div>
+          <div class="stat__value"><span data-counter="10">0</span><span class="suffix">+</span></div>
+          <div class="stat__label">Technologies</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 3. SERVICES ============================ -->
+  <section class="section section--white" id="services">
+    <div class="container">
+      <div class="section-head" data-reveal="up">
+        <span class="eyebrow"><i class="bi bi-grid-1x2-fill" aria-hidden="true"></i> Our Services</span>
+        <h2>Everything You Need To <span class="gradient-text">Launch &amp; Grow</span></h2>
+        <p>From the first line of code to the campaigns that bring customers in — we cover the full digital journey under one roof.</p>
+      </div>
+
+      <div class="services-grid" data-stagger="110">
+
+        <!-- Website Development -->
+        <article class="service-card" data-reveal="up">
+          <div class="service-card__top">
+            <div class="service-card__icon"><i class="bi bi-window-stack" aria-hidden="true"></i></div>
+            <div class="service-card__thumb">
+              <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=300&h=200&q=80" alt="Website design layout on a laptop screen" width="300" height="200" loading="lazy" />
+            </div>
+          </div>
+          <h3>Website Development</h3>
+          <p class="service-card__desc">We build responsive, modern, fast-loading, and SEO-friendly websites that help businesses establish a powerful online presence.</p>
+          <ul class="service-card__features">
+            <li>Business Websites</li>
+            <li>Landing Pages</li>
+            <li>E-commerce Websites</li>
+            <li>Portfolio Websites</li>
+            <li>Custom Web Applications</li>
+          </ul>
+          <div class="service-card__foot">
+            <a class="link-arrow" href="enquiry.html?service=Website%20Development">Learn More <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-outline-cf btn-sm-cf" href="enquiry.html?service=Website%20Development">Get a Quote</a>
+          </div>
+        </article>
+
+        <!-- Android -->
+        <article class="service-card service-card--android" data-reveal="up">
+          <div class="service-card__top">
+            <div class="service-card__icon"><i class="bi bi-android2" aria-hidden="true"></i></div>
+            <div class="service-card__thumb">
+              <img src="https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb?auto=format&fit=crop&w=300&h=200&q=80" alt="Android smartphone showing a mobile application" width="300" height="200" loading="lazy" />
+            </div>
+          </div>
+          <h3>Android App Development</h3>
+          <p class="service-card__desc">Build powerful Android applications with smooth performance, modern interfaces, and business-focused features.</p>
+          <ul class="service-card__features">
+            <li>Android Mobile Applications</li>
+            <li>Business Applications</li>
+            <li>E-commerce Applications</li>
+            <li>API Integration</li>
+            <li>App Maintenance</li>
+          </ul>
+          <div class="service-card__foot">
+            <a class="link-arrow" href="enquiry.html?service=Android%20App%20Development">Learn More <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-outline-cf btn-sm-cf" href="enquiry.html?service=Android%20App%20Development">Get a Quote</a>
+          </div>
+        </article>
+
+        <!-- iOS -->
+        <article class="service-card service-card--ios" data-reveal="up">
+          <div class="service-card__top">
+            <div class="service-card__icon"><i class="bi bi-apple" aria-hidden="true"></i></div>
+            <div class="service-card__thumb">
+              <img src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?auto=format&fit=crop&w=300&h=200&q=80" alt="iPhone displaying an iOS application interface" width="300" height="200" loading="lazy" />
+            </div>
+          </div>
+          <h3>iOS App Development</h3>
+          <p class="service-card__desc">Create elegant and reliable iOS applications designed to deliver excellent experiences on Apple devices.</p>
+          <ul class="service-card__features">
+            <li>iPhone Applications</li>
+            <li>iPad Applications</li>
+            <li>UI/UX Design</li>
+            <li>API Integration</li>
+            <li>App Store Deployment Assistance</li>
+          </ul>
+          <div class="service-card__foot">
+            <a class="link-arrow" href="enquiry.html?service=iOS%20App%20Development">Learn More <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-outline-cf btn-sm-cf" href="enquiry.html?service=iOS%20App%20Development">Get a Quote</a>
+          </div>
+        </article>
+
+        <!-- Digital Marketing -->
+        <article class="service-card service-card--marketing" data-reveal="up">
+          <div class="service-card__top">
+            <div class="service-card__icon"><i class="bi bi-megaphone-fill" aria-hidden="true"></i></div>
+            <div class="service-card__thumb">
+              <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=300&h=200&q=80" alt="Digital marketing performance dashboard on a desk" width="300" height="200" loading="lazy" />
+            </div>
+          </div>
+          <h3>Digital Marketing</h3>
+          <p class="service-card__desc">Grow your business online through effective digital marketing strategies that improve visibility, engagement, and customer acquisition.</p>
+          <ul class="service-card__features">
+            <li>Search Engine Optimization</li>
+            <li>Social Media Marketing</li>
+            <li>Google Ads</li>
+            <li>Content Marketing</li>
+            <li>Brand Promotion</li>
+          </ul>
+          <div class="service-card__foot">
+            <a class="link-arrow" href="enquiry.html?service=Digital%20Marketing">Learn More <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-outline-cf btn-sm-cf" href="enquiry.html?service=Digital%20Marketing">Get a Quote</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 4. WHY CHOOSE US ============================ -->
+  <section class="section section--soft" id="why-us">
+    <div class="container">
+      <div class="why__grid">
+        <div class="why__media" data-reveal="left">
+          <div class="why__media-main">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" alt="CODEVEXA Technologies development team collaborating around a table" width="900" height="990" loading="lazy" />
+          </div>
+          <div class="why__media-badge">
+            <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
+            <div>
+              <strong>98% On-Time</strong>
+              <span>Project delivery rate</span>
+            </div>
+          </div>
+        </div>
+
+        <div data-reveal="right">
+          <span class="eyebrow"><i class="bi bi-stars" aria-hidden="true"></i> Why Choose Us</span>
+          <h2>Your Technology Partner for <span class="gradient-text">Business Growth</span></h2>
+          <p class="lead-text">We are not just a vendor — we work as an extension of your team. Clear communication, honest timelines, and code that is built to last.</p>
+
+          <div class="why__list" data-stagger="80">
+            <div class="why__item">
+              <span class="why__check"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+              <strong>Affordable Development Solutions</strong>
+            </div>
+            <div class="why__item">
+              <span class="why__check"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+              <strong>Modern &amp; Creative Designs</strong>
+            </div>
+            <div class="why__item">
+              <span class="why__check"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+              <strong>Mobile-First Development</strong>
+            </div>
+            <div class="why__item">
+              <span class="why__check"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+              <strong>Quality-Focused Delivery</strong>
+            </div>
+            <div class="why__item">
+              <span class="why__check"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+              <strong>On-Time Project Completion</strong>
+            </div>
+            <div class="why__item">
+              <span class="why__check"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+              <strong>Dedicated Technical Support</strong>
+            </div>
+          </div>
+
+          <div class="d-flex flex-wrap gap-3">
+            <a class="btn btn-primary-cf" href="about.html"><i class="bi bi-info-circle-fill" aria-hidden="true"></i><span>More About Us</span></a>
+            <a class="btn btn-outline-cf" href="enquiry.html"><i class="bi bi-calendar-check-fill" aria-hidden="true"></i><span>Book a Free Call</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 5. FEATURED PROJECTS ============================ -->
+  <section class="section section--white" id="featured-projects">
+    <div class="container">
+      <div class="section-head" data-reveal="up">
+        <span class="eyebrow"><i class="bi bi-collection-fill" aria-hidden="true"></i> Featured Projects</span>
+        <h2>Turning Ideas Into <span class="gradient-text">Digital Success</span></h2>
+        <p>Explore some of our creative digital solutions and development projects.</p>
+      </div>
+
+      <div class="projects-grid" data-stagger="90">
+
+        <article class="project-card" data-reveal="up">
+          <div class="project-card__media">
+            <span class="project-card__cat">Construction Website</span>
+            <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Active construction site featured in the Krishna Developers demo" width="800" height="550" loading="lazy" />
+            <div class="project-card__overlay">
+              <div class="project-card__overlay-actions">
+                <a class="btn btn-light-cf" href="demo-projects/building-construction-website/index.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <h3>Krishna Developers</h3>
+            <p>Residential, institutional and commercial building project showcase.</p>
+            <div class="tags">
+              <span class="tag">Construction</span><span class="tag">Portfolio</span><span class="tag">Contact</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal="up">
+          <div class="project-card__media">
+            <span class="project-card__cat">Travel Booking Website</span>
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="TripVista tropical travel destination" width="800" height="550" loading="lazy" />
+            <div class="project-card__overlay">
+              <div class="project-card__overlay-actions">
+                <a class="btn btn-light-cf" href="demo-projects/tripvista-booking-website/index.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <h3>TripVista</h3>
+            <p>Holiday packages, destinations and custom tour planning.</p>
+            <div class="tags">
+              <span class="tag">Travel</span><span class="tag">Packages</span><span class="tag">Booking</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal="up">
+          <div class="project-card__media">
+            <span class="project-card__cat">Gym &amp; Fitness Website</span>
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="IronForge Fitness gym training space" width="800" height="550" loading="lazy" />
+            <div class="project-card__overlay">
+              <div class="project-card__overlay-actions">
+                <a class="btn btn-light-cf" href="demo-projects/iron-gym-webiste/index.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <h3>IronForge Fitness</h3>
+            <p>Premium gym programs, personal training and membership showcase.</p>
+            <div class="tags">
+              <span class="tag">Fitness</span><span class="tag">Gym</span><span class="tag">Training</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal="up">
+          <div class="project-card__media">
+            <span class="project-card__cat">E-commerce Website</span>
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Shopora online fashion and lifestyle store" width="800" height="550" loading="lazy" />
+            <div class="project-card__overlay">
+              <div class="project-card__overlay-actions">
+                <a class="btn btn-light-cf" href="demo-projects/shopora-ecommerce-website/index.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <h3>Shopora</h3>
+            <p>Premium fashion, electronics, beauty and lifestyle shopping experience.</p>
+            <div class="tags">
+              <span class="tag">E-commerce</span><span class="tag">Bootstrap</span><span class="tag">JavaScript</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal="up">
+          <div class="project-card__media">
+            <span class="project-card__cat">Makeup Studio</span>
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="GlowBy bridal makeup and beauty studio" width="800" height="550" loading="lazy" />
+            <div class="project-card__overlay">
+              <div class="project-card__overlay-actions">
+                <a class="btn btn-light-cf" href="demo-projects/GlowBy-bridal-makeup-website/index.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <h3>GlowBy</h3>
+            <p>Luxury bridal makeup, hairstyling and beauty service portfolio.</p>
+            <div class="tags">
+              <span class="tag">Portfolio</span><span class="tag">Beauty</span><span class="tag">Booking</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal="up">
+          <div class="project-card__media">
+            <span class="project-card__cat">Mobile Repair Website</span>
+            <img src="demo-projects/Fix_It-_Mobile_Service-Website/assets/images/shop_outdoor_font_view.webp" alt="Fix It Mobile Service Center storefront" width="800" height="550" loading="lazy" />
+            <div class="project-card__overlay">
+              <div class="project-card__overlay-actions">
+                <a class="btn btn-light-cf" href="demo-projects/Fix_It-_Mobile_Service-Website/index.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <h3>Fix It Mobile Service</h3>
+            <p>Phone repair, accessories, sales and online service booking.</p>
+            <div class="tags">
+              <span class="tag">Mobile Service</span><span class="tag">Booking</span><span class="tag">Sales</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="text-center mt-5" data-reveal="up">
+        <a class="btn btn-primary-cf btn-lg-cf" href="projects.html">
+          <i class="bi bi-grid-3x3-gap-fill" aria-hidden="true"></i><span>View All Projects</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 6. PROCESS ============================ -->
+  <section class="section section--soft" id="process">
+    <div class="container">
+      <div class="section-head" data-reveal="up">
+        <span class="eyebrow"><i class="bi bi-diagram-3-fill" aria-hidden="true"></i> How We Work</span>
+        <h2>Our Development <span class="gradient-text">Process</span></h2>
+        <p>A transparent five-step workflow that keeps you informed from kick-off to launch — and long after.</p>
+      </div>
+
+      <div class="process">
+        <div class="process__line" aria-hidden="true"><span></span></div>
+
+        <div class="process__step">
+          <div class="process__dot"><i class="bi bi-search" aria-hidden="true"></i><span class="process__num">01</span></div>
+          <div>
+            <h4>Discover</h4>
+            <p>Understand the client's business, requirements, and goals.</p>
+          </div>
+        </div>
+
+        <div class="process__step">
+          <div class="process__dot"><i class="bi bi-pencil-square" aria-hidden="true"></i><span class="process__num">02</span></div>
+          <div>
+            <h4>Plan &amp; Design</h4>
+            <p>Create the project structure, user experience, and visual design.</p>
+          </div>
+        </div>
+
+        <div class="process__step">
+          <div class="process__dot"><i class="bi bi-code-square" aria-hidden="true"></i><span class="process__num">03</span></div>
+          <div>
+            <h4>Develop</h4>
+            <p>Build the website or mobile application using modern technologies.</p>
+          </div>
+        </div>
+
+        <div class="process__step">
+          <div class="process__dot"><i class="bi bi-clipboard2-check" aria-hidden="true"></i><span class="process__num">04</span></div>
+          <div>
+            <h4>Test &amp; Launch</h4>
+            <p>Test functionality, performance, and responsiveness before launch.</p>
+          </div>
+        </div>
+
+        <div class="process__step">
+          <div class="process__dot"><i class="bi bi-life-preserver" aria-hidden="true"></i><span class="process__num">05</span></div>
+          <div>
+            <h4>Support</h4>
+            <p>Provide maintenance, improvements, and technical support.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 7. PRICING ============================ -->
+  <section class="section section--white" id="pricing">
+    <div class="container">
+      <div class="section-head" data-reveal="up">
+        <span class="eyebrow"><i class="bi bi-tags-fill" aria-hidden="true"></i> Pricing Packages</span>
+        <h2>Simple Packages, <span class="gradient-text">Honest Starting Prices</span></h2>
+        <p>Choose the package that fits your project. Every plan includes best-in-class UI/UX design, thoughtful features, and a tailored starting price.</p>
+      </div>
+
+      <div class="pricing-grid" data-stagger="110">
+
+        <!-- Best -->
+        <article class="price-card" data-reveal="up">
+          <div class="price-card__num">Package 01</div>
+          <h3>Best</h3>
+          <p class="price-card__desc">A polished landing page for a product, service, or campaign.</p>
+          <div class="price-card__price">
+            <span class="price-card__from">Starting from</span>
+            <div class="price-card__amount">₹2,000</div>
+          </div>
+          <ul class="price-card__features">
+            <li>Best UI/UX Design</li>
+            <li>Responsive layout for all devices</li>
+            <li>Custom landing page sections</li>
+            <li>Contact and lead enquiry form</li>
+            <li>SEO-friendly setup</li>
+            <li>Social Media Links</li>
+            <li>Launch support</li>
+          </ul>
+          <a class="btn btn-outline-cf btn-block-cf" href="enquiry.html?package=Best" data-package-link="Best">
+            <i class="bi bi-arrow-right-circle" aria-hidden="true"></i><span>Get Started</span>
+          </a>
+        </article>
+
+        <!-- Professional -->
+        <article class="price-card price-card--featured" data-reveal="up">
+          <span class="price-card__ribbon">Recommended</span>
+          <div class="price-card__num">Package 02</div>
+          <h3>Professional</h3>
+          <p class="price-card__desc">E-commerce and business websites with polished customer journeys.</p>
+          <div class="price-card__price">
+            <span class="price-card__from">Starting from</span>
+            <div class="price-card__amount">₹5,000</div>
+          </div>
+          <ul class="price-card__features">
+            <li>Best UI/UX Design</li>
+            <li>E-commerce or business website</li>
+            <li>Product catalogue or service sections</li>
+            <li>Contact &amp; Enquiry Form</li>
+            <li>WhatsApp Integration</li>
+            <li>SEO-friendly setup</li>
+            <li>Social Media Integration</li>
+            <li>Performance Optimization</li>
+            <li>Lifetime Support</li>
+          </ul>
+          <a class="btn btn-primary-cf btn-block-cf" href="enquiry.html?package=Professional" data-package-link="Professional">
+            <i class="bi bi-stars" aria-hidden="true"></i><span>Choose Professional</span>
+          </a>
+        </article>
+
+        <!-- Advanced -->
+        <article class="price-card" data-reveal="up">
+          <div class="price-card__num">Package 03</div>
+          <h3>Advanced</h3>
+          <p class="price-card__desc">Larger applications with a customer website and dashboard in one package.</p>
+          <div class="price-card__price">
+            <span class="price-card__from">Starting from</span>
+            <div class="price-card__amount">₹10,000 <small>onwards</small></div>
+          </div>
+          <ul class="price-card__features">
+            <li>Best UI/UX Design</li>
+            <li>Two websites: customer site and dashboard</li>
+            <li>Advanced application features</li>
+            <li>Dynamic content management</li>
+            <li>API integrations as required</li>
+            <li>SEO-friendly setup</li>
+            <li>Performance Optimization</li>
+            <li>Lifetime Support</li>
+          </ul>
+          <a class="btn btn-outline-cf btn-block-cf" href="enquiry.html?package=Advanced" data-package-link="Advanced">
+            <i class="bi bi-gem" aria-hidden="true"></i><span>Get Advanced Quote</span>
+          </a>
+        </article>
+
+      </div>
+
+      <div class="pricing-note" data-reveal="up">
+        <i class="bi bi-info-circle-fill" aria-hidden="true"></i>
+        <p>
+          <strong>Please note:</strong> Prices are starting estimates. Final pricing depends on your required features,
+          integrations, and project scope. We confirm deliverables and timelines before work begins.
+          <strong>Hosting/server and domain registration charges are separate from package prices. GST is charged separately.</strong>
+        </p>
+      </div>
+
+      <div class="pricing-custom" data-reveal="up">
+        <div class="pricing-custom__text">
+          <h3>Need an Android app, iOS app, or digital marketing?</h3>
+          <p>Mobile applications and marketing retainers are scoped individually. Share your requirements and we will prepare a detailed custom quotation — no obligation.</p>
+        </div>
+        <a class="btn btn-light-cf btn-lg-cf" href="enquiry.html?package=Custom%20Requirement">
+          <i class="bi bi-file-earmark-text-fill" aria-hidden="true"></i><span>Request Custom Quotation</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 8. TECHNOLOGIES ============================ -->
+  <section class="section section--tight section--soft" id="technologies">
+    <div class="container">
+      <div class="section-head" data-reveal="up">
+        <span class="eyebrow"><i class="bi bi-cpu-fill" aria-hidden="true"></i> Technologies We Use</span>
+        <h2>Built With A <span class="gradient-text">Modern Stack</span></h2>
+        <p>Proven tools chosen for performance, maintainability, and long-term support.</p>
+      </div>
+    </div>
+
+    <div class="tech-marquee" data-reveal="fade" aria-label="Technology stack">
+      <div class="tech-marquee__track">
+      <div class="tech-marquee__set">
+        <div class="tech-group">
+          <span class="tech-group__label">Frontend</span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/typescript" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>TypeScript</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/react" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>React</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/nextdotjs" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Next.js</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/angular" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Angular</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/svelte" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Svelte</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/astro" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Astro</span></span>
+        </div>
+        <div class="tech-group">
+          <span class="tech-group__label">Backend</span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/python" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Python</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/nodedotjs" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Node.js</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/rust" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Rust</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/go" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Go</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/fastapi" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>FastAPI</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/nestjs" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>NestJS</span></span>
+        </div>
+        <div class="tech-group">
+          <span class="tech-group__label">Mobile</span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/flutter" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Flutter</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/react" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>React Native</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/kotlin" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Kotlin</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/swift" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Swift</span></span>
+        </div>
+        <div class="tech-group">
+          <span class="tech-group__label">Database</span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/postgresql" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>PostgreSQL</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/mongodb" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>MongoDB</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/redis" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Redis</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/mysql" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>MySQL</span></span>
+        </div>
+        <div class="tech-group">
+          <span class="tech-group__label">AI &amp; ML</span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/pytorch" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>PyTorch</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/tensorflow" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>TensorFlow</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/huggingface" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Hugging Face</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/openai" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>OpenAI</span></span>
+        </div>
+        <div class="tech-group">
+          <span class="tech-group__label">Cloud &amp; DevOps</span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/amazonaws" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>AWS</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/microsoftazure" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Azure</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/docker" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Docker</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/kubernetes" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Kubernetes</span></span>
+        </div>
+      </div>
+      <div class="tech-marquee__set" aria-hidden="true">
+        <div class="tech-group">
+          <span class="tech-group__label">Frontend</span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/typescript" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>TypeScript</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/react" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>React</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/nextdotjs" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Next.js</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/angular" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Angular</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/svelte" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Svelte</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/astro" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Astro</span></span>
+        </div>
+        <div class="tech-group">
+          <span class="tech-group__label">Backend</span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/python" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Python</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/nodedotjs" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Node.js</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/rust" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Rust</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/go" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Go</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/fastapi" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>FastAPI</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/nestjs" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>NestJS</span></span>
+        </div>
+        <div class="tech-group">
+          <span class="tech-group__label">Mobile</span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/flutter" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Flutter</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/react" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>React Native</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/kotlin" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Kotlin</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/swift" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Swift</span></span>
+        </div>
+        <div class="tech-group">
+          <span class="tech-group__label">Database</span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/postgresql" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>PostgreSQL</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/mongodb" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>MongoDB</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/redis" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Redis</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/mysql" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>MySQL</span></span>
+        </div>
+        <div class="tech-group">
+          <span class="tech-group__label">AI &amp; ML</span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/pytorch" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>PyTorch</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/tensorflow" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>TensorFlow</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/huggingface" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Hugging Face</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/openai" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>OpenAI</span></span>
+        </div>
+        <div class="tech-group">
+          <span class="tech-group__label">Cloud &amp; DevOps</span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/amazonaws" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>AWS</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/microsoftazure" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Azure</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/docker" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Docker</span></span>
+          <span class="tech-chip"><img src="https://cdn.simpleicons.org/kubernetes" alt="" aria-hidden="true" loading="lazy" onerror="this.hidden=true" /><span>Kubernetes</span></span>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 9. TESTIMONIALS ============================ -->
+  <section class="section section--white" id="testimonials">
+    <div class="container">
+      <div class="section-head" data-reveal="up">
+        <span class="eyebrow"><i class="bi bi-chat-quote-fill" aria-hidden="true"></i> Client Testimonials</span>
+        <h2>What Our <span class="gradient-text">Clients Say</span></h2>
+        <p>Feedback from the businesses we have partnered with on their digital journey.</p>
+      </div>
+
+      <div class="text-center">
+        <span class="testimonial-note">
+          <i class="bi bi-exclamation-circle-fill" aria-hidden="true"></i>
+          Sample content — demo testimonials for layout preview, not real customer reviews.
+        </span>
+      </div>
+
+      <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="6000" data-bs-touch="true" data-reveal="zoom">
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <div class="row g-4">
+              <div class="col-lg-6">
+                <div class="testimonial-card">
+                  <span class="testimonial-card__quote" aria-hidden="true"><i class="bi bi-quote"></i></span>
+                  <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                  <p class="testimonial-card__text">"Our new store loads in under two seconds and enquiries doubled in the first month. The team explained every decision in plain language — no jargon, no surprises."</p>
+                  <div class="testimonial-card__person">
+                    <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=120&h=120&q=80" alt="Portrait of a sample client" width="52" height="52" loading="lazy" />
+                    <div>
+                      <strong>Sample Client</strong>
+                      <span>Retail Brand · Demo</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="testimonial-card">
+                  <span class="testimonial-card__quote" aria-hidden="true"><i class="bi bi-quote"></i></span>
+                  <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                  <p class="testimonial-card__text">"The Android app they built handles our field staff offline and syncs when they get signal. It has genuinely changed how we run operations."</p>
+                  <div class="testimonial-card__person">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&h=120&q=80" alt="Portrait of a sample client" width="52" height="52" loading="lazy" />
+                    <div>
+                      <strong>Sample Client</strong>
+                      <span>Logistics Company · Demo</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="row g-4">
+              <div class="col-lg-6">
+                <div class="testimonial-card">
+                  <span class="testimonial-card__quote" aria-hidden="true"><i class="bi bi-quote"></i></span>
+                  <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                  <p class="testimonial-card__text">"We came in with a rough idea and left with a complete brand and website. Communication was clear, deadlines were met, and revisions were painless."</p>
+                  <div class="testimonial-card__person">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&h=120&q=80" alt="Portrait of a sample client" width="52" height="52" loading="lazy" />
+                    <div>
+                      <strong>Sample Client</strong>
+                      <span>Beauty Studio · Demo</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="testimonial-card">
+                  <span class="testimonial-card__quote" aria-hidden="true"><i class="bi bi-quote"></i></span>
+                  <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                  <p class="testimonial-card__text">"Their SEO work moved us onto page one for our main service keyword. Reporting was honest — they showed what worked and what didn't."</p>
+                  <div class="testimonial-card__person">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=120&h=120&q=80" alt="Portrait of a sample client" width="52" height="52" loading="lazy" />
+                    <div>
+                      <strong>Sample Client</strong>
+                      <span>Service Business · Demo</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="row g-4">
+              <div class="col-lg-6">
+                <div class="testimonial-card">
+                  <span class="testimonial-card__quote" aria-hidden="true"><i class="bi bi-quote"></i></span>
+                  <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                  <p class="testimonial-card__text">"The iOS app passed review first time. They handled the App Store submission details so we could focus on the business."</p>
+                  <div class="testimonial-card__person">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&h=120&q=80" alt="Portrait of a sample client" width="52" height="52" loading="lazy" />
+                    <div>
+                      <strong>Sample Client</strong>
+                      <span>Wellness App · Demo</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="testimonial-card">
+                  <span class="testimonial-card__quote" aria-hidden="true"><i class="bi bi-quote"></i></span>
+                  <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                  <p class="testimonial-card__text">"Support after launch is what sets them apart. Small fixes are handled quickly, and they proactively flag things before they become problems."</p>
+                  <div class="testimonial-card__person">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&h=120&q=80" alt="Portrait of a sample client" width="52" height="52" loading="lazy" />
+                    <div>
+                      <strong>Sample Client</strong>
+                      <span>Restaurant Group · Demo</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+          <i class="bi bi-chevron-left" aria-hidden="true"></i>
+          <span class="visually-hidden">Previous testimonials</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+          <i class="bi bi-chevron-right" aria-hidden="true"></i>
+          <span class="visually-hidden">Next testimonials</span>
+        </button>
+
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Testimonial slide 1"></button>
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Testimonial slide 2"></button>
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Testimonial slide 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 10. FAQ ============================ -->
+  <section class="section section--soft" id="faq">
+    <div class="container">
+      <div class="section-head" data-reveal="up">
+        <span class="eyebrow"><i class="bi bi-patch-question-fill" aria-hidden="true"></i> FAQ</span>
+        <h2>Frequently Asked <span class="gradient-text">Questions</span></h2>
+        <p>Still unsure about something? Send us a message and we will answer honestly.</p>
+      </div>
+
+      <div class="faq-wrap">
+        <div class="accordion accordion-cf" id="faqAccordion" data-reveal="up">
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                How much does website development cost?
+              </button>
+            </h3>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Packages start from ₹2,000 for landing pages, ₹5,000 for e-commerce and business websites, and ₹10,000 onwards for advanced applications with a customer website and dashboard.
+                These are <strong>starting prices</strong> — the final cost depends on the features, design complexity, and integrations you need.
+                Share your requirements and we will send a written quotation before any work begins.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                Do you provide Android and iOS applications?
+              </button>
+            </h3>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Yes. We build native and cross-platform applications for Android and iOS, including business apps, e-commerce apps, and API-connected
+                products. Mobile app projects are quoted individually based on screens, features, and backend requirements.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                Can I request a custom website design?
+              </button>
+            </h3>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Absolutely. Every project starts with a design conversation. We can work from your brand guidelines, or create a fresh visual direction
+                for you. Custom design is included in the Advanced package and available as an add-on to other packages.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                Will my website work on mobile devices?
+              </button>
+            </h3>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Yes — every site we build is mobile-first and tested across phones, tablets, laptops, and desktops. We check common widths from 320px up to
+                1920px so layouts, text, and buttons stay usable everywhere.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                Do you provide domain and hosting services?
+              </button>
+            </h3>
+            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                We can guide you through buying a domain and choosing hosting, and we will deploy and configure your site for you. Domain and hosting fees are
+                paid directly to the provider and are not included in the development package price.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
+                How long does it take to complete a website?
+              </button>
+            </h3>
+            <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                A landing page typically takes 5–10 working days, a business website 2–3 weeks, and a larger application 3–6 weeks. Timelines depend on how
+                quickly content and feedback are available, and we confirm a schedule in writing before starting.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7" aria-expanded="false" aria-controls="faq7">
+                Do you provide website maintenance?
+              </button>
+            </h3>
+            <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Yes. We offer ongoing maintenance covering updates, backups, security checks, and small content changes. Maintenance is optional and priced
+                separately from the initial build.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq8" aria-expanded="false" aria-controls="faq8">
+                Do you provide digital marketing services?
+              </button>
+            </h3>
+            <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Yes — SEO, social media marketing, Google Ads, content marketing, and brand promotion. Marketing is quoted as a monthly retainer or a
+                project fee depending on the scope you choose.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq9" aria-expanded="false" aria-controls="faq9">
+                Can I request changes after project completion?
+              </button>
+            </h3>
+            <div id="faq9" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Yes. Each package includes a revision window after delivery. After that, changes are handled as small paid tasks or through a maintenance plan —
+                whichever suits you better.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq10" aria-expanded="false" aria-controls="faq10">
+                How can I get a project quotation?
+              </button>
+            </h3>
+            <div id="faq10" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Fill in the enquiry form on our <a href="enquiry.html">contact page</a> with your service, package, budget, and a short description of the
+                project. You can also message us on WhatsApp. We usually respond with a written quotation within one business day.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ 11. FINAL CTA ============================ -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="cta-band" data-reveal="zoom">
+        <div class="cta-band__inner">
+          <span class="eyebrow eyebrow--light"><i class="bi bi-lightning-charge-fill" aria-hidden="true"></i> Let's Talk</span>
+          <h2>Have an Idea? Let's Build Something Amazing!</h2>
+          <p>Let's discuss your business requirements and create a digital solution that helps your business grow.</p>
+          <div class="cta-band__actions">
+            <a class="btn btn-light-cf btn-lg-cf" href="enquiry.html">
+              <i class="bi bi-rocket-takeoff-fill" aria-hidden="true"></i><span>Start Your Project</span>
+            </a>
+            <a class="btn btn-ghost-light btn-lg-cf" href="enquiry.html#contact-details">
+              <i class="bi bi-telephone-fill" aria-hidden="true"></i><span>Contact Us</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================ 12. FOOTER ============================ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+
+      <div class="footer__brand">
+        <a class="brand" href="index.html" aria-label="CODEVEXA Technologies home">
+          <img class="brand__mark" src="assets/images/logo.png" alt="" />
+          <span class="brand__text">
+            <span class="brand__name">CODE<span class="brand__accent">VEXA</span> Technologies</span>
+            <span class="brand__tag">Digital Solutions</span>
+          </span>
+        </a>
+        <p class="footer__about">
+          A digital solutions and IT services agency helping businesses launch fast websites, powerful mobile applications,
+          and marketing campaigns that actually convert.
+        </p>
+        <div class="footer__social">
+          <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="CODEVEXA Technologies on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+          <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="CODEVEXA Technologies on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="CODEVEXA Technologies on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+          <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="CODEVEXA Technologies on YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="footer__title">Quick Links</h4>
+        <ul class="footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="enquiry.html">Enquiry</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer__title">Our Services</h4>
+        <ul class="footer__links">
+          <li><a href="enquiry.html?service=Website%20Development">Website Development</a></li>
+          <li><a href="enquiry.html?service=Android%20App%20Development">Android App Development</a></li>
+          <li><a href="enquiry.html?service=iOS%20App%20Development">iOS App Development</a></li>
+          <li><a href="enquiry.html?service=Digital%20Marketing">Digital Marketing</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer__title">Get In Touch</h4>
+        <ul class="footer__contact">
+          <li>
+            <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+            <div><a href="tel:+919876543210">+91 98765 43210</a></div>
+          </li>
+          <li>
+            <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+            <div><a href="mailto:hello@novaedge.example.com">hello@novaedge.example.com</a></div>
+          </li>
+          <li>
+            <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+            <div>4th Floor, Tech Park One,<br />Bengaluru, Karnataka 560103</div>
+          </li>
+          <li>
+            <i class="bi bi-whatsapp" aria-hidden="true"></i>
+            <div><a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></div>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span data-year>2026</span> CODEVEXA Technologies – Digital Solutions. All rights reserved.</p>
+      <div class="footer__legal">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="mobile-footer-nav" aria-label="Mobile footer navigation">
+  <a href="index.html" data-mobile-footer-link>
+    <i class="bi bi-house" aria-hidden="true"></i><span>Home</span>
+  </a>
+  <a href="index.html#services" data-mobile-footer-link>
+    <i class="bi bi-grid" aria-hidden="true"></i><span>Services</span>
+  </a>
+  <a href="projects.html" data-mobile-footer-link>
+    <i class="bi bi-briefcase" aria-hidden="true"></i><span>Projects</span>
+  </a>
+  <a href="index.html#pricing" data-mobile-footer-link>
+    <i class="bi bi-tag" aria-hidden="true"></i><span>Pricing</span>
+  </a>
+  <a href="enquiry.html" data-mobile-footer-link>
+    <i class="bi bi-chat-dots" aria-hidden="true"></i><span>Contact</span>
+  </a>
+</nav>
+
+<a class="instagram-float" href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit CODEVEXA Technologies on Instagram">
+  <i class="bi bi-instagram" aria-hidden="true"></i>
+</a>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <i class="bi bi-arrow-up" aria-hidden="true"></i>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

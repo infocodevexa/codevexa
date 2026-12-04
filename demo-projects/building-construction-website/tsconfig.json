@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2019",
+    "module": "none",
+    "lib": ["ES2019", "DOM", "DOM.Iterable"],
+    "outFile": "js/main.js",
+    "strict": true,
+    "removeComments": false,
+    "noEmitOnError": false
+  },
+  "include": ["ts/**/*.ts"]
+}

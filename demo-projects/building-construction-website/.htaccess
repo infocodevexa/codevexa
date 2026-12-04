@@ -1,0 +1,14 @@
+RewriteEngine On
+
+# Use the site's branded error page for unknown files and routes.
+ErrorDocument 404 /404.html
+
+# Redirect public .html requests to clean extensionless URLs.
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.html(?:[?\s]) [NC]
+RewriteRule ^(.+)\.html$ $1 [R=301,L,NE]
+
+# Serve the matching .html file for extensionless requests.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]

@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopora — Discover Your Style. Shop Smarter.</title>
+  <meta name="description" content="Shopora is a premium online store for fashion, electronics, accessories, home &amp; living, beauty and footwear. Curated products, free delivery over ₹999 and easy 7-day returns." />
+  <meta name="keywords" content="online shopping, fashion store, electronics, accessories, home decor, beauty, footwear, Shopora" />
+  <meta name="theme-color" content="#faf8f5" />
+  <link rel="canonical" href="https://www.shopora.com/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Shopora" />
+  <meta property="og:title" content="Shopora — Discover Your Style. Shop Smarter." />
+  <meta property="og:description" content="Curated fashion, electronics, beauty and home products. Free delivery over ₹999." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:url" content="https://www.shopora.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2312100e'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='17' font-weight='bold' text-anchor='middle' fill='%23ff5a3c'%3ES%3C/text%3E%3C/svg%3E" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "OnlineStore",
+    "name": "Shopora",
+    "description": "Premium online store for fashion, electronics, accessories, home, beauty and footwear.",
+    "url": "https://www.shopora.com/",
+    "email": "hello@shopora.com",
+    "telephone": "+91-98765-43210"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ================= ANNOUNCEMENT BAR ================= -->
+  <div class="announcement" id="announcementBar">
+    <div class="announcement-track">
+      <span class="announcement-item"><i class="bi bi-truck"></i> Free delivery on orders over <strong>₹999</strong></span>
+      <span class="announcement-item"><i class="bi bi-tag-fill"></i> Seasonal sale — up to <strong>60% off</strong></span>
+      <span class="announcement-item"><i class="bi bi-arrow-repeat"></i> Easy <strong>7-day</strong> returns on everything</span>
+      <span class="announcement-item"><i class="bi bi-shield-check"></i> 100% secure checkout</span>
+      <span class="announcement-item"><i class="bi bi-gift-fill"></i> New customers get <strong>10% off</strong> with code WELCOME10</span>
+      <!-- duplicate for seamless loop -->
+      <span class="announcement-item"><i class="bi bi-truck"></i> Free delivery on orders over <strong>₹999</strong></span>
+      <span class="announcement-item"><i class="bi bi-tag-fill"></i> Seasonal sale — up to <strong>60% off</strong></span>
+      <span class="announcement-item"><i class="bi bi-arrow-repeat"></i> Easy <strong>7-day</strong> returns on everything</span>
+      <span class="announcement-item"><i class="bi bi-shield-check"></i> 100% secure checkout</span>
+      <span class="announcement-item"><i class="bi bi-gift-fill"></i> New customers get <strong>10% off</strong> with code WELCOME10</span>
+    </div>
+    <button class="announcement-close" id="announcementClose" type="button" aria-label="Dismiss announcement">
+      <i class="bi bi-x-lg"></i>
+    </button>
+  </div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Shopora home">
+        <span class="brand-mark"><i class="bi bi-bag-heart-fill"></i></span>
+        <span>
+          <span class="brand-name">Shop<em>ora</em></span>
+          <span class="brand-tag">Curated Living</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="#categories">Categories</a></li>
+          <li><a class="nav-link" href="#trending">Shop</a></li>
+          <li><a class="nav-link" href="#offers">Offers</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="projects.html">Stores</a></li>
+          <li><a class="nav-link" href="enquiry.html">Bulk Orders</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-open-search aria-label="Search products">
+          <i class="bi bi-search"></i>
+        </button>
+        <button class="icon-btn" type="button" id="wishBtn" aria-label="Open wishlist">
+          <i class="bi bi-heart"></i>
+          <span class="icon-badge" id="wishCount">0</span>
+        </button>
+        <button class="icon-btn" type="button" id="cartBtn" aria-label="Open shopping cart">
+          <i class="bi bi-bag"></i>
+          <span class="icon-badge" id="cartCount">0</span>
+        </button>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MOBILE NAV ================= -->
+  <div class="nav-backdrop" aria-hidden="true"></div>
+  <aside class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <div class="mobile-nav-head">
+      <a href="index.html" class="brand">
+        <span class="brand-mark"><i class="bi bi-bag-heart-fill"></i></span>
+        <span>
+          <span class="brand-name">Shop<em>ora</em></span>
+          <span class="brand-tag">Curated Living</span>
+        </span>
+      </a>
+      <button class="mobile-nav-close" type="button" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
+    </div>
+    <ul class="nav-list">
+      <li><a class="nav-link" href="index.html">Home <i class="bi bi-chevron-right"></i></a></li>
+      <li><a class="nav-link" href="#categories">Categories <i class="bi bi-chevron-right"></i></a></li>
+      <li><a class="nav-link" href="#trending">Shop <i class="bi bi-chevron-right"></i></a></li>
+      <li><a class="nav-link" href="#offers">Offers <i class="bi bi-chevron-right"></i></a></li>
+      <li><a class="nav-link" href="about.html">About <i class="bi bi-chevron-right"></i></a></li>
+      <li><a class="nav-link" href="projects.html">Stores <i class="bi bi-chevron-right"></i></a></li>
+      <li><a class="nav-link" href="enquiry.html">Bulk Orders <i class="bi bi-chevron-right"></i></a></li>
+    </ul>
+    <button class="btn btn-ghost btn-block mt-3" type="button" data-open-search>
+      <i class="bi bi-search"></i> Search products
+    </button>
+    <div class="mobile-nav-foot">
+      <p class="mb-2"><i class="bi bi-telephone me-2"></i><a href="tel:+919876543210">+91 98765 43210</a></p>
+      <p class="mb-0"><i class="bi bi-envelope me-2"></i><a href="mailto:hello@shopora.com">hello@shopora.com</a></p>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ================= 1. HERO ================= -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="hero-badge"><i class="bi bi-stars"></i> New season · 2026 edit</span>
+
+            <h1 class="hero-title">
+              <span class="line"><span>Discover Your Style.</span></span>
+              <span class="line"><span>Shop <em>Smarter.</em></span></span>
+            </h1>
+
+            <p class="hero-desc">
+              A carefully curated edit of fashion, electronics, beauty and home — chosen for quality,
+              priced for real life, delivered to your door.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#trending" class="btn btn-accent">Shop Now <i class="bi bi-arrow-right"></i></a>
+              <a href="#categories" class="btn btn-outline-ink">Explore Collections <i class="bi bi-grid"></i></a>
+            </div>
+
+            <div class="hero-trust">
+              <div class="hero-trust-item"><i class="bi bi-truck"></i> <span><strong>Free</strong> delivery over ₹999</span></div>
+              <div class="hero-trust-item"><i class="bi bi-arrow-repeat"></i> <span><strong>7-day</strong> easy returns</span></div>
+              <div class="hero-trust-item"><i class="bi bi-star-fill"></i> <span><strong>4.8/5</strong> from 12,000+ reviews</span></div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-img-main">
+              <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+                   alt="Model wearing a curated seasonal outfit with shopping bags" width="900" height="990" />
+            </div>
+
+            <div class="hero-img-sub">
+              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=85"
+                   alt="Red sneakers from the footwear collection" loading="lazy" width="500" height="500" />
+            </div>
+
+            <div class="hero-float-card">
+              <span class="fc-icon"><i class="bi bi-box-seam-fill"></i></span>
+              <div>
+                <strong>Free shipping</strong>
+                <span>on orders over ₹999</span>
+              </div>
+            </div>
+
+            <div class="hero-float-card hero-float-card--2">
+              <span class="fc-icon"><i class="bi bi-shield-check"></i></span>
+              <div>
+                <strong>Secure checkout</strong>
+                <span>encrypted payments</span>
+              </div>
+            </div>
+
+            <div class="hero-discount">
+              <div>
+                <strong>60%</strong>
+                <span>Off</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Promotional banners -->
+        <div class="promo-strip" data-stagger>
+          <a href="#trending" class="promo-tile">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80"
+                 alt="Fashion collection banner" loading="lazy" width="800" height="300" />
+            <div>
+              <span>Fashion edit</span>
+              <h4>Up to 50% off</h4>
+              <span class="pt-link">Shop fashion <i class="bi bi-arrow-right"></i></span>
+            </div>
+          </a>
+          <a href="#trending" class="promo-tile">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80"
+                 alt="Electronics sale banner" loading="lazy" width="800" height="300" />
+            <div>
+              <span>Tech week</span>
+              <h4>Save up to 40%</h4>
+              <span class="pt-link">Shop electronics <i class="bi bi-arrow-right"></i></span>
+            </div>
+          </a>
+          <a href="#trending" class="promo-tile">
+            <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=800&q=80"
+                 alt="Home and living collection banner" loading="lazy" width="800" height="300" />
+            <div>
+              <span>Home refresh</span>
+              <h4>New arrivals</h4>
+              <span class="pt-link">Shop home <i class="bi bi-arrow-right"></i></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. SHOP BY CATEGORIES ================= -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal="up">
+          <span class="eyebrow eyebrow--center">Shop by category</span>
+          <h2>Find Exactly What You Need</h2>
+          <p class="mt-2">Six curated departments, each stocked with pieces we'd buy ourselves.</p>
+        </div>
+
+        <div class="category-grid" data-stagger>
+          <a href="#trending" class="category-card" data-cat-jump="fashion">
+            <div class="category-thumb">
+              <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=400&q=80"
+                   alt="Fashion category" loading="lazy" width="400" height="400" />
+            </div>
+            <h4>Fashion</h4>
+            <span>6 products</span>
+          </a>
+          <a href="#trending" class="category-card" data-cat-jump="electronics">
+            <div class="category-thumb">
+              <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=400&q=80"
+                   alt="Electronics category" loading="lazy" width="400" height="400" />
+            </div>
+            <h4>Electronics</h4>
+            <span>6 products</span>
+          </a>
+          <a href="#trending" class="category-card" data-cat-jump="accessories">
+            <div class="category-thumb">
+              <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=400&q=80"
+                   alt="Accessories category" loading="lazy" width="400" height="400" />
+            </div>
+            <h4>Accessories</h4>
+            <span>4 products</span>
+          </a>
+          <a href="#trending" class="category-card" data-cat-jump="home">
+            <div class="category-thumb">
+              <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=400&q=80"
+                   alt="Home and living category" loading="lazy" width="400" height="400" />
+            </div>
+            <h4>Home &amp; Living</h4>
+            <span>4 products</span>
+          </a>
+          <a href="#trending" class="category-card" data-cat-jump="beauty">
+            <div class="category-thumb">
+              <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=400&q=80"
+                   alt="Beauty category" loading="lazy" width="400" height="400" />
+            </div>
+            <h4>Beauty</h4>
+            <span>4 products</span>
+          </a>
+          <a href="#trending" class="category-card" data-cat-jump="footwear">
+            <div class="category-thumb">
+              <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=400&q=80"
+                   alt="Footwear category" loading="lazy" width="400" height="400" />
+            </div>
+            <h4>Footwear</h4>
+            <span>4 products</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. FEATURED PRODUCTS ================= -->
+    <section class="section section--tint" id="featured">
+      <div class="container">
+        <div class="section-head-row" data-reveal="up">
+          <div class="section-head">
+            <span class="eyebrow">Featured products</span>
+            <h2>This Week's Picks</h2>
+          </div>
+          <a href="#trending" class="link-arrow">View all products <i class="bi bi-arrow-right"></i></a>
+        </div>
+
+        <div class="product-grid" id="featuredGrid" data-stagger>
+          <!-- rendered by main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. SPECIAL OFFERS ================= -->
+    <section class="section offers" id="offers">
+      <div class="container">
+        <div class="section-head-row" data-reveal="up">
+          <div class="section-head">
+            <span class="eyebrow">Special offers</span>
+            <h2 style="color:#fff">Limited-Time Deals</h2>
+            <p class="mt-2">Campaign pricing ends when the timer does. Demo campaign — no real deadline.</p>
+          </div>
+        </div>
+
+        <div id="offersCarousel" class="carousel slide offer-carousel" data-bs-ride="carousel" data-interval="6000" data-reveal="up">
+          <div class="carousel-inner">
+
+            <div class="carousel-item active">
+              <div class="row g-4">
+                <div class="col-lg-7">
+                  <div class="offer-card offer-card--feature">
+                    <span class="offer-tag"><i class="bi bi-lightning-charge-fill"></i> Flash sale</span>
+                    <h3>Up to 60% Off<br />Season Essentials</h3>
+                    <p>Our biggest markdown of the season across fashion, footwear and accessories.</p>
+
+                    <div class="countdown" data-countdown aria-label="Offer countdown timer">
+                      <div class="countdown-unit"><strong data-cd-days>00</strong><span>Days</span></div>
+                      <div class="countdown-unit"><strong data-cd-hours>00</strong><span>Hours</span></div>
+                      <div class="countdown-unit"><strong data-cd-mins>00</strong><span>Mins</span></div>
+                      <div class="countdown-unit"><strong data-cd-secs>00</strong><span>Secs</span></div>
+                    </div>
+
+                    <div class="mt-4">
+                      <a href="#trending" class="btn btn-accent">Shop the sale <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-5">
+                  <div class="offer-card">
+                    <div class="offer-media">
+                      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"
+                           alt="Footwear on sale" loading="lazy" width="800" height="500" />
+                    </div>
+                    <span class="offer-tag">Footwear</span>
+                    <h3 style="font-size:1.5rem">Buy 2, Get 1 Free</h3>
+                    <p>Mix and match any three pairs from the footwear collection.</p>
+                    <a href="#trending" class="link-arrow" style="color:#fff;border-color:#fff">Shop footwear <i class="bi bi-arrow-right"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row g-4">
+                <div class="col-lg-5">
+                  <div class="offer-card">
+                    <div class="offer-media">
+                      <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80"
+                           alt="Audio products on offer" loading="lazy" width="800" height="500" />
+                    </div>
+                    <span class="offer-tag">Electronics</span>
+                    <h3 style="font-size:1.5rem">Audio Week</h3>
+                    <p>Headphones, earbuds and speakers at their lowest prices this year.</p>
+                    <a href="#trending" class="link-arrow" style="color:#fff;border-color:#fff">Shop audio <i class="bi bi-arrow-right"></i></a>
+                  </div>
+                </div>
+                <div class="col-lg-7">
+                  <div class="offer-card offer-card--feature">
+                    <span class="offer-tag"><i class="bi bi-gift-fill"></i> New customers</span>
+                    <h3>Extra 10% Off<br />Your First Order</h3>
+                    <p>Use code <strong style="color:#fff">WELCOME10</strong> at checkout. Applies on top of sale prices.</p>
+                    <div class="countdown" data-countdown aria-label="Offer countdown timer">
+                      <div class="countdown-unit"><strong data-cd-days>00</strong><span>Days</span></div>
+                      <div class="countdown-unit"><strong data-cd-hours>00</strong><span>Hours</span></div>
+                      <div class="countdown-unit"><strong data-cd-mins>00</strong><span>Mins</span></div>
+                      <div class="countdown-unit"><strong data-cd-secs>00</strong><span>Secs</span></div>
+                    </div>
+                    <div class="mt-4">
+                      <a href="#trending" class="btn btn-accent">Start shopping <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <button class="carousel-control-prev" type="button" data-bs-target="#offersCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous offer</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#offersCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next offer</span>
+          </button>
+
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#offersCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Offer 1"></button>
+            <button type="button" data-bs-target="#offersCarousel" data-bs-slide-to="1" aria-label="Offer 2"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. TRENDING PRODUCTS ================= -->
+    <section class="section" id="trending">
+      <div class="container">
+        <div class="section-head-row" data-reveal="up">
+          <div class="section-head">
+            <span class="eyebrow">Trending now</span>
+            <h2>Most Loved This Month</h2>
+          </div>
+          <div class="d-flex align-items-center gap-2 flex-wrap">
+            <span class="result-count" id="trendingCount">28 products</span>
+            <label class="visually-hidden" for="sortSelect">Sort products</label>
+            <select class="sort-select" id="sortSelect">
+              <option value="popular">Sort: Popularity</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Highest Rated</option>
+              <option value="discount">Biggest Discount</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-bar mb-4" role="group" aria-label="Filter products by category">
+          <button class="filter-chip is-active" type="button" data-category-filter="all" aria-pressed="true">All</button>
+          <button class="filter-chip" type="button" data-category-filter="fashion" aria-pressed="false">Fashion</button>
+          <button class="filter-chip" type="button" data-category-filter="electronics" aria-pressed="false">Electronics</button>
+          <button class="filter-chip" type="button" data-category-filter="accessories" aria-pressed="false">Accessories</button>
+          <button class="filter-chip" type="button" data-category-filter="home" aria-pressed="false">Home &amp; Living</button>
+          <button class="filter-chip" type="button" data-category-filter="beauty" aria-pressed="false">Beauty</button>
+          <button class="filter-chip" type="button" data-category-filter="footwear" aria-pressed="false">Footwear</button>
+        </div>
+
+        <div class="product-grid" id="trendingGrid">
+          <!-- rendered by main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. WHY SHOP WITH US ================= -->
+    <section class="section section--tint" id="why-us">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal="up">
+          <span class="eyebrow eyebrow--center">Why shop with us</span>
+          <h2>Built Around Your Confidence</h2>
+          <p class="mt-2">Four commitments we hold ourselves to on every single order.</p>
+        </div>
+
+        <div class="row g-4" data-stagger>
+          <div class="col-md-6 col-lg-3">
+            <div class="benefit-card">
+              <div class="benefit-icon"><i class="bi bi-shield-lock-fill"></i></div>
+              <h4>Secure Shopping</h4>
+              <p>Encrypted checkout and verified payment partners. Your details never touch our servers.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="benefit-card">
+              <div class="benefit-icon"><i class="bi bi-arrow-repeat"></i></div>
+              <h4>Easy Returns</h4>
+              <p>Changed your mind? Return within 7 days for a full refund — no awkward questions.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="benefit-card">
+              <div class="benefit-icon"><i class="bi bi-patch-check-fill"></i></div>
+              <h4>Quality Products</h4>
+              <p>Every item is checked before it ships. If it doesn't meet our standard, it doesn't go live.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="benefit-card">
+              <div class="benefit-icon"><i class="bi bi-headset"></i></div>
+              <h4>Customer Support</h4>
+              <p>Real humans on chat and email, seven days a week, with same-day replies.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 8. NEW ARRIVALS ================= -->
+    <section class="section" id="new-arrivals">
+      <div class="container">
+        <div class="section-head-row" data-reveal="up">
+          <div class="section-head">
+            <span class="eyebrow">Just landed</span>
+            <h2>New Arrivals</h2>
+          </div>
+          <a href="#trending" class="link-arrow">Shop new in <i class="bi bi-arrow-right"></i></a>
+        </div>
+
+        <div id="newArrivalsCarousel" class="carousel slide carousel-wrap" data-bs-ride="carousel" data-interval="5500" data-reveal="up">
+          <div class="carousel-inner" id="newArrivalsInner">
+            <!-- rendered by main.js -->
+          </div>
+
+          <button class="carousel-control-prev" type="button" data-bs-target="#newArrivalsCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#newArrivalsCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+
+          <div class="carousel-indicators" id="newArrivalsIndicators"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 9. TESTIMONIALS ================= -->
+    <section class="section section--tint" id="testimonials">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal="up">
+          <span class="eyebrow eyebrow--center">Customer stories</span>
+          <h2>What Shoppers Say</h2>
+          <p class="mt-2">
+            <span class="demo-flag"><i class="bi bi-info-circle"></i> Sample testimonials — replace with verified reviews</span>
+          </p>
+        </div>
+
+        <div id="testimonialCarousel" class="carousel slide carousel-wrap" data-bs-ride="carousel" data-interval="6500" data-reveal="up">
+          <div class="carousel-inner">
+
+            <div class="carousel-item active">
+              <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                  <div class="testimonial-card">
+                    <i class="bi bi-quote testimonial-quote"></i>
+                    <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="testimonial-text">"The linen blazer arrived in two days and the fabric is genuinely better than I expected at this price. Packaging was lovely too."</p>
+                    <div class="testimonial-person">
+                      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="Customer portrait" loading="lazy" width="120" height="120" />
+                      <div>
+                        <h5>Aditi Menon</h5>
+                        <span>Verified buyer · Fashion</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                  <div class="testimonial-card">
+                    <i class="bi bi-quote testimonial-quote"></i>
+                    <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="testimonial-text">"Ordered the headphones on a Friday sale. Sound quality is excellent and the return process for my first pair took about four minutes."</p>
+                    <div class="testimonial-person">
+                      <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="Customer portrait" loading="lazy" width="120" height="120" />
+                      <div>
+                        <h5>Rohit Sharma</h5>
+                        <span>Verified buyer · Electronics</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                  <div class="testimonial-card">
+                    <i class="bi bi-quote testimonial-quote"></i>
+                    <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></div>
+                    <p class="testimonial-text">"The ceramic lamp is the nicest thing in my living room. Only note: I wish the shade came in more colours."</p>
+                    <div class="testimonial-person">
+                      <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=120&q=80" alt="Customer portrait" loading="lazy" width="120" height="120" />
+                      <div>
+                        <h5>Sneha Iyer</h5>
+                        <span>Verified buyer · Home</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                  <div class="testimonial-card">
+                    <i class="bi bi-quote testimonial-quote"></i>
+                    <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="testimonial-text">"Sneakers fit true to size and the leather has held up through a whole monsoon. Will buy again."</p>
+                    <div class="testimonial-person">
+                      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="Customer portrait" loading="lazy" width="120" height="120" />
+                      <div>
+                        <h5>Imran Qureshi</h5>
+                        <span>Verified buyer · Footwear</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                  <div class="testimonial-card">
+                    <i class="bi bi-quote testimonial-quote"></i>
+                    <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="testimonial-text">"Support replied within the hour when my delivery was delayed and sent a tracking update without me having to chase it."</p>
+                    <div class="testimonial-person">
+                      <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="Customer portrait" loading="lazy" width="120" height="120" />
+                      <div>
+                        <h5>Meera Joshi</h5>
+                        <span>Verified buyer · Beauty</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                  <div class="testimonial-card">
+                    <i class="bi bi-quote testimonial-quote"></i>
+                    <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i></div>
+                    <p class="testimonial-text">"Good curation — I found three things in ten minutes that I'd been looking for elsewhere for weeks."</p>
+                    <div class="testimonial-person">
+                      <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=120&q=80" alt="Customer portrait" loading="lazy" width="120" height="120" />
+                      <div>
+                        <h5>Dev Patel</h5>
+                        <span>Verified buyer · Accessories</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Testimonials 1"></button>
+            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Testimonials 2"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 10. NEWSLETTER ================= -->
+    <section class="section section--tight" id="newsletter">
+      <div class="container">
+        <div class="newsletter" data-reveal="up">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <span class="eyebrow">Newsletter</span>
+              <h2>Get 10% Off Your First Order</h2>
+              <p>Join the list for early access to sales, new arrivals and the occasional styling note. No spam, unsubscribe anytime.</p>
+            </div>
+            <div class="col-lg-6">
+              <form class="newsletter-form" id="newsletterForm" novalidate>
+                <label class="visually-hidden" for="newsletterEmail">Email address</label>
+                <input type="email" id="newsletterEmail" name="email" placeholder="Enter your email address" autocomplete="email" required />
+                <button class="btn btn-accent" type="submit">Subscribe <i class="bi bi-arrow-right"></i></button>
+              </form>
+              <p class="newsletter-note">
+                <i class="bi bi-info-circle me-1"></i>
+                Demo form — no emails are stored or sent without a backend.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= 11. FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand">
+            <a href="index.html" class="brand">
+              <span class="brand-mark"><i class="bi bi-bag-heart-fill"></i></span>
+              <span>
+                <span class="brand-name">Shop<em>ora</em></span>
+                <span class="brand-tag">Curated Living</span>
+              </span>
+            </a>
+            <p>
+              A curated online store for people who care about quality. Fashion, tech, beauty and home —
+              selected with intent, delivered with care.
+            </p>
+            <div class="footer-social">
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+              <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <h4 class="footer-title">Shop</h4>
+          <ul class="footer-links">
+            <li><a href="#trending">All Products</a></li>
+            <li><a href="#categories">Fashion</a></li>
+            <li><a href="#categories">Electronics</a></li>
+            <li><a href="#categories">Accessories</a></li>
+            <li><a href="#categories">Home &amp; Living</a></li>
+            <li><a href="#categories">Beauty</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="projects.html">Our Stores</a></li>
+            <li><a href="enquiry.html">Bulk Orders</a></li>
+            <li><a href="#offers">Offers</a></li>
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="enquiry.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <h4 class="footer-title">Get In Touch</h4>
+          <ul class="footer-contact">
+            <li><i class="bi bi-geo-alt-fill"></i><span>Shopora Retail, 14 Market Lane, Bandra West, Mumbai 400050</span></li>
+            <li><i class="bi bi-telephone-fill"></i><a href="tel:+919876543210">+91 98765 43210</a></li>
+            <li><i class="bi bi-envelope-fill"></i><a href="mailto:hello@shopora.com">hello@shopora.com</a></li>
+            <li><i class="bi bi-clock-fill"></i><span>Support: Mon–Sat, 9:00 AM – 8:00 PM IST</span></li>
+          </ul>
+          <div class="footer-payments">
+            <span>VISA</span><span>Mastercard</span><span>UPI</span><span>RuPay</span><span>Net Banking</span><span>COD</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; <span id="year">2026</span> Shopora. All rights reserved. Demo store — no real orders are processed.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms &amp; Conditions</a>
+          <a href="#">Shipping Policy</a>
+          <a href="#">Returns</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= CART DRAWER ================= -->
+  <div class="offcanvas offcanvas-end shop-drawer" tabindex="-1" id="cartDrawer" aria-labelledby="cartDrawerTitle">
+    <div class="drawer-head">
+      <h3 id="cartDrawerTitle"><i class="bi bi-bag"></i> Your Cart <span class="drawer-count" id="cartDrawerCount">0</span></h3>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close cart"></button>
+    </div>
+
+    <div class="drawer-body" id="cartItems"></div>
+
+    <div class="drawer-empty" id="cartEmpty">
+      <i class="bi bi-bag"></i>
+      <h5>Your cart is empty</h5>
+      <p>Add something you love and it will show up here.</p>
+      <button class="btn btn-ink" type="button" data-bs-dismiss="offcanvas">Start shopping</button>
+    </div>
+
+    <div class="drawer-foot d-none" id="cartFooter">
+      <div class="free-ship-bar">
+        <p id="freeShipText">Add <strong>₹999</strong> more for free delivery</p>
+        <div class="free-ship-track"><div class="free-ship-fill" id="freeShipFill"></div></div>
+      </div>
+      <div class="summary-row"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div>
+      <div class="summary-row"><span>Delivery</span><strong id="cartShipping">₹0</strong></div>
+      <div class="summary-row summary-row--total"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+      <button class="btn btn-accent btn-block mt-3" type="button" id="checkoutBtn">
+        <i class="bi bi-lock-fill"></i> Proceed to Checkout
+      </button>
+      <p class="mt-2 mb-0" style="font-size:.72rem;color:var(--muted-2);text-align:center">
+        Demo checkout — no payment is taken.
+      </p>
+    </div>
+  </div>
+
+  <!-- ================= WISHLIST DRAWER ================= -->
+  <div class="offcanvas offcanvas-end shop-drawer" tabindex="-1" id="wishDrawer" aria-labelledby="wishDrawerTitle">
+    <div class="drawer-head">
+      <h3 id="wishDrawerTitle"><i class="bi bi-heart"></i> Wishlist <span class="drawer-count" id="wishDrawerCount">0</span></h3>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close wishlist"></button>
+    </div>
+
+    <div class="drawer-body" id="wishItems"></div>
+
+    <div class="drawer-empty" id="wishEmpty">
+      <i class="bi bi-heart"></i>
+      <h5>Nothing saved yet</h5>
+      <p>Tap the heart on any product to keep it here for later.</p>
+      <button class="btn btn-ink" type="button" data-bs-dismiss="offcanvas">Browse products</button>
+    </div>
+  </div>
+
+  <!-- ================= PRODUCT DETAIL MODAL ================= -->
+  <div class="modal fade" id="productModal" tabindex="-1" aria-labelledby="pdTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="pdTitle">Product</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="pd-grid">
+            <div>
+              <div class="pd-media">
+                <img id="pdImage" src="" alt="" width="600" height="690" />
+              </div>
+              <div class="pd-thumbs" id="pdThumbs"></div>
+            </div>
+
+            <div>
+              <div class="pd-cat" id="pdCategory">Category</div>
+              <h3 class="pd-title" id="pdTitleText">Product name</h3>
+
+              <div class="pd-rating">
+                <span class="stars" id="pdStars"></span>
+                <strong id="pdRatingValue">0.0</strong>
+                <span id="pdReviews">(0 reviews)</span>
+              </div>
+
+              <div class="pd-price" id="pdPrice"></div>
+
+              <p class="pd-desc" id="pdDesc"></p>
+
+              <span class="pd-label">Colour</span>
+              <div class="swatches" id="pdSwatches"></div>
+
+              <span class="pd-label">Size</span>
+              <div class="size-options" id="pdSizes"></div>
+
+              <div class="pd-actions">
+                <button class="btn btn-accent" type="button" data-pd-add>
+                  <i class="bi bi-bag-plus"></i> Add to Cart
+                </button>
+                <button class="btn btn-ghost" type="button" data-pd-wish id="pdWish">
+                  <i class="bi bi-heart"></i> Wishlist
+                </button>
+              </div>
+
+              <ul class="pd-meta">
+                <li><i class="bi bi-truck"></i> Free delivery on orders over ₹999</li>
+                <li><i class="bi bi-arrow-repeat"></i> 7-day easy returns</li>
+                <li><i class="bi bi-shield-check"></i> Secure checkout &amp; buyer protection</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= CHECKOUT MODAL ================= -->
+  <div class="modal fade" id="checkoutModal" tabindex="-1" aria-labelledby="checkoutTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="checkoutTitle">Checkout</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <div class="modal-body">
+          <div class="checkout-steps">
+            <div class="step-dot is-active" data-step-dot="1"><span class="dot-num">1</span><span>Delivery</span></div>
+            <div class="step-line"></div>
+            <div class="step-dot" data-step-dot="2"><span class="dot-num">2</span><span>Payment</span></div>
+            <div class="step-line"></div>
+            <div class="step-dot" data-step-dot="3"><span class="dot-num">3</span><span>Done</span></div>
+          </div>
+
+          <!-- STEP 1 -->
+          <div class="checkout-panel is-active" data-checkout-panel="1">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label" for="shipName">Full Name <span class="req">*</span></label>
+                <input type="text" class="form-control" id="shipName" name="name" placeholder="Aarav Sharma" data-ship-required />
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="shipEmail">Email <span class="req">*</span></label>
+                <input type="email" class="form-control" id="shipEmail" name="email" placeholder="you@example.com" data-ship-required />
+                <div class="invalid-feedback">Enter a valid email address.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="shipPhone">Phone <span class="req">*</span></label>
+                <input type="tel" class="form-control" id="shipPhone" name="phone" placeholder="+91 98765 43210" data-ship-required />
+                <div class="invalid-feedback">Enter a valid phone number.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="shipPincode">PIN Code <span class="req">*</span></label>
+                <input type="text" class="form-control" id="shipPincode" name="pincode" placeholder="400050" data-ship-required />
+                <div class="invalid-feedback">Enter a 5–6 digit PIN code.</div>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="shipAddress">Address <span class="req">*</span></label>
+                <input type="text" class="form-control" id="shipAddress" name="address" placeholder="Flat, building, street" data-ship-required />
+                <div class="invalid-feedback">Please enter your address.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="shipCity">City <span class="req">*</span></label>
+                <input type="text" class="form-control" id="shipCity" name="city" placeholder="Mumbai" data-ship-required />
+                <div class="invalid-feedback">Please enter your city.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="shipState">State</label>
+                <select class="form-select" id="shipState" name="state">
+                  <option value="">Select state</option>
+                  <option>Maharashtra</option>
+                  <option>Delhi</option>
+                  <option>Karnataka</option>
+                  <option>Tamil Nadu</option>
+                  <option>Gujarat</option>
+                  <option>West Bengal</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+
+            <p class="demo-note mt-3">
+              <i class="bi bi-info-circle me-1"></i>
+              <strong>Demo checkout:</strong> no order is created, no address is stored and no payment is taken.
+              A production build needs a backend and a payment gateway.
+            </p>
+
+            <div class="d-flex gap-2 mt-3">
+              <button class="btn btn-accent" type="button" id="toPayment">Continue to Payment <i class="bi bi-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- STEP 2 -->
+          <div class="checkout-panel" data-checkout-panel="2">
+            <div class="row g-4">
+              <div class="col-md-7">
+                <span class="pd-label">Payment method</span>
+
+                <div class="pay-option is-selected" data-pay-option>
+                  <i class="bi bi-credit-card-2-front"></i>
+                  <div>
+                    <strong>Card</strong>
+                    <span>Visa, Mastercard, RuPay</span>
+                  </div>
+                </div>
+                <div class="pay-option" data-pay-option>
+                  <i class="bi bi-phone"></i>
+                  <div>
+                    <strong>UPI</strong>
+                    <span>GPay, PhonePe, Paytm</span>
+                  </div>
+                </div>
+                <div class="pay-option" data-pay-option>
+                  <i class="bi bi-bank"></i>
+                  <div>
+                    <strong>Net Banking</strong>
+                    <span>All major banks</span>
+                  </div>
+                </div>
+                <div class="pay-option" data-pay-option>
+                  <i class="bi bi-cash-coin"></i>
+                  <div>
+                    <strong>Cash on Delivery</strong>
+                    <span>Available on orders under ₹10,000</span>
+                  </div>
+                </div>
+
+                <p class="demo-note mt-3">
+                  <i class="bi bi-shield-lock me-1"></i>
+                  Payment fields are intentionally disabled in this demo. A real integration requires
+                  Razorpay, Stripe or a similar gateway with server-side verification.
+                </p>
+              </div>
+
+              <div class="col-md-5">
+                <span class="pd-label">Order summary</span>
+                <div class="order-summary-box" id="checkoutSummary"></div>
+              </div>
+            </div>
+
+            <div class="d-flex gap-2 mt-4 flex-wrap">
+              <button class="btn btn-ghost" type="button" id="backToShipping"><i class="bi bi-arrow-left"></i> Back</button>
+              <button class="btn btn-accent" type="button" id="placeOrder"><i class="bi bi-lock-fill"></i> Place Order</button>
+            </div>
+          </div>
+
+          <!-- STEP 3 -->
+          <div class="checkout-panel" data-checkout-panel="3">
+            <div class="order-success">
+              <div class="success-ring"><i class="bi bi-check-lg"></i></div>
+              <h3>Order Confirmed</h3>
+              <p>Thank you for shopping with Shopora. A confirmation would normally be emailed to you.</p>
+              <div class="order-number" id="orderNumber">SHP-2026-000000</div>
+              <p class="mb-1">Order total: <strong id="orderTotal">₹0</strong></p>
+              <p class="demo-note mt-3" style="text-align:left">
+                <i class="bi bi-exclamation-circle me-1"></i>
+                <strong>This is a demonstration only.</strong> No payment was processed, no order was stored
+                and nothing will be delivered. Real order storage, payment capture and delivery integration
+                all require a backend.
+              </p>
+              <button class="btn btn-ink mt-3" type="button" id="continueShopping">Continue Shopping</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SEARCH OVERLAY ================= -->
+  <div class="search-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Search products">
+    <div class="search-inner">
+      <div class="search-field">
+        <i class="bi bi-search"></i>
+        <label class="visually-hidden" for="searchInput">Search products</label>
+        <input type="search" id="searchInput" placeholder="Search for products, categories…" autocomplete="off" />
+        <button class="search-close" type="button" id="searchClose" aria-label="Close search">
+          <i class="bi bi-x-lg"></i>
+        </button>
+      </div>
+
+      <div class="search-hint">
+        <span>Popular:</span>
+        <button type="button" data-search-term="sneakers">Sneakers</button>
+        <button type="button" data-search-term="headphones">Headphones</button>
+        <button type="button" data-search-term="leather">Leather</button>
+        <button type="button" data-search-term="serum">Serum</button>
+        <button type="button" data-search-term="lamp">Lamp</button>
+      </div>
+
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- ================= TOASTS ================= -->
+  <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

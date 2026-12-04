@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Companies — HireHub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <style>
+    .company-cover { height: 150px; width: 100%; object-fit: cover; border-radius: 12px; }
+    .company-card .company-logo { margin-top: -34px; position: relative; }
+  </style>
+</head>
+<body>
+  <div id="nav"></div>
+  <header class="page-header">
+    <div class="container">
+      <h1 class="fw-bold text-navy">Discover great companies</h1>
+      <p class="text-muted-custom mb-0">Meet employers building the future</p>
+    </div>
+  </header>
+  <main class="py-5 bg-soft">
+    <div class="container"><div class="row g-4" id="list"></div></div>
+  </main>
+  <div id="footer"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    const H = window.HireHub;
+    const companyPhotos = [
+      'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80'
+    ];
+    const listingCompanyDomains = {
+      google: 'google.com',
+      microsoft: 'microsoft.com',
+      infosys: 'infosys.com',
+      tcs: 'tcs.com',
+      wipro: 'wipro.com',
+      zoho: 'zoho.com',
+      accenture: 'accenture.com',
+      amazon: 'amazon.com',
+      freshworks: 'freshworks.com',
+      cognizant: 'cognizant.com'
+    };
+    document.getElementById('nav').innerHTML = H.nav('');
+    document.getElementById('footer').innerHTML = H.footer('');
+    document.getElementById('list').innerHTML = H.demo.companies.map((company, index) => {
+      const domain = listingCompanyDomains[company.id];
+      const logoUrl = `https://www.google.com/s2/favicons?domain=${domain}&sz=128`;
+      return `<div class="col-md-6 col-lg-4">
+        <div class="company-card p-3 h-100">
+          <img class="company-cover mb-2" src="${companyPhotos[index]}" alt="${company.name} workplace" loading="lazy" onerror="this.onerror=null;this.src='assets/images/office.svg'">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <img class="company-logo" src="${logoUrl}" alt="${company.name} logo" loading="lazy" onerror="this.onerror=null;this.src='${company.logo}'">
+            <div><h5 class="fw-bold mb-1">${company.name}</h5><p class="small text-muted-custom mb-0">${company.industry}</p></div>
+          </div>
+          <p class="small">${company.description}</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <span class="small"><i class="bi bi-geo-alt text-primary me-1"></i>${company.location}</span>
+            <span class="badge-soft badge-blue">${company.openings} jobs</span>
+          </div>
+          <a class="btn btn-outline-primary w-100 mt-3" href="company-details.html?id=${company.id}">View company</a>
+        </div>
+      </div>`;
+    }).join('');
+  </script>
+</body>
+</html>

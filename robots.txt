@@ -1,0 +1,13 @@
+# robots.txt — NovaEdge Digital
+# Replace https://novaedge.example.com/ with your production domain before deploying.
+
+User-agent: *
+Allow: /
+
+# Block nothing — this is a public marketing site.
+# If you add an admin area later, disallow it here, e.g.:
+# Disallow: /admin/
+
+# Crawl-delay is intentionally omitted; Cloudflare and Google ignore it.
+
+Sitemap: https://novaedge.example.com/sitemap.xml

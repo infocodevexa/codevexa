@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bulk &amp; Business Enquiry | Shopora</title>
+  <meta name="description" content="Send a business or bulk-order enquiry to Shopora. Tell us your product category, estimated quantity and budget, and our team will respond within one business day." />
+  <meta name="theme-color" content="#faf8f5" />
+  <link rel="canonical" href="https://www.shopora.com/enquiry.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Shopora" />
+  <meta property="og:title" content="Bulk &amp; Business Enquiry | Shopora" />
+  <meta property="og:description" content="Wholesale, corporate gifting and bulk-order enquiries." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:url" content="https://www.shopora.com/enquiry.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2312100e'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='17' font-weight='bold' text-anchor='middle' fill='%23ff5a3c'%3ES%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Shopora home">
+        <span class="brand-mark"><i class="bi bi-bag-heart-fill"></i></span>
+        <span>
+          <span class="brand-name">Shop<em>ora</em></span>
+          <span class="brand-tag">Curated Living</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="index.html#categories">Categories</a></li>
+          <li><a class="nav-link" href="index.html#trending">Shop</a></li>
+          <li><a class="nav-link" href="index.html#offers">Offers</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="projects.html">Stores</a></li>
+          <li><a class="nav-link" href="enquiry.html">Bulk Orders</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-open-search aria-label="Search products"><i class="bi bi-search"></i></button>
+        <button class="icon-btn" type="button" id="wishBtn" aria-label="Open wishlist">
+          <i class="bi bi-heart"></i><span class="icon-badge" id="wishCount">0</span>
+        </button>
+        <button class="icon-btn" type="button" id="cartBtn" aria-label="Open shopping cart">
+          <i class="bi bi-bag"></i><span class="icon-badge" id="cartCount">0</span>
+        </button>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav"><i class="bi bi-list"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-backdrop" aria-hidden="true"></div>
+  <aside class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <div class="mobile-nav-head">
+      <a href="index.html" class="brand">
+        <span class="brand-mark"><i class="bi bi-bag-heart-fill"></i></span>
+        <span>
+          <span class="brand-name">Shop<em>ora</em></span>
+          <span class="brand-tag">Curated Living</span>
+        </span>
+      </a>
+      <button class="mobile-nav-close" type="button" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
+    </div>
+    <ul class="nav-list">
+      <li><a class="nav-link" href="index.html">Home <i class="bi bi-chevron-right"></i></a></li>
+      <li><a class="nav-link" href="index.html#categories">Categories <i class="bi bi-chevron-right"></i></a></li>
+      <li><a class="nav-link" href="index.html#trending">Shop <i class="bi bi-chevron-right"></i></a></li>
+      <li><a class="nav-link" href="index.html#offers">Offers <i class="bi bi-chevron-right"></i></a></li>
+      <li><a class="nav-link" href="about.html">About <i class="bi bi-chevron-right"></i></a></li>
+      <li><a class="nav-link" href="projects.html">Stores <i class="bi bi-chevron-right"></i></a></li>
+      <li><a class="nav-link" href="enquiry.html">Bulk Orders <i class="bi bi-chevron-right"></i></a></li>
+    </ul>
+    <button class="btn btn-ghost btn-block mt-3" type="button" data-open-search><i class="bi bi-search"></i> Search products</button>
+    <div class="mobile-nav-foot">
+      <p class="mb-2"><i class="bi bi-telephone me-2"></i><a href="tel:+919876543210">+91 98765 43210</a></p>
+      <p class="mb-0"><i class="bi bi-envelope me-2"></i><a href="mailto:hello@shopora.com">hello@shopora.com</a></p>
+    </div>
+  </aside>
+
+  <main>
+    <!-- HERO -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span class="sep">/</span><span class="current">Bulk Enquiry</span>
+        </nav>
+        <h1>Business &amp; Bulk<br />Order <span class="text-accent">Enquiry</span></h1>
+        <p class="mt-3">
+          Wholesale pricing, corporate gifting, retail partnerships or a large one-off order —
+          tell us what you need and we'll come back with a quote.
+        </p>
+      </div>
+    </section>
+
+    <!-- ENQUIRY -->
+    <section class="section" id="enquiry">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-start">
+
+          <!-- LEFT: CONTACT -->
+          <div class="col-lg-5">
+            <div class="contact-card" data-reveal="left">
+              <span class="eyebrow">Talk to us</span>
+              <h2 style="font-size:clamp(1.6rem,2.6vw,2.1rem)">Business Enquiries</h2>
+              <p class="mt-2 mb-3" style="font-size:.92rem">
+                Our wholesale team handles bulk orders, corporate accounts and retail partnerships.
+                Typical response time is one business day.
+              </p>
+
+              <div class="contact-item">
+                <span class="ci-icon"><i class="bi bi-building"></i></span>
+                <div>
+                  <h6>Office Address</h6>
+                  <p>Shopora Retail, 14 Market Lane,<br />Bandra West, Mumbai 400050</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="ci-icon"><i class="bi bi-telephone-fill"></i></span>
+                <div>
+                  <h6>Phone</h6>
+                  <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="ci-icon"><i class="bi bi-envelope-fill"></i></span>
+                <div>
+                  <h6>Email</h6>
+                  <p><a href="mailto:hello@shopora.com">hello@shopora.com</a></p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="ci-icon"><i class="bi bi-whatsapp"></i></span>
+                <div>
+                  <h6>WhatsApp</h6>
+                  <p><a href="https://wa.me/919876543210?text=Hi%20Shopora%2C%20I%27d%20like%20to%20discuss%20a%20bulk%20order." target="_blank" rel="noopener noreferrer">Message the wholesale team</a></p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="ci-icon"><i class="bi bi-clock-fill"></i></span>
+                <div>
+                  <h6>Office Hours</h6>
+                  <ul class="hours-list mt-1">
+                    <li><span>Monday – Friday</span><strong>9:00 AM – 8:00 PM</strong></li>
+                    <li><span>Saturday</span><strong>10:00 AM – 6:00 PM</strong></li>
+                    <li><span>Sunday</span><strong>Closed</strong></li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="demo-note mt-3">
+                <i class="bi bi-info-circle me-1"></i>
+                Minimum order quantity for wholesale pricing is <strong>50 units</strong> per style.
+                Sample content — confirm your own terms before publishing.
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: FORM -->
+          <div class="col-lg-7">
+            <div class="form-card" data-reveal="right">
+              <span class="eyebrow">Enquiry form</span>
+              <h2 style="font-size:clamp(1.6rem,2.6vw,2.1rem)">Tell Us About Your Order</h2>
+              <p class="mt-2 mb-4" style="font-size:.92rem">
+                Fields marked <span class="text-accent">*</span> are required. The more detail you give,
+                the faster we can quote.
+              </p>
+
+              <div class="form-alert form-alert--success" id="formSuccess" role="status" aria-live="polite"></div>
+              <div class="form-alert form-alert--error" id="formError" role="alert" aria-live="assertive"></div>
+
+              <form id="enquiryForm" novalidate>
+                <div class="row g-3">
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="fullName">Name <span class="req">*</span></label>
+                    <input type="text" class="form-control" id="fullName" name="fullName"
+                           placeholder="e.g. Aarav Sharma" autocomplete="name" required />
+                    <div class="invalid-feedback">Please enter your name.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="email">Email <span class="req">*</span></label>
+                    <input type="email" class="form-control" id="email" name="email"
+                           placeholder="you@company.com" autocomplete="email" required />
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="mobile">Mobile <span class="req">*</span></label>
+                    <input type="tel" class="form-control" id="mobile" name="mobile"
+                           placeholder="+91 98765 43210" autocomplete="tel" required />
+                    <div class="invalid-feedback">Please enter a valid mobile number.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="company">Company Name <span class="req">*</span></label>
+                    <input type="text" class="form-control" id="company" name="company"
+                           placeholder="Your business name" autocomplete="organization" required />
+                    <div class="invalid-feedback">Please enter your company name.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="productCategory">Product Category <span class="req">*</span></label>
+                    <select class="form-select" id="productCategory" name="productCategory" required>
+                      <option value="">Select a category…</option>
+                      <option value="Fashion">Fashion</option>
+                      <option value="Electronics">Electronics</option>
+                      <option value="Accessories">Accessories</option>
+                      <option value="Home &amp; Living">Home &amp; Living</option>
+                      <option value="Beauty">Beauty</option>
+                      <option value="Footwear">Footwear</option>
+                      <option value="Mixed / Multiple">Mixed / Multiple categories</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a product category.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="quantity">Estimated Quantity <span class="req">*</span></label>
+                    <input type="number" class="form-control" id="quantity" name="quantity"
+                           placeholder="e.g. 250" min="1" step="1" required />
+                    <div class="invalid-feedback">Enter a quantity of 1 or more.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="budget">Budget <span class="req">*</span></label>
+                    <select class="form-select" id="budget" name="budget" required>
+                      <option value="">Select a budget range…</option>
+                      <option value="Under ₹25,000">Under ₹25,000</option>
+                      <option value="₹25,000 – ₹1,00,000">₹25,000 – ₹1,00,000</option>
+                      <option value="₹1,00,000 – ₹5,00,000">₹1,00,000 – ₹5,00,000</option>
+                      <option value="₹5,00,000 – ₹20,00,000">₹5,00,000 – ₹20,00,000</option>
+                      <option value="Above ₹20,00,000">Above ₹20,00,000</option>
+                      <option value="Not decided yet">Not decided yet</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a budget range.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="timeline">Required By</label>
+                    <input type="date" class="form-control" id="timeline" name="timeline" />
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label" for="message">Message <span class="req">*</span></label>
+                    <textarea class="form-control" id="message" name="message" rows="5" required
+                              placeholder="Tell us about the products, sizes, colours, delivery location and anything else we should know…"></textarea>
+                    <div class="invalid-feedback">Please add a short message about your requirement.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="consent" name="consent" />
+                      <label class="form-check-label" for="consent">
+                        I agree to be contacted about this enquiry and accept the
+                        <a href="#">Privacy Policy</a>. <span class="req text-accent">*</span>
+                      </label>
+                      <div class="invalid-feedback">Please accept before submitting.</div>
+                    </div>
+                  </div>
+
+                  <div class="col-12 d-flex flex-wrap gap-2 mt-2">
+                    <button type="submit" class="btn btn-accent" id="submitBtn">
+                      <i class="bi bi-send-fill"></i> Submit Enquiry
+                    </button>
+                    <button type="reset" class="btn btn-ghost">
+                      <i class="bi bi-arrow-counterclockwise"></i> Clear Form
+                    </button>
+                  </div>
+                </div>
+
+                <p class="demo-note mt-3">
+                  <i class="bi bi-shield-lock me-1"></i>
+                  <strong>How this form works:</strong> validation runs entirely in your browser.
+                  No backend is connected by default, so submissions are <em>not</em> stored or sent —
+                  the form runs in demo mode and logs the payload to the browser console. Connect an
+                  endpoint in <code>assets/ts/main.ts</code> to receive real enquiries. See
+                  <code>README.md</code>.
+                </p>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT HAPPENS NEXT -->
+    <section class="section section--tint section--tight">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal="up">
+          <span class="eyebrow eyebrow--center">What happens next</span>
+          <h2>From Enquiry To Delivery</h2>
+        </div>
+        <div class="row g-4" data-stagger>
+          <div class="col-md-6 col-lg-3">
+            <div class="benefit-card">
+              <div class="benefit-icon"><i class="bi bi-chat-dots-fill"></i></div>
+              <h4>1. We Reply</h4>
+              <p>Within one business day with clarifying questions and an indicative price band.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="benefit-card">
+              <div class="benefit-icon"><i class="bi bi-file-earmark-text-fill"></i></div>
+              <h4>2. Formal Quote</h4>
+              <p>A written quote with unit pricing, MOQ, lead time and delivery terms.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="benefit-card">
+              <div class="benefit-icon"><i class="bi bi-box-seam-fill"></i></div>
+              <h4>3. Sampling</h4>
+              <p>We ship sample units so you can approve quality before committing.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="benefit-card">
+              <div class="benefit-icon"><i class="bi bi-truck"></i></div>
+              <h4>4. Production &amp; Delivery</h4>
+              <p>Scheduled production with tracking updates through to final delivery.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand">
+            <a href="index.html" class="brand">
+              <span class="brand-mark"><i class="bi bi-bag-heart-fill"></i></span>
+              <span>
+                <span class="brand-name">Shop<em>ora</em></span>
+                <span class="brand-tag">Curated Living</span>
+              </span>
+            </a>
+            <p>A curated online store for people who care about quality. Fashion, tech, beauty and home — selected with intent, delivered with care.</p>
+            <div class="footer-social">
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+              <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6 col-6">
+          <h4 class="footer-title">Shop</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#trending">All Products</a></li>
+            <li><a href="index.html#categories">Fashion</a></li>
+            <li><a href="index.html#categories">Electronics</a></li>
+            <li><a href="index.html#categories">Accessories</a></li>
+            <li><a href="index.html#categories">Home &amp; Living</a></li>
+            <li><a href="index.html#categories">Beauty</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6 col-6">
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="projects.html">Our Stores</a></li>
+            <li><a href="enquiry.html">Bulk Orders</a></li>
+            <li><a href="index.html#offers">Offers</a></li>
+            <li><a href="about.html#service">Support</a></li>
+            <li><a href="enquiry.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <h4 class="footer-title">Get In Touch</h4>
+          <ul class="footer-contact">
+            <li><i class="bi bi-geo-alt-fill"></i><span>Shopora Retail, 14 Market Lane, Bandra West, Mumbai 400050</span></li>
+            <li><i class="bi bi-telephone-fill"></i><a href="tel:+919876543210">+91 98765 43210</a></li>
+            <li><i class="bi bi-envelope-fill"></i><a href="mailto:hello@shopora.com">hello@shopora.com</a></li>
+            <li><i class="bi bi-clock-fill"></i><span>Support: Mon–Sat, 9:00 AM – 8:00 PM IST</span></li>
+          </ul>
+          <div class="footer-payments">
+            <span>VISA</span><span>Mastercard</span><span>UPI</span><span>RuPay</span><span>Net Banking</span><span>COD</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; <span id="year">2026</span> Shopora. All rights reserved. Demo store — no real orders are processed.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a><a href="#">Terms &amp; Conditions</a><a href="#">Shipping Policy</a><a href="#">Returns</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="offcanvas offcanvas-end shop-drawer" tabindex="-1" id="cartDrawer" aria-labelledby="cartDrawerTitle">
+    <div class="drawer-head">
+      <h3 id="cartDrawerTitle"><i class="bi bi-bag"></i> Your Cart <span class="drawer-count" id="cartDrawerCount">0</span></h3>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close cart"></button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-empty" id="cartEmpty">
+      <i class="bi bi-bag"></i>
+      <h5>Your cart is empty</h5>
+      <p>Add something you love and it will show up here.</p>
+      <button class="btn btn-ink" type="button" data-bs-dismiss="offcanvas">Start shopping</button>
+    </div>
+    <div class="drawer-foot d-none" id="cartFooter">
+      <div class="free-ship-bar">
+        <p id="freeShipText">Add <strong>₹999</strong> more for free delivery</p>
+        <div class="free-ship-track"><div class="free-ship-fill" id="freeShipFill"></div></div>
+      </div>
+      <div class="summary-row"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div>
+      <div class="summary-row"><span>Delivery</span><strong id="cartShipping">₹0</strong></div>
+      <div class="summary-row summary-row--total"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+      <button class="btn btn-accent btn-block mt-3" type="button" id="checkoutBtn"><i class="bi bi-lock-fill"></i> Proceed to Checkout</button>
+      <p class="mt-2 mb-0" style="font-size:.72rem;color:var(--muted-2);text-align:center">Demo checkout — no payment is taken.</p>
+    </div>
+  </div>
+
+  <!-- WISHLIST DRAWER -->
+  <div class="offcanvas offcanvas-end shop-drawer" tabindex="-1" id="wishDrawer" aria-labelledby="wishDrawerTitle">
+    <div class="drawer-head">
+      <h3 id="wishDrawerTitle"><i class="bi bi-heart"></i> Wishlist <span class="drawer-count" id="wishDrawerCount">0</span></h3>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close wishlist"></button>
+    </div>
+    <div class="drawer-body" id="wishItems"></div>
+    <div class="drawer-empty" id="wishEmpty">
+      <i class="bi bi-heart"></i>
+      <h5>Nothing saved yet</h5>
+      <p>Tap the heart on any product to keep it here for later.</p>
+      <button class="btn btn-ink" type="button" data-bs-dismiss="offcanvas">Browse products</button>
+    </div>
+  </div>
+
+  <!-- PRODUCT MODAL -->
+  <div class="modal fade" id="productModal" tabindex="-1" aria-labelledby="pdTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="pdTitle">Product</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="pd-grid">
+            <div>
+              <div class="pd-media"><img id="pdImage" src="" alt="" width="600" height="690" /></div>
+              <div class="pd-thumbs" id="pdThumbs"></div>
+            </div>
+            <div>
+              <div class="pd-cat" id="pdCategory">Category</div>
+              <h3 class="pd-title" id="pdTitleText">Product name</h3>
+              <div class="pd-rating">
+                <span class="stars" id="pdStars"></span>
+                <strong id="pdRatingValue">0.0</strong>
+                <span id="pdReviews">(0 reviews)</span>
+              </div>
+              <div class="pd-price" id="pdPrice"></div>
+              <p class="pd-desc" id="pdDesc"></p>
+              <span class="pd-label">Colour</span>
+              <div class="swatches" id="pdSwatches"></div>
+              <span class="pd-label">Size</span>
+              <div class="size-options" id="pdSizes"></div>
+              <div class="pd-actions">
+                <button class="btn btn-accent" type="button" data-pd-add><i class="bi bi-bag-plus"></i> Add to Cart</button>
+                <button class="btn btn-ghost" type="button" data-pd-wish id="pdWish"><i class="bi bi-heart"></i> Wishlist</button>
+              </div>
+              <ul class="pd-meta">
+                <li><i class="bi bi-truck"></i> Free delivery on orders over ₹999</li>
+                <li><i class="bi bi-arrow-repeat"></i> 7-day easy returns</li>
+                <li><i class="bi bi-shield-check"></i> Secure checkout &amp; buyer protection</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHECKOUT MODAL -->
+  <div class="modal fade" id="checkoutModal" tabindex="-1" aria-labelledby="checkoutTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="checkoutTitle">Checkout</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="checkout-steps">
+            <div class="step-dot is-active" data-step-dot="1"><span class="dot-num">1</span><span>Delivery</span></div>
+            <div class="step-line"></div>
+            <div class="step-dot" data-step-dot="2"><span class="dot-num">2</span><span>Payment</span></div>
+            <div class="step-line"></div>
+            <div class="step-dot" data-step-dot="3"><span class="dot-num">3</span><span>Done</span></div>
+          </div>
+
+          <div class="checkout-panel is-active" data-checkout-panel="1">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label" for="shipName">Full Name <span class="req">*</span></label>
+                <input type="text" class="form-control" id="shipName" name="name" placeholder="Aarav Sharma" data-ship-required />
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="shipEmail">Email <span class="req">*</span></label>
+                <input type="email" class="form-control" id="shipEmail" name="email" placeholder="you@example.com" data-ship-required />
+                <div class="invalid-feedback">Enter a valid email address.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="shipPhone">Phone <span class="req">*</span></label>
+                <input type="tel" class="form-control" id="shipPhone" name="phone" placeholder="+91 98765 43210" data-ship-required />
+                <div class="invalid-feedback">Enter a valid phone number.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="shipPincode">PIN Code <span class="req">*</span></label>
+                <input type="text" class="form-control" id="shipPincode" name="pincode" placeholder="400050" data-ship-required />
+                <div class="invalid-feedback">Enter a 5–6 digit PIN code.</div>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="shipAddress">Address <span class="req">*</span></label>
+                <input type="text" class="form-control" id="shipAddress" name="address" placeholder="Flat, building, street" data-ship-required />
+                <div class="invalid-feedback">Please enter your address.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="shipCity">City <span class="req">*</span></label>
+                <input type="text" class="form-control" id="shipCity" name="city" placeholder="Mumbai" data-ship-required />
+                <div class="invalid-feedback">Please enter your city.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="shipState">State</label>
+                <select class="form-select" id="shipState" name="state">
+                  <option value="">Select state</option>
+                  <option>Maharashtra</option><option>Delhi</option><option>Karnataka</option>
+                  <option>Tamil Nadu</option><option>Gujarat</option><option>West Bengal</option><option>Other</option>
+                </select>
+              </div>
+            </div>
+            <p class="demo-note mt-3">
+              <i class="bi bi-info-circle me-1"></i>
+              <strong>Demo checkout:</strong> no order is created and no payment is taken.
+            </p>
+            <div class="d-flex gap-2 mt-3">
+              <button class="btn btn-accent" type="button" id="toPayment">Continue to Payment <i class="bi bi-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <div class="checkout-panel" data-checkout-panel="2">
+            <div class="row g-4">
+              <div class="col-md-7">
+                <span class="pd-label">Payment method</span>
+                <div class="pay-option is-selected" data-pay-option>
+                  <i class="bi bi-credit-card-2-front"></i>
+                  <div><strong>Card</strong><span>Visa, Mastercard, RuPay</span></div>
+                </div>
+                <div class="pay-option" data-pay-option>
+                  <i class="bi bi-phone"></i>
+                  <div><strong>UPI</strong><span>GPay, PhonePe, Paytm</span></div>
+                </div>
+                <div class="pay-option" data-pay-option>
+                  <i class="bi bi-bank"></i>
+                  <div><strong>Net Banking</strong><span>All major banks</span></div>
+                </div>
+                <div class="pay-option" data-pay-option>
+                  <i class="bi bi-cash-coin"></i>
+                  <div><strong>Cash on Delivery</strong><span>Available on orders under ₹10,000</span></div>
+                </div>
+              </div>
+              <div class="col-md-5">
+                <span class="pd-label">Order summary</span>
+                <div class="order-summary-box" id="checkoutSummary"></div>
+              </div>
+            </div>
+            <div class="d-flex gap-2 mt-4 flex-wrap">
+              <button class="btn btn-ghost" type="button" id="backToShipping"><i class="bi bi-arrow-left"></i> Back</button>
+              <button class="btn btn-accent" type="button" id="placeOrder"><i class="bi bi-lock-fill"></i> Place Order</button>
+            </div>
+          </div>
+
+          <div class="checkout-panel" data-checkout-panel="3">
+            <div class="order-success">
+              <div class="success-ring"><i class="bi bi-check-lg"></i></div>
+              <h3>Order Confirmed</h3>
+              <p>Thank you for shopping with Shopora.</p>
+              <div class="order-number" id="orderNumber">SHP-2026-000000</div>
+              <p class="mb-1">Order total: <strong id="orderTotal">₹0</strong></p>
+              <p class="demo-note mt-3" style="text-align:left">
+                <i class="bi bi-exclamation-circle me-1"></i>
+                <strong>Demonstration only.</strong> No payment was processed and no order was stored.
+              </p>
+              <button class="btn btn-ink mt-3" type="button" id="continueShopping">Continue Shopping</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEARCH OVERLAY -->
+  <div class="search-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Search products">
+    <div class="search-inner">
+      <div class="search-field">
+        <i class="bi bi-search"></i>
+        <label class="visually-hidden" for="searchInput">Search products</label>
+        <input type="search" id="searchInput" placeholder="Search for products, categories…" autocomplete="off" />
+        <button class="search-close" type="button" id="searchClose" aria-label="Close search"><i class="bi bi-x-lg"></i></button>
+      </div>
+      <div class="search-hint">
+        <span>Popular:</span>
+        <button type="button" data-search-term="sneakers">Sneakers</button>
+        <button type="button" data-search-term="headphones">Headphones</button>
+        <button type="button" data-search-term="leather">Leather</button>
+        <button type="button" data-search-term="serum">Serum</button>
+        <button type="button" data-search-term="lamp">Lamp</button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

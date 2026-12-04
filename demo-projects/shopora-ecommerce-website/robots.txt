@@ -1,0 +1,8 @@
+# robots.txt — Shopora
+# Replace the domain below with your real domain before publishing.
+
+User-agent: *
+Allow: /
+Disallow: /assets/ts/
+
+Sitemap: https://www.shopora.com/sitemap.xml

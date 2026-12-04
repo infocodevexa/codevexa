@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Our Gallery | Krishna Developers and Promoters</title>
+  <meta name="description" content="Browse residential, commercial and institutional project gallery images from Krishna Developers and Promoters." />
+  <meta name="theme-color" content="#183B56" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" /><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" /><link rel="stylesheet" href="css/styles.css?v=20261130-27" />
+  <script src="js/page-loader.js"></script>
+</head>
+<body class="inner-page">
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <header class="site-header" id="siteHeader"><div class="container"><nav class="navbar navbar-expand-lg navbar-light p-0" aria-label="Main navigation">
+    <a class="navbar-brand brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M6 42V20L24 6l18 14v22M18 42V30h12v12M24 6v8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg></span><span class="brand-text"><span class="brand-name">Krishna Developers</span><span class="brand-subname">and Promoters</span><span class="brand-tagline">Building Trust. Creating Landmarks.</span></span></a>
+    <button class="navbar-toggler nav-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav"><button class="mobile-menu-close" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-label="Close navigation"><i class="bi bi-x-lg" aria-hidden="true"></i></button><ul class="navbar-nav ms-auto nav-links"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li><li class="nav-item"><a class="nav-link" href="services.html">Services</a></li><li class="nav-item"><a class="nav-link active" href="projects.html" aria-current="page">Our Projects</a></li><li class="nav-item"><a class="nav-link" href="why-us.html">Why Choose Us</a></li><li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li></ul><a href="contact.html#contact-form" class="btn btn-brand nav-cta ms-lg-4">Get a Quote <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
+  </nav></div></header>
+  <main>
+    <section class="inner-hero gallery-hero" style="--page-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=80')"><div class="container"><p class="eyebrow"><span class="eyebrow-line"></span>Our Gallery</p><h1>Spaces made<br /><span class="accent-serif">to inspire.</span></h1><p>Explore a visual preview of residential, commercial and institutional work.</p></div></section>
+    <div class="container gallery-breadcrumb-wrap"><nav aria-label="Breadcrumb"><ol class="blog-breadcrumb"><li><a href="index.html">Home</a></li><li><a href="projects.html">Projects</a></li><li aria-current="page">Gallery</li></ol></nav></div>
+    <section class="section gallery-page-section"><div class="container">
+      <div class="page-intro" data-reveal><p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span>Project Gallery<span class="eyebrow-line"></span></p><h2 class="section-title">Explore the portfolio.</h2><p>Gallery photos and project statuses are sample placeholders. Replace them with verified, approved project images and details before launch.</p></div>
+      <div class="gallery-tabs" role="tablist" aria-label="Gallery media type">
+        <button class="gallery-tab is-active" id="photosTab" type="button" role="tab" aria-selected="true" aria-controls="photosPanel" tabindex="0">Photos</button>
+        <button class="gallery-tab" id="videosTab" type="button" role="tab" aria-selected="false" aria-controls="videosPanel" tabindex="-1">Videos</button>
+      </div>
+      <div id="photosPanel" role="tabpanel" aria-labelledby="photosTab">
+      <div class="gallery-filter-list" role="group" aria-label="Filter project gallery">
+        <button class="filter-btn is-active" type="button" data-gallery-filter="all" aria-pressed="true">All Projects</button>
+        <button class="filter-btn" type="button" data-gallery-filter="residential" aria-pressed="false">Residential</button>
+        <button class="filter-btn" type="button" data-gallery-filter="commercial" aria-pressed="false">Commercial</button>
+        <button class="filter-btn" type="button" data-gallery-filter="institutional" aria-pressed="false">Institutional</button>
+        <button class="filter-btn" type="button" data-gallery-filter="ongoing" aria-pressed="false">Ongoing Projects</button>
+        <button class="filter-btn" type="button" data-gallery-filter="completed" aria-pressed="false">Completed Projects</button>
+      </div>
+      <p class="gallery-result-count" id="galleryResultCount" aria-live="polite"></p>
+      <div class="project-gallery-grid" id="galleryGrid" aria-live="polite"></div>
+      <div class="gallery-load-more-wrap"><button class="btn btn-outline-brand" id="galleryLoadMore" type="button">Load More <i class="bi bi-arrow-down" aria-hidden="true"></i></button></div>
+      </div>
+      <div id="videosPanel" class="gallery-videos-panel" role="tabpanel" aria-labelledby="videosTab" hidden>
+        <p class="gallery-video-notice"><i class="bi bi-info-circle" aria-hidden="true"></i> Video previews are sample placeholders. Add approved project videos and captions before publishing.</p>
+        <div class="gallery-video-grid">
+          <article class="gallery-video-card"><div class="gallery-video-poster"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=80" alt="" loading="lazy" /><span class="gallery-video-play" aria-hidden="true"><i class="bi bi-play-fill"></i></span><span class="gallery-video-label">Sample video placeholder</span></div><div class="gallery-video-caption"><span class="gallery-card-category">Residential</span><h3>Home Build Walkthrough</h3><p>Replace with an approved residential project video.</p></div></article>
+          <article class="gallery-video-card"><div class="gallery-video-poster"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80" alt="" loading="lazy" /><span class="gallery-video-play" aria-hidden="true"><i class="bi bi-play-fill"></i></span><span class="gallery-video-label">Sample video placeholder</span></div><div class="gallery-video-caption"><span class="gallery-card-category">Commercial</span><h3>Project Progress Update</h3><p>Replace with an approved site progress video.</p></div></article>
+          <article class="gallery-video-card"><div class="gallery-video-poster"><img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1000&q=80" alt="" loading="lazy" /><span class="gallery-video-play" aria-hidden="true"><i class="bi bi-play-fill"></i></span><span class="gallery-video-label">Sample video placeholder</span></div><div class="gallery-video-caption"><span class="gallery-card-category">Institutional</span><h3>Design &amp; Delivery Story</h3><p>Replace with an approved project or client video.</p></div></article>
+        </div>
+      </div>
+    </div></section>
+    <section class="section section-ivory"><div class="container text-center" data-reveal><p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span>Have a Project in Mind?<span class="eyebrow-line"></span></p><h2 class="section-title">Let’s build something meaningful.</h2><p class="section-subtitle mb-4">Tell us about your site, goals and project requirements.</p><a href="contact.html#contact-form" class="btn btn-brand btn-lg">Get a Quote <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></div></section>
+  </main>
+  <div class="gallery-lightbox lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Gallery image preview" aria-hidden="true" hidden>
+    <button class="lightbox-close" id="galleryLightboxClose" type="button" aria-label="Close image preview"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+    <button class="lightbox-nav lightbox-prev" id="galleryLightboxPrev" type="button" aria-label="Previous image"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+    <figure class="lightbox-figure"><img id="galleryLightboxImage" src="" alt="" /><figcaption id="galleryLightboxCaption"></figcaption></figure>
+    <button class="lightbox-nav lightbox-next" id="galleryLightboxNext" type="button" aria-label="Next image"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+  </div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 footer-top footer-top-home">
+
+        <div class="col-lg-4">
+          <a class="brand brand-footer" href="index.html">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 48 48" role="img" focusable="false">
+                <path d="M6 42V20L24 6l18 14v22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                <path d="M18 42V30h12v12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                <path d="M24 6v8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">Krishna Developers and Promoters</span>
+              <span class="brand-tagline">Building Trust. Creating Landmarks.</span>
+            </span>
+          </a>
+          <p class="footer-text">
+            Quality building and construction solutions across residential, institutional and
+            commercial projects.
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="why-us.html">Why Choose Us</a></li>
+            <li><a href="projects.html">Our Projects</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Residential Construction</a></li>
+            <li><a href="services.html">Institutional Projects</a></li>
+            <li><a href="services.html">Commercial Construction</a></li>
+            <li><a href="services.html">Architectural Design</a></li>
+            <li><a href="projects.html">Project Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="footer-title">Contact</h4>
+          <ul class="footer-contact">
+            <li><i class="bi bi-telephone" aria-hidden="true"></i> <a href="tel:+916369155688">+91 63691 55688</a></li>
+            <li><i class="bi bi-envelope" aria-hidden="true"></i> <a href="mailto:connectkrishnadevelopers@gmail.com">connectkrishnadevelopers@gmail.com</a></li>
+            <li><i class="bi bi-geo-alt" aria-hidden="true"></i> 109 KS Complex, 2nd Floor, Dharapuram Road, Tiruppur</li>
+            <li><i class="bi bi-clock" aria-hidden="true"></i> Mon – Sat, 9:00 AM – 6:00 PM</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> Krishna Developers and Promoters. All rights reserved.</p>
+        <p class="footer-legal">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <span aria-hidden="true">•</span>
+          <a href="terms.html">Terms &amp; Conditions</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+  <nav class="mobile-bottom-nav" aria-label="Mobile quick navigation"><a class="mobile-bottom-link" href="index.html"><i class="bi bi-house-door" aria-hidden="true"></i><span>Home</span></a><a class="mobile-bottom-link" href="about.html"><i class="bi bi-building" aria-hidden="true"></i><span>About</span></a><a class="mobile-bottom-link" href="services.html"><i class="bi bi-grid" aria-hidden="true"></i><span>Services</span></a><a class="mobile-bottom-link is-active" href="projects.html" aria-current="page"><i class="bi bi-image-fill" aria-hidden="true"></i><span>Projects</span></a><a class="mobile-bottom-link" href="contact.html"><i class="bi bi-chat-dots" aria-hidden="true"></i><span>Contact</span></a></nav>
+  <a class="whatsapp-float" href="https://wa.me/916369155688?text=Hello%20Krishna%20Developers%20and%20Promoters%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a><button class="back-to-top" id="backToTop" type="button" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script><script src="js/project-data.js" defer></script><script src="js/gallery-page.js" defer></script><script src="js/main.js" defer></script>
+</body>
+</html>
