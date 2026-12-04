@@ -147,16 +147,17 @@ function initMobileNav(): void {
    -------------------------------------------------------------------------- */
 function initActiveNav(): void {
   const update = (): void => {
-    const path = window.location.pathname.split("/").pop() || "index.html";
-    const hash = window.location.hash;
+    const normalizePath = (path: string): string => path.replace(/\/+$/, "") || "/";
+    const currentPath = normalizePath(window.location.pathname);
+    const currentHash = window.location.hash;
     qsa<HTMLAnchorElement>("[data-nav-link], [data-mobile-footer-link]").forEach((link) => {
       link.classList.remove("is-active");
       link.removeAttribute("aria-current");
 
-      const [hrefPath, hrefHash] = (link.getAttribute("href") || "").split("#");
-      if (hrefPath === path && (hrefHash ? `#${hrefHash}` === hash : !hash)) {
+      const target = new URL(link.href, document.baseURI);
+      if (normalizePath(target.pathname) === currentPath && (target.hash ? target.hash === currentHash : !currentHash)) {
         link.classList.add("is-active");
-        link.setAttribute("aria-current", hrefHash ? "location" : "page");
+        link.setAttribute("aria-current", target.hash ? "location" : "page");
       }
     });
   };
@@ -683,7 +684,7 @@ function initPricingLinks(): void {
     const base = link.getAttribute("href") || "enquiry.html";
     const url = new URL(base, window.location.href);
     url.searchParams.set("package", pkg);
-    link.href = url.pathname.split("/").pop() + url.search;
+    link.href = url.pathname + url.search + url.hash;
   });
 }
 

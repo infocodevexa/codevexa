@@ -8,15 +8,13 @@ Built with **HTML5, CSS3, Bootstrap 5, and TypeScript** — no React, Vue, Angul
 
 ## 1. Quick start
 
-No build step is required. The compiled JavaScript is already included.
+No frontend build step is required; the compiled JavaScript is included. GitHub Pages uses Jekyll to render the clean routes and the repository `baseurl`.
 
-```bash
-# from the project root
-python3 -m http.server 8080
-# then open http://localhost:8080
-```
+For a local preview with the same routes, install Jekyll and run `jekyll serve` from the project root. Opening the source HTML files directly does not render their Jekyll front matter.
 
-Or simply open `index.html` in a browser. (A local server is recommended so that relative asset paths and query strings behave exactly as they will in production.)
+### GitHub Pages and clean URLs
+
+The site uses Jekyll permalinks so pages are published without `.html`, for example `/codevexa/about/` and `/codevexa/projects/`. In the repository, open **Settings → Pages** and publish from the `main` branch and `/` folder. The repository prefix and Pages hostname are set in `_config.yml`; update them if you use a custom domain.
 
 ### Rebuilding the TypeScript
 

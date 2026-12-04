@@ -118,18 +118,19 @@ function initMobileNav() {
 /* 4. Active nav link ------------------------------------------------------ */
 function initActiveNav() {
   var update = function () {
-    var path = window.location.pathname.split("/").pop() || "index.html";
-    var hash = window.location.hash;
+    var normalizePath = function (path) {
+      return path.replace(/\/+$/, "") || "/";
+    };
+    var currentPath = normalizePath(window.location.pathname);
+    var currentHash = window.location.hash;
     qsa("[data-nav-link], [data-mobile-footer-link]").forEach(function (link) {
       link.classList.remove("is-active");
       link.removeAttribute("aria-current");
 
-      var parts = (link.getAttribute("href") || "").split("#");
-      var hrefPath = parts[0];
-      var hrefHash = parts[1];
-      if (hrefPath === path && (hrefHash ? "#" + hrefHash === hash : !hash)) {
+      var target = new URL(link.href, document.baseURI);
+      if (normalizePath(target.pathname) === currentPath && (target.hash ? target.hash === currentHash : !currentHash)) {
         link.classList.add("is-active");
-        link.setAttribute("aria-current", hrefHash ? "location" : "page");
+        link.setAttribute("aria-current", target.hash ? "location" : "page");
       }
     });
   };
@@ -606,7 +607,7 @@ function initPricingLinks() {
     var base = link.getAttribute("href") || "enquiry.html";
     var url = new URL(base, window.location.href);
     url.searchParams.set("package", pkg);
-    link.href = url.pathname.split("/").pop() + url.search;
+    link.href = url.pathname + url.search + url.hash;
   });
 }
 

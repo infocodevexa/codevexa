@@ -1,48 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   sitemap.xml — CODEVEXA Technologies
-  Replace https://novaedge.example.com/ with your production domain before deploying,
-  and update <lastmod> whenever a page changes.
+  Update <lastmod> whenever a page changes.
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
-    <loc>https://novaedge.example.com/</loc>
+    <loc>https://arun12334.github.io/codevexa/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://novaedge.example.com/about.html</loc>
+    <loc>https://arun12334.github.io/codevexa/about/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://novaedge.example.com/projects.html</loc>
+    <loc>https://arun12334.github.io/codevexa/projects/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://novaedge.example.com/enquiry.html</loc>
+    <loc>https://arun12334.github.io/codevexa/enquiry/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://novaedge.example.com/privacy.html</loc>
+    <loc>https://arun12334.github.io/codevexa/privacy/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
 
   <url>
-    <loc>https://novaedge.example.com/terms.html</loc>
+    <loc>https://arun12334.github.io/codevexa/terms/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>

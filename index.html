@@ -1,12 +1,16 @@
+---
+permalink: /
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <base href="{{ site.baseurl }}/" />
   <title>CODEVEXA Technologies – Digital Solutions</title>
   <meta name="description" content="CODEVEXA Technologies – Digital Solutions provides website development, Android and iOS applications, and result-driven digital marketing for growing businesses." />
   <meta name="theme-color" content="#635BFF" />
-  <link rel="canonical" href="https://novaedge.example.com/" />
+  <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}/" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -14,7 +18,7 @@
   <meta property="og:title" content="CODEVEXA Technologies – Digital Solutions" />
   <meta property="og:description" content="Websites, Android &amp; iOS apps, and digital marketing built by a team that cares about outcomes." />
   <meta property="og:image" content="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" />
-  <meta property="og:url" content="https://novaedge.example.com/" />
+  <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}/" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <!-- Fonts -->
@@ -37,7 +41,7 @@
     "@type": "ProfessionalService",
     "name": "CODEVEXA Technologies",
     "description": "Digital solutions and IT services agency specialising in website development, Android and iOS app development, and digital marketing.",
-    "url": "https://novaedge.example.com/",
+    "url": "{{ site.url }}{{ site.baseurl }}/",
     "telephone": "+91-98765-43210",
     "email": "hello@novaedge.example.com",
     "address": {
@@ -70,12 +74,12 @@
   </div>
 </div>
 
-<a class="visually-hidden-focusable" href="#main">Skip to main content</a>
+<a class="visually-hidden-focusable" href="{{ site.baseurl }}{{ page.url }}#main">Skip to main content</a>
 
 <!-- ============================ HEADER ============================ -->
 <header class="site-header" id="siteHeader">
   <div class="site-header__inner">
-    <a class="brand" href="index.html" aria-label="CODEVEXA Technologies home">
+    <a class="brand" href="{{ site.baseurl }}/" aria-label="CODEVEXA Technologies home">
       <img class="brand__mark" src="assets/images/logo.png" alt="" />
       <span class="brand__text">
         <span class="brand__name">CODE<span class="brand__accent">VEXA</span> Technologies</span>
@@ -85,17 +89,17 @@
 
     <nav aria-label="Primary navigation">
       <ul class="nav-list">
-        <li><a href="index.html" data-nav-link>Home</a></li>
-        <li><a href="about.html" data-nav-link>About Us</a></li>
-        <li><a href="index.html#services">Services</a></li>
-        <li><a href="projects.html" data-nav-link>Projects</a></li>
-        <li><a href="index.html#pricing">Pricing</a></li>
-        <li><a href="enquiry.html" data-nav-link>Contact</a></li>
+        <li><a href="{{ site.baseurl }}/" data-nav-link>Home</a></li>
+        <li><a href="{{ site.baseurl }}/about/" data-nav-link>About Us</a></li>
+        <li><a href="{{ site.baseurl }}/#services">Services</a></li>
+        <li><a href="{{ site.baseurl }}/projects/" data-nav-link>Projects</a></li>
+        <li><a href="{{ site.baseurl }}/#pricing">Pricing</a></li>
+        <li><a href="{{ site.baseurl }}/enquiry/" data-nav-link>Contact</a></li>
       </ul>
     </nav>
 
     <div class="header__actions">
-      <a class="btn btn-primary-cf" href="enquiry.html">
+      <a class="btn btn-primary-cf" href="{{ site.baseurl }}/enquiry/">
         <i class="bi bi-send-fill" aria-hidden="true"></i><span>Get Free Quote</span>
       </a>
       <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation menu" aria-controls="mobileNav" aria-expanded="false">
@@ -109,7 +113,7 @@
 <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
 <aside class="mobile-nav" id="mobileNav" aria-hidden="true" aria-label="Mobile navigation">
   <div class="mobile-nav__head">
-    <a class="brand" href="index.html">
+    <a class="brand" href="{{ site.baseurl }}/">
       <img class="brand__mark" src="assets/images/logo.png" alt="" />
       <span class="brand__text">
         <span class="brand__name">CODE<span class="brand__accent">VEXA</span> Technologies</span>
@@ -122,16 +126,16 @@
   </div>
 
   <ul class="mobile-nav__list">
-    <li><a href="index.html" data-nav-link>Home <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
-    <li><a href="about.html" data-nav-link>About Us <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
-    <li><a href="index.html#services">Services <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
-    <li><a href="projects.html" data-nav-link>Projects <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
-    <li><a href="index.html#pricing">Pricing <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
-    <li><a href="enquiry.html" data-nav-link>Contact <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+    <li><a href="{{ site.baseurl }}/" data-nav-link>Home <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+    <li><a href="{{ site.baseurl }}/about/" data-nav-link>About Us <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+    <li><a href="{{ site.baseurl }}/#services">Services <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+    <li><a href="{{ site.baseurl }}/projects/" data-nav-link>Projects <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+    <li><a href="{{ site.baseurl }}/#pricing">Pricing <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+    <li><a href="{{ site.baseurl }}/enquiry/" data-nav-link>Contact <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
   </ul>
 
   <div class="mobile-nav__foot">
-    <a class="btn btn-primary-cf btn-block-cf" href="enquiry.html">
+    <a class="btn btn-primary-cf btn-block-cf" href="{{ site.baseurl }}/enquiry/">
       <i class="bi bi-send-fill" aria-hidden="true"></i><span>Get Free Quote</span>
     </a>
     <div class="mobile-nav__contact">
@@ -167,10 +171,10 @@
           </p>
 
           <div class="hero__cta hero-anim hero-anim--4">
-            <a class="btn btn-primary-cf btn-lg-cf" href="projects.html">
+            <a class="btn btn-primary-cf btn-lg-cf" href="{{ site.baseurl }}/projects/">
               <i class="bi bi-collection-fill" aria-hidden="true"></i><span>Explore Our Projects</span>
             </a>
-            <a class="btn btn-outline-cf btn-lg-cf" href="enquiry.html">
+            <a class="btn btn-outline-cf btn-lg-cf" href="{{ site.baseurl }}/enquiry/">
               <i class="bi bi-chat-dots-fill" aria-hidden="true"></i><span>Get Free Consultation</span>
             </a>
           </div>
@@ -283,8 +287,8 @@
             <li>Custom Web Applications</li>
           </ul>
           <div class="service-card__foot">
-            <a class="link-arrow" href="enquiry.html?service=Website%20Development">Learn More <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
-            <a class="btn btn-outline-cf btn-sm-cf" href="enquiry.html?service=Website%20Development">Get a Quote</a>
+            <a class="link-arrow" href="{{ site.baseurl }}/enquiry/?service=Website%20Development">Learn More <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-outline-cf btn-sm-cf" href="{{ site.baseurl }}/enquiry/?service=Website%20Development">Get a Quote</a>
           </div>
         </article>
 
@@ -306,8 +310,8 @@
             <li>App Maintenance</li>
           </ul>
           <div class="service-card__foot">
-            <a class="link-arrow" href="enquiry.html?service=Android%20App%20Development">Learn More <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
-            <a class="btn btn-outline-cf btn-sm-cf" href="enquiry.html?service=Android%20App%20Development">Get a Quote</a>
+            <a class="link-arrow" href="{{ site.baseurl }}/enquiry/?service=Android%20App%20Development">Learn More <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-outline-cf btn-sm-cf" href="{{ site.baseurl }}/enquiry/?service=Android%20App%20Development">Get a Quote</a>
           </div>
         </article>
 
@@ -329,8 +333,8 @@
             <li>App Store Deployment Assistance</li>
           </ul>
           <div class="service-card__foot">
-            <a class="link-arrow" href="enquiry.html?service=iOS%20App%20Development">Learn More <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
-            <a class="btn btn-outline-cf btn-sm-cf" href="enquiry.html?service=iOS%20App%20Development">Get a Quote</a>
+            <a class="link-arrow" href="{{ site.baseurl }}/enquiry/?service=iOS%20App%20Development">Learn More <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-outline-cf btn-sm-cf" href="{{ site.baseurl }}/enquiry/?service=iOS%20App%20Development">Get a Quote</a>
           </div>
         </article>
 
@@ -352,8 +356,8 @@
             <li>Brand Promotion</li>
           </ul>
           <div class="service-card__foot">
-            <a class="link-arrow" href="enquiry.html?service=Digital%20Marketing">Learn More <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
-            <a class="btn btn-outline-cf btn-sm-cf" href="enquiry.html?service=Digital%20Marketing">Get a Quote</a>
+            <a class="link-arrow" href="{{ site.baseurl }}/enquiry/?service=Digital%20Marketing">Learn More <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-outline-cf btn-sm-cf" href="{{ site.baseurl }}/enquiry/?service=Digital%20Marketing">Get a Quote</a>
           </div>
         </article>
 
@@ -411,8 +415,8 @@
           </div>
 
           <div class="d-flex flex-wrap gap-3">
-            <a class="btn btn-primary-cf" href="about.html"><i class="bi bi-info-circle-fill" aria-hidden="true"></i><span>More About Us</span></a>
-            <a class="btn btn-outline-cf" href="enquiry.html"><i class="bi bi-calendar-check-fill" aria-hidden="true"></i><span>Book a Free Call</span></a>
+            <a class="btn btn-primary-cf" href="{{ site.baseurl }}/about/"><i class="bi bi-info-circle-fill" aria-hidden="true"></i><span>More About Us</span></a>
+            <a class="btn btn-outline-cf" href="{{ site.baseurl }}/enquiry/"><i class="bi bi-calendar-check-fill" aria-hidden="true"></i><span>Book a Free Call</span></a>
           </div>
         </div>
       </div>
@@ -436,7 +440,7 @@
             <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Active construction site featured in the Krishna Developers demo" width="800" height="550" loading="lazy" />
             <div class="project-card__overlay">
               <div class="project-card__overlay-actions">
-                <a class="btn btn-light-cf" href="demo-projects/building-construction-website/index.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
+                <a class="btn btn-light-cf" href="{{ site.baseurl }}/demo-projects/building-construction-website/" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
               </div>
             </div>
           </div>
@@ -455,7 +459,7 @@
             <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="TripVista tropical travel destination" width="800" height="550" loading="lazy" />
             <div class="project-card__overlay">
               <div class="project-card__overlay-actions">
-                <a class="btn btn-light-cf" href="demo-projects/tripvista-booking-website/index.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
+                <a class="btn btn-light-cf" href="{{ site.baseurl }}/demo-projects/tripvista-booking-website/" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
               </div>
             </div>
           </div>
@@ -474,7 +478,7 @@
             <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="IronForge Fitness gym training space" width="800" height="550" loading="lazy" />
             <div class="project-card__overlay">
               <div class="project-card__overlay-actions">
-                <a class="btn btn-light-cf" href="demo-projects/iron-gym-webiste/index.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
+                <a class="btn btn-light-cf" href="{{ site.baseurl }}/demo-projects/iron-gym-webiste/" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
               </div>
             </div>
           </div>
@@ -493,7 +497,7 @@
             <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Shopora online fashion and lifestyle store" width="800" height="550" loading="lazy" />
             <div class="project-card__overlay">
               <div class="project-card__overlay-actions">
-                <a class="btn btn-light-cf" href="demo-projects/shopora-ecommerce-website/index.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
+                <a class="btn btn-light-cf" href="{{ site.baseurl }}/demo-projects/shopora-ecommerce-website/" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
               </div>
             </div>
           </div>
@@ -512,7 +516,7 @@
             <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="GlowBy bridal makeup and beauty studio" width="800" height="550" loading="lazy" />
             <div class="project-card__overlay">
               <div class="project-card__overlay-actions">
-                <a class="btn btn-light-cf" href="demo-projects/GlowBy-bridal-makeup-website/index.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
+                <a class="btn btn-light-cf" href="{{ site.baseurl }}/demo-projects/GlowBy-bridal-makeup-website/" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
               </div>
             </div>
           </div>
@@ -531,7 +535,7 @@
             <img src="demo-projects/Fix_It-_Mobile_Service-Website/assets/images/shop_outdoor_font_view.webp" alt="Fix It Mobile Service Center storefront" width="800" height="550" loading="lazy" />
             <div class="project-card__overlay">
               <div class="project-card__overlay-actions">
-                <a class="btn btn-light-cf" href="demo-projects/Fix_It-_Mobile_Service-Website/index.html" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
+                <a class="btn btn-light-cf" href="{{ site.baseurl }}/demo-projects/Fix_It-_Mobile_Service-Website/" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
               </div>
             </div>
           </div>
@@ -547,7 +551,7 @@
       </div>
 
       <div class="text-center mt-5" data-reveal="up">
-        <a class="btn btn-primary-cf btn-lg-cf" href="projects.html">
+        <a class="btn btn-primary-cf btn-lg-cf" href="{{ site.baseurl }}/projects/">
           <i class="bi bi-grid-3x3-gap-fill" aria-hidden="true"></i><span>View All Projects</span>
         </a>
       </div>
@@ -638,7 +642,7 @@
             <li>Social Media Links</li>
             <li>Launch support</li>
           </ul>
-          <a class="btn btn-outline-cf btn-block-cf" href="enquiry.html?package=Best" data-package-link="Best">
+          <a class="btn btn-outline-cf btn-block-cf" href="{{ site.baseurl }}/enquiry/?package=Best" data-package-link="Best">
             <i class="bi bi-arrow-right-circle" aria-hidden="true"></i><span>Get Started</span>
           </a>
         </article>
@@ -664,7 +668,7 @@
             <li>Performance Optimization</li>
             <li>Lifetime Support</li>
           </ul>
-          <a class="btn btn-primary-cf btn-block-cf" href="enquiry.html?package=Professional" data-package-link="Professional">
+          <a class="btn btn-primary-cf btn-block-cf" href="{{ site.baseurl }}/enquiry/?package=Professional" data-package-link="Professional">
             <i class="bi bi-stars" aria-hidden="true"></i><span>Choose Professional</span>
           </a>
         </article>
@@ -688,7 +692,7 @@
             <li>Performance Optimization</li>
             <li>Lifetime Support</li>
           </ul>
-          <a class="btn btn-outline-cf btn-block-cf" href="enquiry.html?package=Advanced" data-package-link="Advanced">
+          <a class="btn btn-outline-cf btn-block-cf" href="{{ site.baseurl }}/enquiry/?package=Advanced" data-package-link="Advanced">
             <i class="bi bi-gem" aria-hidden="true"></i><span>Get Advanced Quote</span>
           </a>
         </article>
@@ -709,7 +713,7 @@
           <h3>Need an Android app, iOS app, or digital marketing?</h3>
           <p>Mobile applications and marketing retainers are scoped individually. Share your requirements and we will prepare a detailed custom quotation — no obligation.</p>
         </div>
-        <a class="btn btn-light-cf btn-lg-cf" href="enquiry.html?package=Custom%20Requirement">
+        <a class="btn btn-light-cf btn-lg-cf" href="{{ site.baseurl }}/enquiry/?package=Custom%20Requirement">
           <i class="bi bi-file-earmark-text-fill" aria-hidden="true"></i><span>Request Custom Quotation</span>
         </a>
       </div>
@@ -1113,7 +1117,7 @@
             </h3>
             <div id="faq10" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
               <div class="accordion-body">
-                Fill in the enquiry form on our <a href="enquiry.html">contact page</a> with your service, package, budget, and a short description of the
+                Fill in the enquiry form on our <a href="{{ site.baseurl }}/enquiry/">contact page</a> with your service, package, budget, and a short description of the
                 project. You can also message us on WhatsApp. We usually respond with a written quotation within one business day.
               </div>
             </div>
@@ -1133,10 +1137,10 @@
           <h2>Have an Idea? Let's Build Something Amazing!</h2>
           <p>Let's discuss your business requirements and create a digital solution that helps your business grow.</p>
           <div class="cta-band__actions">
-            <a class="btn btn-light-cf btn-lg-cf" href="enquiry.html">
+            <a class="btn btn-light-cf btn-lg-cf" href="{{ site.baseurl }}/enquiry/">
               <i class="bi bi-rocket-takeoff-fill" aria-hidden="true"></i><span>Start Your Project</span>
             </a>
-            <a class="btn btn-ghost-light btn-lg-cf" href="enquiry.html#contact-details">
+            <a class="btn btn-ghost-light btn-lg-cf" href="{{ site.baseurl }}/enquiry/#contact-details">
               <i class="bi bi-telephone-fill" aria-hidden="true"></i><span>Contact Us</span>
             </a>
           </div>
@@ -1153,7 +1157,7 @@
     <div class="footer__grid">
 
       <div class="footer__brand">
-        <a class="brand" href="index.html" aria-label="CODEVEXA Technologies home">
+        <a class="brand" href="{{ site.baseurl }}/" aria-label="CODEVEXA Technologies home">
           <img class="brand__mark" src="assets/images/logo.png" alt="" />
           <span class="brand__text">
             <span class="brand__name">CODE<span class="brand__accent">VEXA</span> Technologies</span>
@@ -1175,20 +1179,20 @@
       <div>
         <h4 class="footer__title">Quick Links</h4>
         <ul class="footer__links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="enquiry.html">Enquiry</a></li>
+          <li><a href="{{ site.baseurl }}/">Home</a></li>
+          <li><a href="{{ site.baseurl }}/about/">About Us</a></li>
+          <li><a href="{{ site.baseurl }}/projects/">Projects</a></li>
+          <li><a href="{{ site.baseurl }}/enquiry/">Enquiry</a></li>
         </ul>
       </div>
 
       <div>
         <h4 class="footer__title">Our Services</h4>
         <ul class="footer__links">
-          <li><a href="enquiry.html?service=Website%20Development">Website Development</a></li>
-          <li><a href="enquiry.html?service=Android%20App%20Development">Android App Development</a></li>
-          <li><a href="enquiry.html?service=iOS%20App%20Development">iOS App Development</a></li>
-          <li><a href="enquiry.html?service=Digital%20Marketing">Digital Marketing</a></li>
+          <li><a href="{{ site.baseurl }}/enquiry/?service=Website%20Development">Website Development</a></li>
+          <li><a href="{{ site.baseurl }}/enquiry/?service=Android%20App%20Development">Android App Development</a></li>
+          <li><a href="{{ site.baseurl }}/enquiry/?service=iOS%20App%20Development">iOS App Development</a></li>
+          <li><a href="{{ site.baseurl }}/enquiry/?service=Digital%20Marketing">Digital Marketing</a></li>
         </ul>
       </div>
 
@@ -1219,27 +1223,27 @@
     <div class="footer__bottom">
       <p>&copy; <span data-year>2026</span> CODEVEXA Technologies – Digital Solutions. All rights reserved.</p>
       <div class="footer__legal">
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="{{ site.baseurl }}/privacy/">Privacy Policy</a>
+        <a href="{{ site.baseurl }}/terms/">Terms &amp; Conditions</a>
       </div>
     </div>
   </div>
 </footer>
 
 <nav class="mobile-footer-nav" aria-label="Mobile footer navigation">
-  <a href="index.html" data-mobile-footer-link>
+  <a href="{{ site.baseurl }}/" data-mobile-footer-link>
     <i class="bi bi-house" aria-hidden="true"></i><span>Home</span>
   </a>
-  <a href="index.html#services" data-mobile-footer-link>
+  <a href="{{ site.baseurl }}/#services" data-mobile-footer-link>
     <i class="bi bi-grid" aria-hidden="true"></i><span>Services</span>
   </a>
-  <a href="projects.html" data-mobile-footer-link>
+  <a href="{{ site.baseurl }}/projects/" data-mobile-footer-link>
     <i class="bi bi-briefcase" aria-hidden="true"></i><span>Projects</span>
   </a>
-  <a href="index.html#pricing" data-mobile-footer-link>
+  <a href="{{ site.baseurl }}/#pricing" data-mobile-footer-link>
     <i class="bi bi-tag" aria-hidden="true"></i><span>Pricing</span>
   </a>
-  <a href="enquiry.html" data-mobile-footer-link>
+  <a href="{{ site.baseurl }}/enquiry/" data-mobile-footer-link>
     <i class="bi bi-chat-dots" aria-hidden="true"></i><span>Contact</span>
   </a>
 </nav>

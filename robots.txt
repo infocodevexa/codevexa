@@ -1,5 +1,4 @@
-# robots.txt — NovaEdge Digital
-# Replace https://novaedge.example.com/ with your production domain before deploying.
+# robots.txt — CODEVEXA Technologies
 
 User-agent: *
 Allow: /
@@ -10,4 +9,4 @@ Allow: /
 
 # Crawl-delay is intentionally omitted; Cloudflare and Google ignore it.
 
-Sitemap: https://novaedge.example.com/sitemap.xml
+Sitemap: https://arun12334.github.io/codevexa/sitemap.xml

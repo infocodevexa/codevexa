@@ -1,12 +1,16 @@
+---
+permalink: /privacy/
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <base href="{{ site.baseurl }}/" />
   <title>Privacy Policy | CODEVEXA Technologies</title>
   <meta name="description" content="Read the CODEVEXA Technologies privacy policy to understand how information shared through this website is handled." />
   <meta name="theme-color" content="#635BFF" />
-  <link rel="canonical" href="https://novaedge.example.com/privacy.html" />
+  <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}/privacy/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -25,10 +29,10 @@
     <div class="loader__bar"><span></span></div>
   </div>
 </div>
-<a class="visually-hidden-focusable" href="#main">Skip to main content</a>
+<a class="visually-hidden-focusable" href="{{ site.baseurl }}{{ page.url }}#main">Skip to main content</a>
 <header class="site-header" id="siteHeader">
   <div class="site-header__inner">
-    <a class="brand" href="index.html" aria-label="CODEVEXA Technologies home">
+    <a class="brand" href="{{ site.baseurl }}/" aria-label="CODEVEXA Technologies home">
       <img class="brand__mark" src="assets/images/logo.png" alt="" />
       <span class="brand__text">
         <span class="brand__name">CODE<span class="brand__accent">VEXA</span> Technologies</span>
@@ -37,16 +41,16 @@
     </a>
     <nav aria-label="Primary navigation">
       <ul class="nav-list">
-        <li><a href="index.html" data-nav-link>Home</a></li>
-        <li><a href="about.html" data-nav-link>About Us</a></li>
-        <li><a href="index.html#services">Services</a></li>
-        <li><a href="projects.html" data-nav-link>Projects</a></li>
-        <li><a href="index.html#pricing">Pricing</a></li>
-        <li><a href="enquiry.html" data-nav-link>Contact</a></li>
+        <li><a href="{{ site.baseurl }}/" data-nav-link>Home</a></li>
+        <li><a href="{{ site.baseurl }}/about/" data-nav-link>About Us</a></li>
+        <li><a href="{{ site.baseurl }}/#services">Services</a></li>
+        <li><a href="{{ site.baseurl }}/projects/" data-nav-link>Projects</a></li>
+        <li><a href="{{ site.baseurl }}/#pricing">Pricing</a></li>
+        <li><a href="{{ site.baseurl }}/enquiry/" data-nav-link>Contact</a></li>
       </ul>
     </nav>
     <div class="header__actions">
-      <a class="btn btn-primary-cf" href="enquiry.html"><i class="bi bi-send-fill" aria-hidden="true"></i><span>Get Free Quote</span></a>
+      <a class="btn btn-primary-cf" href="{{ site.baseurl }}/enquiry/"><i class="bi bi-send-fill" aria-hidden="true"></i><span>Get Free Quote</span></a>
       <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation menu" aria-controls="mobileNav" aria-expanded="false">
         <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
       </button>
@@ -56,22 +60,22 @@
 <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
 <aside class="mobile-nav" id="mobileNav" aria-hidden="true" aria-label="Mobile navigation">
   <div class="mobile-nav__head">
-    <a class="brand" href="index.html">
+    <a class="brand" href="{{ site.baseurl }}/">
       <img class="brand__mark" src="assets/images/logo.png" alt="" />
       <span class="brand__text"><span class="brand__name">CODE<span class="brand__accent">VEXA</span> Technologies</span><span class="brand__tag">Digital Solutions</span></span>
     </a>
     <button class="mobile-nav__close" id="navClose" type="button" aria-label="Close navigation menu"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
   </div>
   <ul class="mobile-nav__list">
-    <li><a href="index.html" data-nav-link>Home <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
-    <li><a href="about.html" data-nav-link>About Us <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
-    <li><a href="index.html#services">Services <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
-    <li><a href="projects.html" data-nav-link>Projects <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
-    <li><a href="index.html#pricing">Pricing <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
-    <li><a href="enquiry.html" data-nav-link>Contact <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+    <li><a href="{{ site.baseurl }}/" data-nav-link>Home <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+    <li><a href="{{ site.baseurl }}/about/" data-nav-link>About Us <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+    <li><a href="{{ site.baseurl }}/#services">Services <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+    <li><a href="{{ site.baseurl }}/projects/" data-nav-link>Projects <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+    <li><a href="{{ site.baseurl }}/#pricing">Pricing <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
+    <li><a href="{{ site.baseurl }}/enquiry/" data-nav-link>Contact <i class="bi bi-chevron-right" aria-hidden="true"></i></a></li>
   </ul>
   <div class="mobile-nav__foot">
-    <a class="btn btn-primary-cf btn-block-cf" href="enquiry.html"><i class="bi bi-send-fill" aria-hidden="true"></i><span>Get Free Quote</span></a>
+    <a class="btn btn-primary-cf btn-block-cf" href="{{ site.baseurl }}/enquiry/"><i class="bi bi-send-fill" aria-hidden="true"></i><span>Get Free Quote</span></a>
   </div>
 </aside>
 <main id="main">
@@ -110,9 +114,9 @@
     <div class="footer__bottom">
       <p>&copy; <span data-year>2026</span> CODEVEXA Technologies – Digital Solutions. All rights reserved.</p>
       <div class="footer__legal">
-        <a href="privacy.html" aria-current="page">Privacy Policy</a>
-        <a href="terms.html">Terms &amp; Conditions</a>
-        <a href="index.html">Home</a>
+        <a href="{{ site.baseurl }}/privacy/" aria-current="page">Privacy Policy</a>
+        <a href="{{ site.baseurl }}/terms/">Terms &amp; Conditions</a>
+        <a href="{{ site.baseurl }}/">Home</a>
       </div>
     </div>
   </div>
