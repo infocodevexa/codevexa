@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#159447" />
+  <title>FreshCart — Fresh Groceries. Fast Delivery. Everyday Happiness.</title>
+  <meta name="description" content="Shop fresh fruits, vegetables, dairy, snacks and household essentials with fast grocery delivery. Free delivery on orders above ₹499." />
+  <link rel="canonical" href="https://www.freshcart.example/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="FreshCart" />
+  <meta property="og:title" content="FreshCart — Fresh Groceries Delivered Straight To Your Home" />
+  <meta property="og:description" content="Shop fresh fruits, vegetables, daily essentials and household products with fast, reliable delivery." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:url" content="https://www.freshcart.example/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+<body>
+
+<a class="fc-skip-link" href="#main">Skip to main content</a>
+
+<!-- ==================== ANNOUNCEMENT ==================== -->
+<div class="fc-announce">
+  <div class="container fc-announce__inner">
+    <span><i class="bi bi-truck"></i> Free delivery on orders above ₹499</span>
+    <span class="fc-announce__mid"><i class="bi bi-tag-fill"></i> Use FRESH10 for 10% off your first order</span>
+    <a href="contact.html"><i class="bi bi-headset"></i> +91 98765 43210</a>
+  </div>
+</div>
+
+<!-- ==================== HEADER ==================== -->
+<header class="fc-header" id="fcHeader">
+  <div class="container">
+    <div class="fc-header__main">
+      <a href="index.html" class="fc-logo" aria-label="FreshCart home">
+        <span class="fc-logo__mark"><i class="bi bi-basket3-fill"></i></span>
+        <span class="fc-logo__text">
+          <span class="fc-logo__name">Fresh<span>Cart</span></span>
+          <span class="fc-logo__tag">Groceries in minutes</span>
+        </span>
+      </a>
+
+      <form class="fc-search" id="fcSearchForm" role="search">
+        <i class="bi bi-search"></i>
+        <input class="fc-search__input" id="fcSearchInput" type="search"
+               placeholder="Search for vegetables, fruits, groceries..." aria-label="Search products" autocomplete="off" />
+        <button class="fc-search__btn" type="submit">Search</button>
+        <div class="fc-suggest" id="fcSuggest" role="listbox" aria-label="Search suggestions"></div>
+      </form>
+
+      <div class="fc-header__actions">
+        <button class="fc-loc" type="button" aria-label="Change delivery location">
+          <i class="bi bi-geo-alt-fill"></i>
+          <span class="fc-loc__text">
+            <span class="fc-loc__label">Deliver to</span>
+            <span class="fc-loc__value">Indiranagar 560038</span>
+          </span>
+        </button>
+        <a href="orders.html" class="fc-icon-btn" aria-label="My account"><i class="bi bi-person"></i></a>
+        <a href="wishlist.html" class="fc-icon-btn" aria-label="Wishlist">
+          <i class="bi bi-heart"></i>
+          <span class="fc-count" data-wish-count hidden>0</span>
+        </a>
+        <a href="cart.html" class="fc-icon-btn" aria-label="Shopping cart">
+          <i class="bi bi-bag"></i>
+          <span class="fc-count" id="fcCartCount" data-cart-count hidden>0</span>
+        </a>
+        <button class="fc-burger" id="fcMenuToggle" type="button" aria-label="Toggle navigation menu"
+                aria-expanded="false" aria-controls="fcNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="fc-nav" id="fcNav" aria-label="Main navigation">
+    <div class="container fc-nav__inner">
+      <ul class="fc-nav__list">
+        <li><a class="fc-nav__link is-active" href="index.html">Home</a></li>
+        <li class="fc-nav__dropdown" id="fcNavDropdown">
+          <button class="fc-nav__link" id="fcNavDropdownBtn" type="button" aria-expanded="false">
+            All Categories <i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="fc-nav__menu" id="fcNavCategories"></div>
+        </li>
+        <li><a class="fc-nav__link" href="products.html?category=fruits">Fruits &amp; Vegetables</a></li>
+        <li><a class="fc-nav__link" href="products.html?category=dairy">Dairy &amp; Bakery</a></li>
+        <li><a class="fc-nav__link" href="products.html?category=snacks">Snacks</a></li>
+        <li><a class="fc-nav__link" href="products.html?category=beverages">Beverages</a></li>
+        <li><a class="fc-nav__link" href="products.html?category=household">Household</a></li>
+        <li><a class="fc-nav__link" href="#offers">Offers</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<div class="fc-nav-backdrop" id="fcNavBackdrop"></div>
+
+<main id="main">
+
+  <!-- ==================== HERO ==================== -->
+  <section class="fc-hero">
+    <div class="fc-hero__blob fc-hero__blob--one" aria-hidden="true"></div>
+    <div class="fc-hero__blob fc-hero__blob--two" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <div class="fc-hero__content">
+            <span class="fc-eyebrow fc-hero__anim" style="--d:0ms">
+              <i class="bi bi-lightning-charge-fill"></i> Freshness at your doorstep
+            </span>
+
+            <h1 class="fc-hero__title fc-hero__anim" style="--d:100ms">
+              Fresh Groceries Delivered Straight To <span>Your Home.</span>
+            </h1>
+
+            <p class="fc-hero__text fc-hero__anim" style="--d:200ms">
+              Shop fresh fruits, vegetables, daily essentials and household products with a
+              convenient and reliable grocery delivery experience.
+            </p>
+
+            <div class="fc-hero__actions fc-hero__anim" style="--d:300ms">
+              <a href="products.html" class="fc-btn fc-btn--primary fc-btn--lg">
+                Shop Now <i class="bi bi-arrow-right"></i>
+              </a>
+              <a href="categories.html" class="fc-btn fc-btn--outline fc-btn--lg">Explore Categories</a>
+            </div>
+
+            <div class="fc-hero__points fc-hero__anim" style="--d:400ms">
+              <div class="fc-hero__point"><i class="bi bi-truck"></i> Free delivery on selected orders</div>
+              <div class="fc-hero__point"><i class="bi bi-patch-check"></i> Fresh quality products</div>
+              <div class="fc-hero__point"><i class="bi bi-clock-history"></i> Convenient delivery slots</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="fc-hero__visual">
+            <div class="fc-hero__frame">
+              <img class="fc-hero__img"
+                   src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=80"
+                   alt="Fresh vegetables and fruits at a grocery market" fetchpriority="high" width="1000" height="850" />
+            </div>
+
+            <div class="fc-float fc-float--discount">
+              <span class="fc-float__icon"><i class="bi bi-percent"></i></span>
+              <div><strong>Up to 30% OFF</strong><small>On fresh produce</small></div>
+            </div>
+
+            <div class="fc-float fc-float--delivery">
+              <span class="fc-float__icon fc-float__icon--accent"><i class="bi bi-scooter"></i></span>
+              <div><strong>30 min delivery</strong><small>In your area</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== OFFERS CAROUSEL ==================== -->
+  <section class="fc-section fc-offers" id="offers">
+    <div class="container">
+      <div class="fc-section__head fc-reveal">
+        <div>
+          <h2 class="fc-section__title">Today's Top Offers</h2>
+          <p class="fc-section__subtitle">Demo promotional banners — sample offers for this showcase.</p>
+        </div>
+        <a href="products.html" class="fc-section__link">View all <i class="bi bi-arrow-right"></i></a>
+      </div>
+
+      <div class="fc-carousel fc-reveal" data-per-view="1,1,1" data-autoplay="5000">
+        <div class="fc-carousel__viewport">
+          <div class="fc-carousel__track">
+
+            <div class="fc-carousel__slide">
+              <div class="fc-offer">
+                <div class="fc-offer__media">
+                  <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1400&q=80"
+                       alt="Assorted fresh fruits" loading="lazy" />
+                </div>
+                <div class="fc-offer__body">
+                  <span class="fc-offer__tag">Up to 30% OFF</span>
+                  <h3 class="fc-offer__title">Fresh Fruits Festival</h3>
+                  <p class="fc-offer__text">Handpicked seasonal fruits at their sweetest — apples, mangoes, berries and more.</p>
+                  <a href="products.html?category=fruits" class="fc-btn fc-btn--white fc-btn--sm">Shop Fruits</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="fc-carousel__slide">
+              <div class="fc-offer">
+                <div class="fc-offer__media">
+                  <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1400&q=80"
+                       alt="Fresh vegetables" loading="lazy" />
+                </div>
+                <div class="fc-offer__body">
+                  <span class="fc-offer__tag">Up to 25% OFF</span>
+                  <h3 class="fc-offer__title">Farm Fresh Vegetables</h3>
+                  <p class="fc-offer__text">Picked this morning, delivered this afternoon. Everyday vegetables at honest prices.</p>
+                  <a href="products.html?category=vegetables" class="fc-btn fc-btn--white fc-btn--sm">Shop Vegetables</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="fc-carousel__slide">
+              <div class="fc-offer">
+                <div class="fc-offer__media">
+                  <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1400&q=80"
+                       alt="Milk and dairy products" loading="lazy" />
+                </div>
+                <div class="fc-offer__body">
+                  <span class="fc-offer__tag">Special Discounts</span>
+                  <h3 class="fc-offer__title">Dairy Every Morning</h3>
+                  <p class="fc-offer__text">Milk, paneer, butter and yogurt — delivered before your chai is ready.</p>
+                  <a href="products.html?category=dairy" class="fc-btn fc-btn--white fc-btn--sm">Shop Dairy</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="fc-carousel__slide">
+              <div class="fc-offer">
+                <div class="fc-offer__media">
+                  <img src="https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&fit=crop&w=1400&q=80"
+                       alt="Snacks and beverages" loading="lazy" />
+                </div>
+                <div class="fc-offer__body">
+                  <span class="fc-offer__tag">Buy More Save More</span>
+                  <h3 class="fc-offer__title">Snacks &amp; Beverages</h3>
+                  <p class="fc-offer__text">Stock the pantry — the more you add, the more you save at checkout.</p>
+                  <a href="products.html?category=snacks" class="fc-btn fc-btn--white fc-btn--sm">Shop Snacks</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="fc-carousel__slide">
+              <div class="fc-offer">
+                <div class="fc-offer__media">
+                  <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=1400&q=80"
+                       alt="Household cleaning essentials" loading="lazy" />
+                </div>
+                <div class="fc-offer__body">
+                  <span class="fc-offer__tag">Weekly Offers</span>
+                  <h3 class="fc-offer__title">Household Essentials</h3>
+                  <p class="fc-offer__text">Detergents, cleaners and daily-use items refreshed with new offers every week.</p>
+                  <a href="products.html?category=household" class="fc-btn fc-btn--white fc-btn--sm">Shop Household</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="fc-carousel__controls">
+          <button class="fc-carousel__btn" type="button" data-carousel-prev aria-label="Previous offer">
+            <i class="bi bi-arrow-left"></i>
+          </button>
+          <div class="fc-carousel__dots" data-carousel-dots></div>
+          <button class="fc-carousel__btn" type="button" data-carousel-next aria-label="Next offer">
+            <i class="bi bi-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CATEGORIES ==================== -->
+  <section class="fc-section fc-section--tint">
+    <div class="container">
+      <div class="fc-section__head fc-reveal">
+        <div>
+          <h2 class="fc-section__title">Shop By Categories</h2>
+          <p class="fc-section__subtitle">Everything you need, organised the way you shop.</p>
+        </div>
+        <a href="categories.html" class="fc-section__link">All categories <i class="bi bi-arrow-right"></i></a>
+      </div>
+
+      <div class="fc-cats fc-reveal" id="fcHomeCategories"></div>
+    </div>
+  </section>
+
+  <!-- ==================== FEATURED PRODUCTS ==================== -->
+  <section class="fc-section">
+    <div class="container">
+      <div class="fc-section__head fc-reveal">
+        <div>
+          <h2 class="fc-section__title">Fresh Picks For You</h2>
+          <p class="fc-section__subtitle">Bestsellers our customers reorder week after week.</p>
+        </div>
+        <a href="products.html" class="fc-section__link">View all products <i class="bi bi-arrow-right"></i></a>
+      </div>
+
+      <div class="fc-grid fc-reveal" id="fcFeaturedGrid"></div>
+
+      <div class="text-center mt-4 fc-reveal">
+        <a href="products.html" class="fc-btn fc-btn--primary fc-btn--lg">
+          View All Products <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DEALS ==================== -->
+  <section class="fc-section">
+    <div class="container">
+      <div class="fc-deals fc-reveal">
+        <div class="fc-deals__head">
+          <div>
+            <h2 class="fc-deals__title">Deals You Don't Want To Miss</h2>
+            <p class="fc-deals__sub">Demo flash offers — the countdown resets every day.</p>
+          </div>
+          <div class="fc-countdown" id="fcCountdown" aria-label="Offer countdown">
+            <div class="fc-countdown__unit">
+              <span class="fc-countdown__num" id="fcCdHours">00</span>
+              <span class="fc-countdown__label">Hrs</span>
+            </div>
+            <span class="fc-countdown__sep">:</span>
+            <div class="fc-countdown__unit">
+              <span class="fc-countdown__num" id="fcCdMins">00</span>
+              <span class="fc-countdown__label">Min</span>
+            </div>
+            <span class="fc-countdown__sep">:</span>
+            <div class="fc-countdown__unit">
+              <span class="fc-countdown__num" id="fcCdSecs">00</span>
+              <span class="fc-countdown__label">Sec</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="fc-carousel" data-per-view="4,3,2" data-autoplay="6000">
+          <div class="fc-carousel__viewport">
+            <div class="fc-carousel__track" id="fcDealsTrack"></div>
+          </div>
+          <div class="fc-carousel__controls">
+            <button class="fc-carousel__btn" type="button" data-carousel-prev aria-label="Previous deal">
+              <i class="bi bi-arrow-left"></i>
+            </button>
+            <div class="fc-carousel__dots" data-carousel-dots></div>
+            <button class="fc-carousel__btn" type="button" data-carousel-next aria-label="Next deal">
+              <i class="bi bi-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WHY SHOP ==================== -->
+  <section class="fc-section fc-why">
+    <div class="container">
+      <div class="fc-section__head fc-section__head--center fc-reveal">
+        <h2 class="fc-section__title">Why Shop With FreshCart?</h2>
+        <p class="fc-section__subtitle">Six promises behind every order we deliver.</p>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-6 col-lg-4 fc-reveal" style="--d:0ms">
+          <div class="fc-feature">
+            <span class="fc-feature__icon"><i class="bi bi-basket2-fill"></i></span>
+            <h3 class="fc-feature__title">Fresh &amp; Quality Products</h3>
+            <p class="fc-feature__text">Sourced daily and quality-checked before packing. If it isn't fresh, we don't ship it.</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-4 fc-reveal" style="--d:70ms">
+          <div class="fc-feature">
+            <span class="fc-feature__icon"><i class="bi bi-truck"></i></span>
+            <h3 class="fc-feature__title">Fast &amp; Reliable Delivery</h3>
+            <p class="fc-feature__text">Express slots in as little as 30 minutes, with live order tracking.</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-4 fc-reveal" style="--d:140ms">
+          <div class="fc-feature">
+            <span class="fc-feature__icon"><i class="bi bi-shield-lock-fill"></i></span>
+            <h3 class="fc-feature__title">Secure Checkout</h3>
+            <p class="fc-feature__text">Encrypted payments and no card details stored on our servers.</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-4 fc-reveal" style="--d:0ms">
+          <div class="fc-feature">
+            <span class="fc-feature__icon"><i class="bi bi-tags-fill"></i></span>
+            <h3 class="fc-feature__title">Affordable Prices</h3>
+            <p class="fc-feature__text">Everyday low prices plus weekly offers and stackable coupons.</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-4 fc-reveal" style="--d:70ms">
+          <div class="fc-feature">
+            <span class="fc-feature__icon"><i class="bi bi-arrow-repeat"></i></span>
+            <h3 class="fc-feature__title">Easy Returns</h3>
+            <p class="fc-feature__text">Not happy with an item? Report it in the app and we'll refund it, no questions.</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-4 fc-reveal" style="--d:140ms">
+          <div class="fc-feature">
+            <span class="fc-feature__icon"><i class="bi bi-headset"></i></span>
+            <h3 class="fc-feature__title">Customer Support</h3>
+            <p class="fc-feature__text">Real humans on call, WhatsApp and email from 8 AM to 10 PM daily.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section class="fc-section fc-section--tint">
+    <div class="container">
+      <div class="fc-section__head fc-section__head--center fc-reveal">
+        <h2 class="fc-section__title">What Our Customers Say</h2>
+        <p class="fc-section__subtitle">Sample reviews shown for demonstration purposes.</p>
+      </div>
+
+      <div class="fc-carousel fc-reveal" data-per-view="3,2,1" data-autoplay="5500">
+        <div class="fc-carousel__viewport">
+          <div class="fc-carousel__track">
+
+            <div class="fc-carousel__slide">
+              <article class="fc-testimonial">
+                <div class="fc-testimonial__stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p class="fc-testimonial__text">
+                  "The vegetables actually look like the photos. Ordered at 8 AM, delivered by 8:40 —
+                  everything was crisp and properly packed."
+                </p>
+                <div class="fc-testimonial__author">
+                  <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="Ananya S." loading="lazy" width="38" height="38" />
+                  <div><strong>Ananya S.</strong><span>Fruits &amp; Vegetables</span></div>
+                </div>
+              </article>
+            </div>
+
+            <div class="fc-carousel__slide">
+              <article class="fc-testimonial">
+                <div class="fc-testimonial__stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p class="fc-testimonial__text">
+                  "I do my entire weekly grocery run here now. The coupon codes actually work and the
+                  free delivery threshold is easy to hit."
+                </p>
+                <div class="fc-testimonial__author">
+                  <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="Rahul M." loading="lazy" width="38" height="38" />
+                  <div><strong>Rahul M.</strong><span>Dairy &amp; Bakery</span></div>
+                </div>
+              </article>
+            </div>
+
+            <div class="fc-carousel__slide">
+              <article class="fc-testimonial">
+                <div class="fc-testimonial__stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                </div>
+                <p class="fc-testimonial__text">
+                  "Tracking is genuinely useful — I know exactly when to be home. One item was missing
+                  once and the refund was instant."
+                </p>
+                <div class="fc-testimonial__author">
+                  <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=120&q=80" alt="Meera K." loading="lazy" width="38" height="38" />
+                  <div><strong>Meera K.</strong><span>Household Essentials</span></div>
+                </div>
+              </article>
+            </div>
+
+            <div class="fc-carousel__slide">
+              <article class="fc-testimonial">
+                <div class="fc-testimonial__stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p class="fc-testimonial__text">
+                  "Prices are better than my local store for staples like atta and rice. The 5 kg pack
+                  lasts the month and arrives on schedule."
+                </p>
+                <div class="fc-testimonial__author">
+                  <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="Vikram T." loading="lazy" width="38" height="38" />
+                  <div><strong>Vikram T.</strong><span>Rice &amp; Grains</span></div>
+                </div>
+              </article>
+            </div>
+
+            <div class="fc-carousel__slide">
+              <article class="fc-testimonial">
+                <div class="fc-testimonial__stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p class="fc-testimonial__text">
+                  "The scheduled morning slot is a lifesaver. Milk and bread at the door before I leave
+                  for work, every single day."
+                </p>
+                <div class="fc-testimonial__author">
+                  <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=80" alt="Aisha K." loading="lazy" width="38" height="38" />
+                  <div><strong>Aisha K.</strong><span>Dairy &amp; Milk</span></div>
+                </div>
+              </article>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="fc-carousel__controls">
+          <button class="fc-carousel__btn" type="button" data-carousel-prev aria-label="Previous testimonial">
+            <i class="bi bi-arrow-left"></i>
+          </button>
+          <div class="fc-carousel__dots" data-carousel-dots></div>
+          <button class="fc-carousel__btn" type="button" data-carousel-next aria-label="Next testimonial">
+            <i class="bi bi-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BRANDS ==================== -->
+  <section class="fc-section">
+    <div class="container">
+      <div class="fc-section__head fc-section__head--center fc-reveal">
+        <h2 class="fc-section__title">Brands We Stock</h2>
+        <p class="fc-section__subtitle">Demo brand artwork — replace with authorised logos before publishing.</p>
+      </div>
+
+      <div class="fc-marquee">
+        <div class="fc-marquee__track">
+          <div class="fc-brand"><i class="bi bi-cup-straw"></i> DairyBest <span>Dairy</span></div>
+          <div class="fc-brand"><i class="bi bi-basket"></i> Bakehouse <span>Bakery</span></div>
+          <div class="fc-brand"><i class="bi bi-bag"></i> GrainHouse <span>Staples</span></div>
+          <div class="fc-brand"><i class="bi bi-cookie"></i> CrunchBox <span>Snacks</span></div>
+          <div class="fc-brand"><i class="bi bi-cup-hot"></i> BrewLab <span>Beverages</span></div>
+          <div class="fc-brand"><i class="bi bi-house-heart"></i> CleanHome <span>Household</span></div>
+          <div class="fc-brand"><i class="bi bi-heart-pulse"></i> PureSkin <span>Personal Care</span></div>
+          <div class="fc-brand"><i class="bi bi-snow"></i> FreezeFresh <span>Frozen</span></div>
+          <div class="fc-brand"><i class="bi bi-droplet"></i> PureDrop <span>Oils</span></div>
+          <div class="fc-brand"><i class="bi bi-flower1"></i> Green Valley <span>Produce</span></div>
+
+          <!-- Duplicated for a seamless infinite loop -->
+          <div class="fc-brand" aria-hidden="true"><i class="bi bi-cup-straw"></i> DairyBest <span>Dairy</span></div>
+          <div class="fc-brand" aria-hidden="true"><i class="bi bi-basket"></i> Bakehouse <span>Bakery</span></div>
+          <div class="fc-brand" aria-hidden="true"><i class="bi bi-bag"></i> GrainHouse <span>Staples</span></div>
+          <div class="fc-brand" aria-hidden="true"><i class="bi bi-cookie"></i> CrunchBox <span>Snacks</span></div>
+          <div class="fc-brand" aria-hidden="true"><i class="bi bi-cup-hot"></i> BrewLab <span>Beverages</span></div>
+          <div class="fc-brand" aria-hidden="true"><i class="bi bi-house-heart"></i> CleanHome <span>Household</span></div>
+          <div class="fc-brand" aria-hidden="true"><i class="bi bi-heart-pulse"></i> PureSkin <span>Personal Care</span></div>
+          <div class="fc-brand" aria-hidden="true"><i class="bi bi-snow"></i> FreezeFresh <span>Frozen</span></div>
+          <div class="fc-brand" aria-hidden="true"><i class="bi bi-droplet"></i> PureDrop <span>Oils</span></div>
+          <div class="fc-brand" aria-hidden="true"><i class="bi bi-flower1"></i> Green Valley <span>Produce</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== NEWSLETTER ==================== -->
+  <section class="fc-section" style="padding-top:0">
+    <div class="container">
+      <div class="fc-newsletter fc-reveal">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <h2>Get Fresh Deals In Your Inbox</h2>
+            <p>Weekly offers, new arrivals and seasonal picks. No spam — unsubscribe anytime.</p>
+          </div>
+          <div class="col-lg-6">
+            <form id="fcNewsletterForm" novalidate>
+              <div class="fc-newsletter__form">
+                <input class="fc-newsletter__input" id="fcNewsletterEmail" type="email"
+                       placeholder="Enter your email address" aria-label="Email address" required />
+                <button class="fc-btn fc-btn--dark" type="submit">Subscribe</button>
+              </div>
+              <p class="fc-newsletter__msg" id="fcNewsletterMsg" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SUPPORT STRIP ==================== -->
+  <section class="fc-section fc-section--tint" style="padding-top:2rem">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-4 fc-reveal" style="--d:0ms">
+          <a class="fc-contact-card" href="tel:+919876543210">
+            <span class="fc-contact-card__icon"><i class="bi bi-telephone-fill"></i></span>
+            <div><h3>Call Support</h3><p>+91 98765 43210<br />8 AM – 10 PM, all days</p></div>
+          </a>
+        </div>
+        <div class="col-md-4 fc-reveal" style="--d:70ms">
+          <a class="fc-contact-card" href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">
+            <span class="fc-contact-card__icon"><i class="bi bi-whatsapp"></i></span>
+            <div><h3>WhatsApp</h3><p>Chat with our team<br />Fastest response time</p></div>
+          </a>
+        </div>
+        <div class="col-md-4 fc-reveal" style="--d:140ms">
+          <a class="fc-contact-card" href="contact.html">
+            <span class="fc-contact-card__icon"><i class="bi bi-envelope-fill"></i></span>
+            <div><h3>Email Us</h3><p>support@freshcart.example<br />Replies within one working day</p></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="fc-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6">
+        <a href="index.html" class="fc-logo">
+          <span class="fc-logo__mark"><i class="bi bi-basket3-fill"></i></span>
+          <span class="fc-logo__text">
+            <span class="fc-logo__name">Fresh<span>Cart</span></span>
+            <span class="fc-logo__tag">Groceries in minutes</span>
+          </span>
+        </a>
+        <p class="fc-footer__text">
+          Fresh Groceries. Fast Delivery. Everyday Happiness. Your neighbourhood grocery store,
+          now delivered to your door.
+        </p>
+        <div class="fc-socials">
+          <a href="#" aria-label="FreshCart on Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="FreshCart on Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="FreshCart on X"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" aria-label="FreshCart on YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-6 col-6">
+        <h4 class="fc-footer__title">Quick Links</h4>
+        <ul class="fc-footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="categories.html">All Categories</a></li>
+          <li><a href="products.html">All Products</a></li>
+          <li><a href="index.html#offers">Offers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-2 col-md-6 col-6">
+        <h4 class="fc-footer__title">Popular Categories</h4>
+        <ul class="fc-footer__links">
+          <li><a href="products.html?category=fruits">Fruits</a></li>
+          <li><a href="products.html?category=vegetables">Vegetables</a></li>
+          <li><a href="products.html?category=dairy">Dairy</a></li>
+          <li><a href="products.html?category=bakery">Bakery</a></li>
+          <li><a href="products.html?category=household">Household</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-2 col-md-6 col-6">
+        <h4 class="fc-footer__title">Customer Support</h4>
+        <ul class="fc-footer__links">
+          <li><a href="orders.html">My Account</a></li>
+          <li><a href="orders.html">My Orders</a></li>
+          <li><a href="order-tracking.html">Track Order</a></li>
+          <li><a href="contact.html">Return Policy</a></li>
+          <li><a href="contact.html">FAQs</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h4 class="fc-footer__title">Contact</h4>
+        <ul class="fc-footer__contact">
+          <li><i class="bi bi-geo-alt"></i> 24 Market Road, Indiranagar, Bengaluru 560038</li>
+          <li><i class="bi bi-telephone"></i> <a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><i class="bi bi-envelope"></i> <a href="mailto:support@freshcart.example">support@freshcart.example</a></li>
+          <li><i class="bi bi-clock"></i> Daily: 8:00 AM – 10:00 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="fc-footer__bottom">
+      <p>&copy; <span id="fcYear">2026</span> FreshCart. All rights reserved.</p>
+      <ul class="fc-footer__legal">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms &amp; Conditions</a></li>
+        <li><a href="#">Refund Policy</a></li>
+      </ul>
+      <div class="fc-payments">
+        <span>VISA</span><span>MASTERCARD</span><span>UPI</span><span>COD</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ==================== MOBILE BOTTOM NAV ==================== -->
+<nav class="fc-bottomnav" aria-label="Mobile navigation">
+  <div class="fc-bottomnav__inner">
+    <a href="index.html" class="is-active"><i class="bi bi-house-door-fill"></i><span>Home</span></a>
+    <a href="categories.html"><i class="bi bi-grid-fill"></i><span>Categories</span></a>
+    <a href="wishlist.html"><i class="bi bi-heart-fill"></i><span>Wishlist</span></a>
+    <a href="orders.html"><i class="bi bi-receipt"></i><span>Orders</span></a>
+    <a href="contact.html"><i class="bi bi-person-fill"></i><span>Account</span></a>
+  </div>
+</nav>
+
+<div class="fc-toast-stack" id="fcToastStack" aria-live="polite" aria-atomic="true"></div>
+<button class="fc-backtop" id="fcBackTop" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<noscript><div class="fc-noscript">FreshCart works best with JavaScript enabled.</div></noscript>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

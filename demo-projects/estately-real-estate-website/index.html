@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Estately — Discover Spaces. Experience Better Living.</title>
+<meta name="description" content="Estately curates exceptional villas, apartments, penthouses and commercial spaces across India. Search by location, price and lifestyle, and book a private viewing.">
+<meta name="theme-color" content="#1B2522">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Estately">
+<meta property="og:title" content="Estately — Discover Spaces. Experience Better Living.">
+<meta property="og:description" content="Exceptional properties, extraordinary living. Explore curated homes across India's most liveable cities.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=72">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231B2522'/%3E%3Cpath d='M6 14 16 6l10 8v12H6z' fill='none' stroke='%23C7A66A' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body data-page="home">
+
+<div class="page-loader" aria-hidden="true">
+  <div class="loader-inner">
+    <div class="loader-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/></svg></div>
+    <div class="loader-text">Estately</div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+</div>
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<div id="site-header"></div>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=2000&q=75" alt="Contemporary luxury villa with pool at dusk" width="2000" height="1200" fetchpriority="high" onerror="EST.imgFallback(this)">
+    </div>
+    <div class="hero-spotlight" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <div class="hero-eyebrow">Exceptional properties. Extraordinary living.</div>
+        <h1 data-split="chars">Find A Place Where Your Next Chapter Begins.</h1>
+        <p class="hero-desc">Explore exceptional homes, premium apartments and investment opportunities with a property experience designed around your lifestyle.</p>
+        <div class="hero-cta">
+          <a class="btn-est-gold magnetic" href="properties.html">Explore Properties <i class="bi bi-arrow-right"></i></a>
+          <a class="btn-est-ghost" href="sell-property.html">List Your Property</a>
+        </div>
+      </div>
+
+      <div class="hero-search">
+        <div class="hs-tabs" role="tablist" aria-label="Buy or rent">
+          <button class="hs-tab is-active" type="button" data-hs-tab="sale" role="tab" aria-selected="true">Buy</button>
+          <button class="hs-tab" type="button" data-hs-tab="rent" role="tab" aria-selected="false">Rent</button>
+        </div>
+        <form class="hs-fields" id="heroSearchForm" novalidate>
+          <div class="hs-field">
+            <label for="hsLocation">Location</label>
+            <select id="hsLocation">
+              <option value="">Any location</option>
+              <option>Coimbatore</option><option>Chennai</option><option>Bengaluru</option>
+              <option>Mumbai</option><option>Hyderabad</option><option>Ooty</option>
+            </select>
+          </div>
+          <div class="hs-field">
+            <label for="hsType">Property type</label>
+            <select id="hsType">
+              <option value="">All types</option>
+              <option value="villa">Luxury Villa</option>
+              <option value="apartment">Apartment</option>
+              <option value="house">Independent House</option>
+              <option value="penthouse">Penthouse</option>
+              <option value="plot">Plot / Land</option>
+              <option value="office">Office Space</option>
+            </select>
+          </div>
+          <div class="hs-field">
+            <label for="hsPrice">Price range</label>
+            <select id="hsPrice">
+              <option value="">Any price</option>
+              <option value="10000000">Under ₹1 Cr</option>
+              <option value="20000000">Under ₹2 Cr</option>
+              <option value="35000000">Under ₹3.5 Cr</option>
+              <option value="50000000">Under ₹5 Cr</option>
+            </select>
+          </div>
+          <div class="hs-field">
+            <label for="hsBeds">Bedrooms</label>
+            <select id="hsBeds">
+              <option value="">Any</option>
+              <option value="2">2+</option><option value="3">3+</option><option value="4">4+</option>
+            </select>
+          </div>
+          <div class="hs-submit">
+            <button class="btn-est" type="submit"><i class="bi bi-search"></i> Search Properties</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><span>Scroll</span><span class="scroll-cue-line"></span></div>
+  </section>
+
+  <!-- STATS -->
+  <section class="section-sm bg-ink">
+    <div class="container">
+      <div class="grid grid-4" data-stagger>
+        <div class="stat-block"><div class="stat-num"><span data-count="1240" data-suffix="+">0</span></div><div class="stat-label">Curated Listings</div></div>
+        <div class="stat-block"><div class="stat-num"><span data-count="18" data-suffix=" yrs">0</span></div><div class="stat-label">Market Experience</div></div>
+        <div class="stat-block"><div class="stat-num"><span data-count="3400" data-suffix="+">0</span></div><div class="stat-label">Families Settled</div></div>
+        <div class="stat-block"><div class="stat-num"><span data-count="6" data-suffix="">0</span></div><div class="stat-label">Cities Covered</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head-row">
+        <div class="section-head">
+          <div class="eyebrow">Browse by lifestyle</div>
+          <h2 class="h2" data-split="words">Explore Properties By Category</h2>
+          <p>From hillside villas to city penthouses — each category is curated by our advisory desk.</p>
+        </div>
+        <a class="link-arrow" href="properties.html">All properties <i class="bi bi-arrow-right"></i></a>
+      </div>
+
+      <div class="grid" style="grid-template-columns:1.35fr 1fr 1fr;gap:20px" data-stagger>
+        <a class="cat-tile tall" href="properties.html?type=villa">
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1000&q=72" alt="Luxury villa exterior" loading="lazy" onerror="EST.imgFallback(this)">
+          <div class="cat-tile-body"><div><h3>Luxury Villas</h3><span>42 listings · Coimbatore, Ooty</span></div><span class="cat-tile-arrow"><i class="bi bi-arrow-up-right"></i></span></div>
+        </a>
+        <a class="cat-tile" href="properties.html?type=apartment">
+          <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=72" alt="Modern apartment building" loading="lazy" onerror="EST.imgFallback(this)">
+          <div class="cat-tile-body"><div><h3>Modern Apartments</h3><span>128 listings</span></div><span class="cat-tile-arrow"><i class="bi bi-arrow-up-right"></i></span></div>
+        </a>
+        <a class="cat-tile" href="properties.html?type=penthouse">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=72" alt="Penthouse interior" loading="lazy" onerror="EST.imgFallback(this)">
+          <div class="cat-tile-body"><div><h3>Premium Penthouses</h3><span>18 listings</span></div><span class="cat-tile-arrow"><i class="bi bi-arrow-up-right"></i></span></div>
+        </a>
+        <a class="cat-tile short" href="properties.html?type=house">
+          <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=800&q=72" alt="Independent house" loading="lazy" onerror="EST.imgFallback(this)">
+          <div class="cat-tile-body"><div><h3>Independent Houses</h3><span>64 listings</span></div><span class="cat-tile-arrow"><i class="bi bi-arrow-up-right"></i></span></div>
+        </a>
+        <a class="cat-tile short" href="properties.html?type=plot">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=72" alt="Residential plot of land" loading="lazy" onerror="EST.imgFallback(this)">
+          <div class="cat-tile-body"><div><h3>Residential Plots</h3><span>36 listings</span></div><span class="cat-tile-arrow"><i class="bi bi-arrow-up-right"></i></span></div>
+        </a>
+        <a class="cat-tile short" href="commercial.html">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=72" alt="Commercial office building" loading="lazy" onerror="EST.imgFallback(this)">
+          <div class="cat-tile-body"><div><h3>Commercial Spaces</h3><span>51 listings</span></div><span class="cat-tile-arrow"><i class="bi bi-arrow-up-right"></i></span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="section-head-row">
+        <div class="section-head">
+          <div class="eyebrow">Handpicked this month</div>
+          <h2 class="h2" data-split="words">Discover Exceptional Properties</h2>
+          <p>Every listing is reviewed by our advisory team before it reaches this page.</p>
+        </div>
+        <a class="link-arrow" href="properties.html">View all properties <i class="bi bi-arrow-right"></i></a>
+      </div>
+      <div class="grid grid-3" id="featuredGrid"></div>
+      <div class="text-center" style="margin-top:48px">
+        <a class="btn-est-outline" href="properties.html">View All Properties <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="section">
+    <div class="container">
+      <div class="split-media">
+        <div class="split-img reveal-mask">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=72" alt="Sunlit contemporary living room" loading="lazy" data-parallax="10" onerror="EST.imgFallback(this)">
+          <div class="split-img-badge"><b>18</b><span>Years advising</span></div>
+        </div>
+        <div>
+          <div class="eyebrow">Why Estately</div>
+          <h2 class="h2" data-split="words">A quieter, more considered way to buy property.</h2>
+          <p class="lead" style="margin-top:18px">We are not a listings portal. We are a small advisory practice that represents a limited number of properties at a time — so every home we show you has been walked, measured and verified.</p>
+          <ul class="check-list">
+            <li><i class="bi bi-check2-circle"></i><span><strong>Title verification first.</strong> Every listing is checked for encumbrance, approvals and undivided share before it is published.</span></li>
+            <li><i class="bi bi-check2-circle"></i><span><strong>One advisor, start to finish.</strong> The person who shows you the property also negotiates and closes it.</span></li>
+            <li><i class="bi bi-check2-circle"></i><span><strong>Honest pricing.</strong> We will tell you when a property is overpriced — even if it costs us the mandate.</span></li>
+          </ul>
+          <a class="btn-est" href="about.html" style="margin-top:32px">About Estately <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section bg-ink">
+    <div class="container">
+      <div class="section-head-row">
+        <div class="section-head">
+          <div class="eyebrow">New developments</div>
+          <h2 class="h2" data-split="words">Explore Premium New Developments</h2>
+          <p style="color:#b6c1bb">Upcoming, ongoing and ready-to-move projects from vetted developers.</p>
+        </div>
+        <div class="carousel-nav">
+          <button class="carousel-btn" type="button" data-prev aria-label="Previous project"><i class="bi bi-arrow-left"></i></button>
+          <button class="carousel-btn" type="button" data-next aria-label="Next project"><i class="bi bi-arrow-right"></i></button>
+        </div>
+      </div>
+      <div class="carousel-est" data-autoplay="0">
+        <div class="carousel-track" data-track id="projectsTrack"></div>
+        <div class="carousel-dots" data-dots></div>
+      </div>
+      <div class="text-center" style="margin-top:40px">
+        <a class="btn-est-ghost" href="projects.html">All Projects <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIRTUAL TOUR TEASER -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-band reveal-scale">
+        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1600&q=70" alt="" loading="lazy" onerror="EST.imgFallback(this)">
+        <div class="eyebrow">Virtual tours</div>
+        <h2>Experience Your Future Home Before Visiting.</h2>
+        <p>Walk through rooms, change the light and explore the layout from your sofa. Our 3D concept models and room-by-room walkthroughs are clearly labelled demo experiences.</p>
+        <div style="display:flex;gap:14px;flex-wrap:wrap">
+          <a class="btn-est-gold" href="virtual-tour.html"><i class="bi bi-badge-3d"></i> Start The Tour</a>
+          <a class="btn-est-ghost" href="property-details.html?id=p1">View A Property</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Find them on the map</div>
+        <h2 class="h2" data-split="words">Explore Properties By Location</h2>
+        <p>Filter by property type and see where each home sits relative to the city.</p>
+      </div>
+      <div class="map-filters">
+        <button class="map-chip is-active" type="button" data-map-type="all">All</button>
+        <button class="map-chip" type="button" data-map-type="apartment">Apartments</button>
+        <button class="map-chip" type="button" data-map-type="villa">Villas</button>
+        <button class="map-chip" type="button" data-map-type="commercial">Commercial</button>
+        <button class="map-chip" type="button" data-map-type="plot">Plots</button>
+      </div>
+      <div class="map-wrap"><div id="propertyMap" role="application" aria-label="Map of Estately properties"></div></div>
+      <p class="form-hint" style="margin-top:12px">Map data © OpenStreetMap contributors. Coordinates are approximate demo locations.</p>
+    </div>
+  </section>
+
+  <!-- AGENTS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head-row">
+        <div class="section-head">
+          <div class="eyebrow">The advisory desk</div>
+          <h2 class="h2" data-split="words">Meet Our Property Experts</h2>
+          <p>Six advisors, each with a defined specialism and a direct line.</p>
+        </div>
+        <div class="carousel-nav">
+          <button class="carousel-btn" type="button" data-prev aria-label="Previous agent"><i class="bi bi-arrow-left"></i></button>
+          <button class="carousel-btn" type="button" data-next aria-label="Next agent"><i class="bi bi-arrow-right"></i></button>
+        </div>
+      </div>
+      <div class="carousel-est" data-autoplay="0">
+        <div class="carousel-track" data-track id="agentsTrack"></div>
+        <div class="carousel-dots" data-dots></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="section-head-row">
+        <div class="section-head">
+          <div class="eyebrow">Sample testimonials</div>
+          <h2 class="h2" data-split="words">Trusted By People Finding Their Perfect Homes.</h2>
+        </div>
+        <div class="carousel-nav">
+          <button class="carousel-btn" type="button" data-prev aria-label="Previous testimonial"><i class="bi bi-arrow-left"></i></button>
+          <button class="carousel-btn" type="button" data-next aria-label="Next testimonial"><i class="bi bi-arrow-right"></i></button>
+        </div>
+      </div>
+      <div class="carousel-est" data-autoplay="6000">
+        <div class="carousel-track" data-track id="testiTrack"></div>
+        <div class="carousel-dots" data-dots></div>
+      </div>
+      <p class="form-hint" style="margin-top:20px">Testimonials are illustrative demo content, not verified customer reviews.</p>
+    </div>
+  </section>
+
+  <!-- EMI -->
+  <section class="section">
+    <div class="container">
+      <div class="split-media reverse">
+        <div>
+          <div class="eyebrow">Plan with confidence</div>
+          <h2 class="h2" data-split="words">Know your EMI before you fall in love with a home.</h2>
+          <p class="lead" style="margin-top:18px">Adjust the price, down payment, interest rate and tenure to see how the monthly outflow changes. The calculator is illustrative and does not constitute a loan offer.</p>
+          <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:28px">
+            <a class="btn-est" href="emi-calculator.html">Open EMI Calculator <i class="bi bi-arrow-right"></i></a>
+            <a class="btn-est-outline" href="contact.html">Talk To An Advisor</a>
+          </div>
+        </div>
+        <div class="split-img">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=1000&q=72" alt="Modern kitchen with island" loading="lazy" data-parallax="8" onerror="EST.imgFallback(this)">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="section-head-row">
+        <div class="section-head">
+          <div class="eyebrow">The Estately journal</div>
+          <h2 class="h2" data-split="words">Insights For Better Property Decisions</h2>
+        </div>
+        <a class="link-arrow" href="blog.html">All articles <i class="bi bi-arrow-right"></i></a>
+      </div>
+      <div class="grid grid-3" id="blogGrid"></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container">
+      <div class="grid" style="grid-template-columns:0.9fr 1.4fr;gap:56px;align-items:start">
+        <div>
+          <div class="eyebrow">Questions</div>
+          <h2 class="h2" data-split="words">Everything you wanted to ask.</h2>
+          <p class="lead" style="margin-top:16px">Still unsure about something? Our advisors answer the phone between 9am and 8pm, every day.</p>
+          <a class="btn-est-outline" href="contact.html" style="margin-top:24px">Contact Us</a>
+        </div>
+        <div class="accordion-est">
+          <div class="acc-item is-open">
+            <button class="acc-trigger" type="button" aria-expanded="true">How do I search for properties?<span class="acc-icon"><i class="bi bi-plus-lg"></i></span></button>
+            <div class="acc-panel" style="max-height:200px"><div class="acc-panel-inner">Use the hero search on the homepage, or open the Properties page and filter by category, location, price, bedrooms, furnishing and amenities. Every filter updates the results instantly.</div></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger" type="button" aria-expanded="false">Can I schedule a property visit?<span class="acc-icon"><i class="bi bi-plus-lg"></i></span></button>
+            <div class="acc-panel"><div class="acc-panel-inner">Yes. Open any property and use the enquiry form on the agent panel to request a viewing date. In this demo the request is validated locally and not transmitted.</div></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger" type="button" aria-expanded="false">Are property prices negotiable?<span class="acc-icon"><i class="bi bi-plus-lg"></i></span></button>
+            <div class="acc-panel"><div class="acc-panel-inner">Most resale prices carry some negotiation room; new launches usually do not. Your advisor will tell you what the seller has already declined.</div></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger" type="button" aria-expanded="false">Can I compare multiple properties?<span class="acc-icon"><i class="bi bi-plus-lg"></i></span></button>
+            <div class="acc-panel"><div class="acc-panel-inner">Add up to three properties using the compare icon on any listing card, then open the Compare page for a side-by-side table with differences highlighted.</div></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger" type="button" aria-expanded="false">How can I list my property?<span class="acc-icon"><i class="bi bi-plus-lg"></i></span></button>
+            <div class="acc-panel"><div class="acc-panel-inner">Use the List Your Property form. Upload photographs, describe the property and an advisor will review it. The form is a front-end demo.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-sm">
+    <div class="container">
+      <div class="cta-band reveal-scale">
+        <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1600&q=70" alt="" loading="lazy" onerror="EST.imgFallback(this)">
+        <div class="eyebrow">Sell with Estately</div>
+        <h2>Ready To Sell Your Property?</h2>
+        <p>Connect with qualified buyers and showcase your property through a platform built for considered purchases.</p>
+        <a class="btn-est-gold" href="sell-property.html">List Your Property <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div id="site-footer"></div>
+<div id="bottom-nav"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+<script src="assets/js/property-data.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/navigation.js" defer></script>
+<script src="assets/js/animations.js" defer></script>
+<script src="assets/js/carousel.js" defer></script>
+<script src="assets/js/property-map.js" defer></script>
+<script src="assets/js/home.js" defer></script>
+</body>
+</html>

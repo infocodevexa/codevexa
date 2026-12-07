@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Home Loan EMI Calculator | Estately</title>
+<meta name="description" content="An illustrative home loan EMI calculator — adjust price, down payment, interest rate and tenure to see monthly EMI, total interest and total payment.">
+<meta name="theme-color" content="#1B2522">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Estately">
+<meta property="og:title" content="Home Loan EMI Calculator | Estately">
+<meta property="og:description" content="Plan your monthly outflow before you commit to a property.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=1200&q=72">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231B2522'/%3E%3Cpath d='M6 14 16 6l10 8v12H6z' fill='none' stroke='%23C7A66A' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="emi">
+
+<div class="page-loader"><div class="loader-inner"><div class="loader-text">Estately</div><div class="loader-bar"><span></span></div></div></div>
+<div class="scroll-progress"></div>
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="page-hero-bg"><img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=1800&q=70" alt="" onerror="EST.imgFallback(this)"></div>
+    <div class="container page-hero-inner">
+      <nav class="breadcrumb-est" aria-label="Breadcrumb"><a href="index.html">Home</a><i class="bi bi-chevron-right"></i><span>EMI Calculator</span></nav>
+      <h1>Home Loan EMI Calculator</h1>
+      <p>An illustrative calculator — not a loan approval, offer or financial advice.</p>
+    </div>
+  </section>
+
+  <section class="section-sm">
+    <div class="container">
+      <div class="emi-layout">
+        <div class="step-card" style="background:var(--white);border:1px solid var(--border);border-radius:var(--radius-lg);padding:34px">
+          <div class="eyebrow">Your inputs</div>
+          <h2 class="h3" style="margin-bottom:24px">Adjust the numbers</h2>
+
+          <div class="chip-row" style="margin-bottom:26px">
+            <button class="map-chip" type="button" data-emi-price="6500000">₹65 L</button>
+            <button class="map-chip is-active" type="button" data-emi-price="12800000">₹1.28 Cr</button>
+            <button class="map-chip" type="button" data-emi-price="24500000">₹2.45 Cr</button>
+            <button class="map-chip" type="button" data-emi-price="42000000">₹4.20 Cr</button>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="emiPrice">Property price</label>
+            <input class="form-input" id="emiPrice" type="number" min="500000" max="100000000" step="100000" value="12800000">
+            <div class="form-hint" id="emiPriceOut">₹1,28,00,000</div>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="emiDown">Down payment (%)</label>
+            <input class="form-input" id="emiDown" type="number" min="5" max="90" step="1" value="20">
+            <div class="form-hint" id="emiDownOut">₹25,60,000 (20%)</div>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="emiRate">Interest rate (% per annum)</label>
+            <input class="form-input" id="emiRate" type="number" min="4" max="16" step="0.1" value="8.5">
+            <div class="form-hint" id="emiRateOut">8.5%</div>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="emiYears">Loan tenure (years)</label>
+            <input class="form-input" id="emiYears" type="number" min="1" max="30" step="1" value="20">
+            <div class="form-hint" id="emiYearsOut">20 years</div>
+          </div>
+
+          <div class="form-field" style="margin-bottom:0">
+            <span class="form-label">Loan amount</span>
+            <div style="font-family:var(--font-display);font-size:1.5rem;color:var(--ink)" id="emiLoanOut">₹1,02,40,000</div>
+          </div>
+        </div>
+
+        <div class="emi-result">
+          <h3>Your estimated monthly EMI</h3>
+          <div class="emi-value" id="emiValue">₹0<small>per month, indicative</small></div>
+
+          <div class="emi-breakdown">
+            <div class="emi-row"><span>Principal amount</span><b id="emiPrincipal">₹0</b></div>
+            <div class="emi-row"><span>Total interest</span><b id="emiInterest">₹0</b></div>
+            <div class="emi-row" style="border-bottom:0"><span>Total payment</span><b id="emiTotal">₹0</b></div>
+          </div>
+
+          <div class="emi-bar" aria-hidden="true">
+            <span class="principal" id="barPrincipal" style="width:60%"></span>
+            <span class="interest" id="barInterest" style="width:40%"></span>
+          </div>
+          <div class="emi-legend">
+            <span><i style="background:#C7A66A"></i><span id="legendPrincipal">Principal 60%</span></span>
+            <span><i style="background:rgba(255,255,255,.28)"></i><span id="legendInterest">Interest 40%</span></span>
+          </div>
+
+          <p style="font-size:0.76rem;color:#8b9a93;margin-top:26px;line-height:1.7">
+            This calculator is illustrative only. It does not constitute a loan offer, approval, or financial advice.
+            Actual EMIs depend on the lender, processing fees, insurance and your credit profile.
+          </p>
+          <a class="btn-est-gold btn-block" href="contact.html" style="margin-top:18px">Speak To An Advisor</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-sm bg-white">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Before you borrow</div>
+        <h2 class="h2">Three things the calculator cannot tell you</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="feature-card" style="background:var(--bg);border:1px solid var(--border);border-radius:var(--radius-lg);padding:26px">
+          <h3 class="h4" style="margin-bottom:8px">Processing costs</h3>
+          <p style="font-size:0.88rem;color:var(--muted);margin:0">Most lenders charge 0.25–1% of the loan as a processing fee, plus legal and valuation charges. Budget for these separately.</p>
+        </div>
+        <div class="feature-card" style="background:var(--bg);border:1px solid var(--border);border-radius:var(--radius-lg);padding:26px">
+          <h3 class="h4" style="margin-bottom:8px">Rate resets</h3>
+          <p style="font-size:0.88rem;color:var(--muted);margin:0">Floating-rate loans reset with the repo rate. A 1% rise on a ₹1 Cr loan adds roughly ₹6,000 a month.</p>
+        </div>
+        <div class="feature-card" style="background:var(--bg);border:1px solid var(--border);border-radius:var(--radius-lg);padding:26px">
+          <h3 class="h4" style="margin-bottom:8px">Prepayment terms</h3>
+          <p style="font-size:0.88rem;color:var(--muted);margin:0">Check whether part-prepayment is allowed and whether there is a charge. It materially changes the total interest you pay.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<div id="bottom-nav"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/property-data.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/navigation.js" defer></script>
+<script src="assets/js/animations.js" defer></script>
+<script src="assets/js/emi-calculator.js" defer></script>
+</body>
+</html>

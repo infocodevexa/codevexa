@@ -2510,29 +2510,35 @@ ul { margin: 0; padding: 0; list-style: none; }
    ========================================================================== */
 .filter-bar {
   display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+  flex-wrap: nowrap;
+  gap: 4px;
   justify-content: center;
-  margin-bottom: 44px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 44px;
+  padding: 6px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: #f0f2f7;
 }
 
 .filter-btn {
   padding: 11px 22px;
   border-radius: var(--radius-pill);
-  border: 1.5px solid var(--border-strong);
-  background: #fff;
+  border: 1px solid transparent;
+  background: transparent;
   font-family: var(--font);
   font-size: 0.875rem;
   font-weight: 700;
   color: var(--text);
+  white-space: nowrap;
   cursor: pointer;
-  transition: background var(--t), color var(--t), border-color var(--t), transform var(--t), box-shadow var(--t);
+  transition: background var(--t), color var(--t), border-color var(--t), box-shadow var(--t);
 }
 
 .filter-btn:hover {
-  border-color: var(--primary);
   color: var(--primary);
-  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.65);
 }
 
 .filter-btn.is-active {
@@ -2543,10 +2549,20 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 .filter-btn .count {
-  display: inline-block;
+  display: inline-grid;
+  width: 1.5rem;
+  height: 1.5rem;
+  place-items: center;
   margin-left: 6px;
   font-size: 0.72rem;
-  opacity: 0.75;
+  border-radius: 50%;
+  background: rgba(99, 91, 255, 0.1);
+  color: var(--primary-dark);
+}
+
+.filter-btn.is-active .count {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
 }
 
 .project-item {
@@ -2764,6 +2780,21 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .contact-item a:hover { color: var(--accent); }
 
+.contact-map {
+  margin-top: 20px;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius);
+}
+
+.contact-map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 .contact-panel__social {
   display: flex;
   gap: 10px;
@@ -2933,40 +2964,42 @@ textarea.form-control { min-height: 130px; resize: vertical; }
   box-shadow: 0 0 0 4px rgba(99, 91, 255, 0.12);
 }
 
-/* WhatsApp block */
-.wa-card {
+/* Instagram contact block */
+.instagram-card {
   margin-top: 22px;
   padding: 20px 22px;
   border-radius: var(--radius);
-  background: #eafaf1;
-  border: 1px solid #b8ecd0;
+  background: #fff3f8;
+  border: 1px solid #f3c6db;
   display: flex;
   align-items: center;
   gap: 16px;
   flex-wrap: wrap;
 }
 
-.wa-card i {
+.instagram-card > i {
   font-size: 1.6rem;
-  color: #25d366;
+  color: #c13584;
   flex-shrink: 0;
 }
 
-.wa-card__text { flex: 1; min-width: 180px; }
-.wa-card__text strong { display: block; font-size: 0.9rem; color: #0b6b3a; margin-bottom: 2px; }
-.wa-card__text span { font-size: 0.8rem; color: #2c7a52; }
+.instagram-card__text { flex: 1; min-width: 180px; }
+.instagram-card__text strong { display: block; font-size: 0.9rem; color: #8a245d; margin-bottom: 2px; }
+.instagram-card__text span { font-size: 0.8rem; color: #743a5a; }
 
-.btn-wa {
-  background: #25d366;
+.btn-instagram {
+  background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
   color: #fff;
-  box-shadow: 0 10px 24px -8px rgba(37, 211, 102, 0.6);
+  box-shadow: 0 10px 24px -8px rgba(193, 53, 132, 0.5);
 }
 
-.btn-wa:hover {
-  background: #1eb955;
+.btn-instagram i { color: #fff; }
+
+.btn-instagram:hover {
+  filter: brightness(0.94);
   color: #fff;
   transform: translateY(-3px);
-  box-shadow: 0 16px 32px -8px rgba(37, 211, 102, 0.7);
+  box-shadow: 0 16px 32px -8px rgba(193, 53, 132, 0.6);
 }
 
 /* Info strip */
@@ -3154,20 +3187,24 @@ textarea.form-control { min-height: 130px; resize: vertical; }
   .section { padding: 56px 0; }
 
   .filter-bar {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
+    display: flex;
+    width: 100%;
+    gap: 2px;
+    padding: 4px;
   }
 
   .filter-btn {
-    padding: 9px 8px;
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 9px 5px;
     font-size: 0.75rem;
-    white-space: nowrap;
   }
 
-  .filter-btn:last-child {
-    grid-column: 1 / -1;
-    justify-self: center;
+  .filter-btn .count {
+    width: 1.3rem;
+    height: 1.3rem;
+    margin-left: 3px;
+    font-size: 0.68rem;
   }
 
   .mobile-footer-nav {
@@ -3341,8 +3378,8 @@ textarea.form-control { min-height: 130px; resize: vertical; }
   .accordion-cf .accordion-button { font-size: 0.9rem; padding: 16px 18px; }
   .accordion-cf .accordion-body { padding: 0 18px 18px; font-size: 0.86rem; }
 
-  .wa-card { flex-direction: column; text-align: center; }
-  .wa-card .btn { width: 100%; }
+  .instagram-card { flex-direction: column; text-align: center; }
+  .instagram-card .btn { width: 100%; }
 }
 
 @media (max-width: 359.98px) {

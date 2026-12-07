@@ -331,7 +331,7 @@ function initImageFallback(): void {
 }
 
 /* --------------------------------------------------------------------------
-   10. Project filtering (projects.html)
+   10. Project filtering (home and projects pages)
    -------------------------------------------------------------------------- */
 function initProjectFilters(): void {
   const buttons = qsa<HTMLButtonElement>("[data-filter]");
@@ -371,7 +371,10 @@ function initProjectFilters(): void {
     });
   });
 
-  apply("all");
+  const initialButton = buttons.find((button) => button.classList.contains("is-active")) || buttons[0];
+  initialButton.classList.add("is-active");
+  initialButton.setAttribute("aria-pressed", "true");
+  apply(initialButton.dataset.filter || "all");
 }
 
 /* --------------------------------------------------------------------------
@@ -453,23 +456,14 @@ function initProjectModal(): void {
  * ---------------------------------------------------------------------------
  * API INTEGRATION POINT
  * ---------------------------------------------------------------------------
- * This is a front-end only form. Nothing is stored or emailed until you
- * configure a backend endpoint below.
+ * FormSubmit handles email delivery; no custom backend is required.
  *
- * Set ENDPOINT to a URL that accepts a JSON POST, e.g.
- *   - your own API:        "https://api.yourdomain.com/enquiries"
- *   - Cloudflare Worker:   "https://enquiry.yourdomain.workers.dev"
- *   - Formspree/Getform:   "https://formspree.io/f/xxxxxxx"
+ * The recipient must confirm FormSubmit's verification email after the first
+ * submission before enquiries can be delivered to the inbox.
  *
- * The payload posted is:
- *   { name, email, mobile, company, service, package, budget, message, submittedAt }
- *
- * While ENDPOINT is empty the form validates, shows a clear "not connected"
- * notice, and offers the WhatsApp / email fallback instead of pretending to send.
+ * FormSubmit accepts JSON at its AJAX endpoint.
  */
-const ENQUIRY_ENDPOINT = ""; // <-- set your endpoint here to go live
-
-const WHATSAPP_NUMBER = "919876543210"; // international format, no + or spaces
+const ENQUIRY_ENDPOINT = "https://formsubmit.co/ajax/info.codevexa@gmail.com";
 
 function initEnquiryForm(): void {
   const form = qs<HTMLFormElement>("#enquiryForm");
@@ -557,7 +551,10 @@ function initEnquiryForm(): void {
       const consentError = qs<HTMLElement>("#consentError");
       if (consentBox.checked) {
         consentBox.classList.remove("is-invalid");
-        if (consentError) consentError.hidden = true;
+        if (consentError) {
+          consentError.hidden = true;
+          consentError.classList.remove("d-block");
+        }
       }
     });
   }
@@ -579,10 +576,16 @@ function initEnquiryForm(): void {
     if (consent && !consent.checked) {
       allValid = false;
       consent.classList.add("is-invalid");
-      if (consentError) consentError.hidden = false;
+      if (consentError) {
+        consentError.hidden = false;
+        consentError.classList.add("d-block");
+      }
     } else if (consent) {
       consent.classList.remove("is-invalid");
-      if (consentError) consentError.hidden = true;
+      if (consentError) {
+        consentError.hidden = true;
+        consentError.classList.remove("d-block");
+      }
     }
 
     form.classList.add("was-validated");
@@ -598,6 +601,9 @@ function initEnquiryForm(): void {
     }
 
     const payload = {
+      _subject: "New CODEVEXA website enquiry",
+      _template: "table",
+      _replyto: (emailInput?.value || "").trim(),
       name: (qs<HTMLInputElement>("#name")?.value || "").trim(),
       email: (emailInput?.value || "").trim(),
       mobile: (mobileInput?.value || "").trim(),
@@ -609,7 +615,7 @@ function initEnquiryForm(): void {
       submittedAt: new Date().toISOString(),
     };
 
-    /* ---- No backend configured: be explicit, never fake success ---- */
+    /* ---- No email service configured: be explicit, never fake success ---- */
     if (!ENQUIRY_ENDPOINT) {
       show(infoBox, true);
       infoBox?.scrollIntoView({ behavior: prefersReducedMotion() ? "auto" : "smooth", block: "center" });
@@ -630,7 +636,10 @@ function initEnquiryForm(): void {
         body: JSON.stringify(payload),
       });
 
-      if (!response.ok) throw new Error(`Request failed with status ${response.status}`);
+      const result = await response.json() as { success?: boolean | string; message?: string };
+      if (!response.ok || (result.success !== true && result.success !== "true")) {
+        throw new Error(result.message || `Request failed with status ${response.status}`);
+      }
 
       form.reset();
       form.classList.remove("was-validated");
@@ -648,30 +657,6 @@ function initEnquiryForm(): void {
     }
   });
 
-  /* ---- WhatsApp prefilled message ---- */
-  qsa<HTMLAnchorElement>("[data-whatsapp]").forEach((link) => {
-    link.addEventListener("click", (event: MouseEvent) => {
-      event.preventDefault();
-
-      const name = (qs<HTMLInputElement>("#name")?.value || "").trim();
-      const service = qs<HTMLSelectElement>("#service")?.value || "";
-      const pkg = qs<HTMLSelectElement>("#package")?.value || "";
-      const budget = qs<HTMLSelectElement>("#budget")?.value || "";
-      const message = (qs<HTMLTextAreaElement>("#message")?.value || "").trim();
-
-      const lines: string[] = [
-        "Hello CODEVEXA Technologies, I would like to enquire about a project.",
-        name ? `Name: ${name}` : "",
-        service ? `Service: ${service}` : "",
-        pkg ? `Package: ${pkg}` : "",
-        budget ? `Budget: ${budget}` : "",
-        message ? `Details: ${message}` : "",
-      ].filter(Boolean);
-
-      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
-      window.open(url, "_blank", "noopener,noreferrer");
-    });
-  });
 }
 
 /* --------------------------------------------------------------------------

@@ -1,0 +1,316 @@
+/* ==========================================================================
+   ESTATELY — animations.css
+   Keyframes, reveal utilities, split text, tilt, magnetic buttons, cursor,
+   loader, marquee, skeleton shimmer.
+   ========================================================================== */
+
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(14px) scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes toastOut {
+  to { opacity: 0; transform: translateY(10px) scale(0.97); }
+}
+@keyframes shimmer {
+  0% { background-position: 100% 0; }
+  100% { background-position: 0 0; }
+}
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+}
+@keyframes floatSlow {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50% { transform: translate3d(0, -18px, 0) rotate(3deg); }
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes pulseRing {
+  0% { box-shadow: 0 0 0 0 rgba(199, 166, 106, 0.4); }
+  70% { box-shadow: 0 0 0 14px rgba(199, 166, 106, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(199, 166, 106, 0); }
+}
+@keyframes scrollDot {
+  0% { transform: translateY(0); opacity: 0; }
+  35% { opacity: 1; }
+  100% { transform: translateY(22px); opacity: 0; }
+}
+@keyframes spinSlow {
+  to { transform: rotate(360deg); }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* ---------- Reveal utilities (GSAP fallback friendly) ---------- */
+.reveal,
+.reveal-up,
+.reveal-left,
+.reveal-right,
+.reveal-scale,
+.reveal-mask {
+  opacity: 0;
+  will-change: transform, opacity;
+}
+.reveal-up { transform: translateY(34px); }
+.reveal-left { transform: translateX(-38px); }
+.reveal-right { transform: translateX(38px); }
+.reveal-scale { transform: scale(0.94); }
+.reveal-mask { clip-path: inset(0 0 100% 0); opacity: 1; }
+
+.reveal.is-in,
+.reveal-up.is-in,
+.reveal-left.is-in,
+.reveal-right.is-in,
+.reveal-scale.is-in {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.85s var(--ease-out), transform 0.85s var(--ease-out);
+}
+.reveal-mask.is-in {
+  clip-path: inset(0 0 0 0);
+  transition: clip-path 1.1s var(--ease-out);
+}
+
+/* Stagger helper for CSS-only sequences */
+.stagger > * { transition-delay: calc(var(--i, 0) * 70ms); }
+
+/* ---------- Split text ---------- */
+.split-line { display: block; overflow: hidden; }
+.split-line > span { display: block; will-change: transform; }
+.split-word { display: inline-block; overflow: hidden; vertical-align: top; }
+.split-word > span { display: inline-block; will-change: transform; }
+.split-char { display: inline-block; will-change: transform, opacity; }
+
+/* ---------- Image mask reveal ---------- */
+.img-mask { position: relative; overflow: hidden; }
+.img-mask img { transform: scale(1.14); transition: transform 1.4s var(--ease-out); }
+.img-mask.is-in img { transform: scale(1); }
+
+/* ---------- 3D tilt ---------- */
+.tilt-wrap { perspective: 1100px; }
+.tilt {
+  transform-style: preserve-3d;
+  transition: transform 0.5s var(--ease-out), box-shadow 0.5s var(--ease-out);
+  will-change: transform;
+}
+.tilt.is-tilting { transition: transform 0.08s linear, box-shadow 0.4s var(--ease); }
+.tilt-inner { transform: translateZ(28px); }
+
+/* ---------- Magnetic buttons ---------- */
+.magnetic { will-change: transform; transition: transform 0.35s var(--ease-out); }
+
+/* ---------- Custom cursor ---------- */
+.cursor-dot,
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 3000;
+  border-radius: 50%;
+  opacity: 0;
+  transition: opacity 0.3s var(--ease);
+}
+.cursor-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--gold);
+  transform: translate(-50%, -50%);
+}
+.cursor-ring {
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(199, 166, 106, 0.7);
+  transform: translate(-50%, -50%);
+  transition: opacity 0.3s var(--ease), width 0.3s var(--ease), height 0.3s var(--ease),
+    background 0.3s var(--ease), border-color 0.3s var(--ease);
+}
+body.has-cursor .cursor-dot,
+body.has-cursor .cursor-ring { opacity: 1; }
+body.has-cursor.is-hovering .cursor-ring {
+  width: 62px;
+  height: 62px;
+  background: rgba(199, 166, 106, 0.14);
+  border-color: rgba(199, 166, 106, 0.9);
+}
+.cursor-label {
+  position: fixed;
+  z-index: 3001;
+  pointer-events: none;
+  font-family: var(--font-ui);
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: var(--gold);
+  padding: 5px 10px;
+  border-radius: 999px;
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.8);
+  transition: opacity 0.25s var(--ease), transform 0.25s var(--ease);
+}
+body.is-hovering .cursor-label { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+
+/* ---------- Page loader ---------- */
+.page-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 5000;
+  background: var(--ink);
+  display: grid;
+  place-items: center;
+  transition: opacity 0.7s var(--ease), visibility 0.7s;
+}
+.page-loader.is-done { opacity: 0; visibility: hidden; }
+.loader-inner { text-align: center; }
+.loader-mark {
+  width: 62px;
+  height: 62px;
+  margin: 0 auto 22px;
+  border: 1px solid rgba(199, 166, 106, 0.35);
+  border-radius: 4px;
+  display: grid;
+  place-items: center;
+  animation: spinSlow 4s linear infinite;
+}
+.loader-mark svg { width: 26px; height: 26px; color: var(--gold); }
+.loader-text {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  margin-bottom: 18px;
+}
+.loader-bar {
+  width: 160px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.12);
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 2px;
+}
+.loader-bar span {
+  display: block;
+  height: 100%;
+  width: 40%;
+  background: var(--gold);
+  animation: loaderSlide 1.1s var(--ease) infinite;
+}
+@keyframes loaderSlide {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(350%); }
+}
+
+/* ---------- Marquee ---------- */
+.marquee {
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  width: 100%;
+}
+.marquee-track {
+  display: flex;
+  gap: 60px;
+  width: max-content;
+  animation: marquee 34s linear infinite;
+  will-change: transform;
+}
+.marquee:hover .marquee-track { animation-play-state: paused; }
+.marquee-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: rgba(255, 255, 255, 0.4);
+  white-space: nowrap;
+}
+.marquee-item i { color: var(--gold); font-size: 0.7rem; }
+
+/* ---------- Floating decor ---------- */
+.float-decor {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+  animation: floatSlow 9s ease-in-out infinite;
+}
+.float-decor.slow { animation-duration: 13s; }
+.float-decor.fast { animation-duration: 6.5s; }
+
+/* ---------- Scroll indicator ---------- */
+.scroll-cue {
+  position: absolute;
+  left: 50%;
+  bottom: 34px;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: rgba(255, 255, 255, 0.7);
+  font-family: var(--font-ui);
+  font-size: 0.6rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  z-index: 4;
+}
+.scroll-cue-line {
+  width: 1px;
+  height: 46px;
+  background: rgba(255, 255, 255, 0.24);
+  position: relative;
+  overflow: hidden;
+}
+.scroll-cue-line::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 12px;
+  background: var(--gold);
+  animation: scrollDot 2s var(--ease) infinite;
+}
+
+/* ---------- Hover underline for text links ---------- */
+.hover-line {
+  position: relative;
+  display: inline-block;
+}
+.hover-line::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 100%;
+  height: 1px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.4s var(--ease-out);
+}
+.hover-line:hover::after { transform: scaleX(1); transform-origin: left; }
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .reveal, .reveal-up, .reveal-left, .reveal-right, .reveal-scale {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .reveal-mask { clip-path: none !important; }
+  .cursor-dot, .cursor-ring, .cursor-label { display: none !important; }
+  .marquee-track { animation: none !important; }
+}

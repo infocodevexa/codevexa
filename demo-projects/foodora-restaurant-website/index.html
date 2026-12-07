@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#FFF4E5" />
+  <title>Foodora — Fresh Flavours. Unforgettable Moments.</title>
+  <meta name="description" content="Foodora is a modern restaurant serving freshly prepared meals, premium dining experiences and convenient online food ordering. Fresh Flavours. Unforgettable Moments." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 + Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- Custom stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER / NAVIGATION
+  ============================================================= -->
+  <header class="foodora-header" id="foodoraHeader">
+    <div class="container foodora-header__inner">
+      <a href="#home" class="foodora-logo" aria-label="Foodora home">
+        <span class="foodora-logo__mark"><i class="bi bi-egg-fried"></i></span>
+        <span class="foodora-logo__text">Food<span>ora</span></span>
+      </a>
+
+      <nav class="foodora-nav" id="foodoraNav" aria-label="Main navigation">
+        <ul class="foodora-nav__list">
+          <li><a class="foodora-nav__link is-active" href="#home">Home</a></li>
+          <li><a class="foodora-nav__link" href="#about">About</a></li>
+          <li><a class="foodora-nav__link" href="#menu">Menu</a></li>
+          <li><a class="foodora-nav__link" href="#chefs">Our Chefs</a></li>
+          <li><a class="foodora-nav__link" href="#gallery">Gallery</a></li>
+          <li><a class="foodora-nav__link" href="#contact">Contact</a></li>
+        </ul>
+        <a href="#reservation" class="foodora-btn foodora-btn--primary foodora-nav__cta">Book a Table</a>
+      </nav>
+
+      <div class="foodora-header__actions">
+        <button class="foodora-icon-btn" id="foodoraSearchToggle" type="button" aria-label="Search dishes" aria-expanded="false">
+          <i class="bi bi-search"></i>
+        </button>
+        <button class="foodora-icon-btn" id="foodoraCartToggle" type="button" aria-label="Open cart">
+          <i class="bi bi-bag"></i>
+          <span class="foodora-cart-badge" id="foodoraCartCount">0</span>
+        </button>
+        <a href="#reservation" class="foodora-btn foodora-btn--primary foodora-header__cta">Book a Table</a>
+        <button class="foodora-burger" id="foodoraMenuToggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="foodoraNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search panel -->
+    <div class="foodora-searchbar" id="foodoraSearchBar">
+      <div class="container">
+        <form class="foodora-searchbar__form" id="foodoraSearchForm" role="search">
+          <i class="bi bi-search foodora-searchbar__icon"></i>
+          <input type="search" id="foodoraSearchInput" class="foodora-searchbar__input"
+                 placeholder="Search for burgers, pizza, pasta…" aria-label="Search dishes" autocomplete="off" />
+          <button type="button" class="foodora-searchbar__close" id="foodoraSearchClose" aria-label="Close search">
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <div class="foodora-nav-backdrop" id="foodoraNavBackdrop"></div>
+
+  <main>
+    <!-- ============================================================
+         HERO
+    ============================================================= -->
+    <section class="foodora-panels" id="home" data-foodora-panels
+             aria-label="Foodora featured dishes" aria-roledescription="carousel" tabindex="0">
+      <div class="foodora-panels__stage">
+        <article class="foodora-panel is-active" data-foodora-panel
+                 aria-label="1 of 4" aria-roledescription="slide" aria-hidden="false">
+          <img class="foodora-panel__image"
+               src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=1600&q=85"
+               alt="" fetchpriority="high" decoding="async" />
+          <div class="foodora-panel__shade" aria-hidden="true"></div>
+          <div class="container foodora-panel__container">
+            <div class="foodora-panel__content">
+              <p class="foodora-panel__eyebrow" data-panel-copy><span>01</span> Fresh from our kitchen</p>
+              <h1 class="foodora-panel__title" data-panel-copy>Taste the tradition.<br /><em>Made fresh daily.</em></h1>
+              <p class="foodora-panel__description" data-panel-copy>
+                Thoughtfully sourced ingredients, crafted by hand and served with a little love in every plate.
+              </p>
+              <div class="foodora-panel__actions" data-panel-copy>
+                <a href="#menu" class="foodora-btn foodora-btn--primary foodora-btn--lg">
+                  Explore the menu <i class="bi bi-arrow-right"></i>
+                </a>
+                <a href="#reservation" class="foodora-btn foodora-btn--ghost foodora-btn--lg">Book a table</a>
+              </div>
+              <p class="foodora-panel__note" data-panel-copy><i class="bi bi-star-fill"></i> Loved by 10,000+ happy guests</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="foodora-panel" data-foodora-panel
+                 aria-label="2 of 4" aria-roledescription="slide" aria-hidden="true" inert>
+          <img class="foodora-panel__image"
+               src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1600&q=85"
+               alt="" loading="eager" decoding="async" />
+          <div class="foodora-panel__shade" aria-hidden="true"></div>
+          <div class="container foodora-panel__container">
+            <div class="foodora-panel__content">
+              <p class="foodora-panel__eyebrow" data-panel-copy><span>02</span> Straight from the grill</p>
+              <h2 class="foodora-panel__title" data-panel-copy>Big flavour.<br /><em>Better ingredients.</em></h2>
+              <p class="foodora-panel__description" data-panel-copy>
+                Meet your new favourite: flame-grilled, piled high and made for the moments worth sharing.
+              </p>
+              <div class="foodora-panel__actions" data-panel-copy>
+                <a href="#menu" class="foodora-btn foodora-btn--primary foodora-btn--lg">
+                  Find your favourite <i class="bi bi-arrow-right"></i>
+                </a>
+                <a href="#about" class="foodora-btn foodora-btn--ghost foodora-btn--lg">Our ingredients</a>
+              </div>
+              <p class="foodora-panel__note" data-panel-copy><i class="bi bi-fire"></i> Flame-grilled to order</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="foodora-panel" data-foodora-panel
+                 aria-label="3 of 4" aria-roledescription="slide" aria-hidden="true" inert>
+          <img class="foodora-panel__image"
+               src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1600&q=85"
+               alt="" loading="eager" decoding="async" />
+          <div class="foodora-panel__shade" aria-hidden="true"></div>
+          <div class="container foodora-panel__container">
+            <div class="foodora-panel__content">
+              <p class="foodora-panel__eyebrow" data-panel-copy><span>03</span> Gather around something good</p>
+              <h2 class="foodora-panel__title" data-panel-copy>Made to share.<br /><em>Impossible to forget.</em></h2>
+              <p class="foodora-panel__description" data-panel-copy>
+                Crisp, golden crusts and generous toppings bring everyone to the table.
+              </p>
+              <div class="foodora-panel__actions" data-panel-copy>
+                <a href="#menu" class="foodora-btn foodora-btn--primary foodora-btn--lg">
+                  Order something lovely <i class="bi bi-arrow-right"></i>
+                </a>
+                <a href="#offers" class="foodora-btn foodora-btn--ghost foodora-btn--lg">See today's offers</a>
+              </div>
+              <p class="foodora-panel__note" data-panel-copy><i class="bi bi-heart-fill"></i> Better when shared</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="foodora-panel" data-foodora-panel
+                 aria-label="4 of 4" aria-roledescription="slide" aria-hidden="true" inert>
+          <img class="foodora-panel__image"
+               src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1600&q=85"
+               alt="" loading="eager" decoding="async" />
+          <div class="foodora-panel__shade" aria-hidden="true"></div>
+          <div class="container foodora-panel__container">
+            <div class="foodora-panel__content">
+              <p class="foodora-panel__eyebrow" data-panel-copy><span>04</span> A little warmth in every bite</p>
+              <h2 class="foodora-panel__title" data-panel-copy>Comfort food,<br /><em>with a twist.</em></h2>
+              <p class="foodora-panel__description" data-panel-copy>
+                Familiar favourites meet vibrant spices, fresh herbs and the care of our expert chefs.
+              </p>
+              <div class="foodora-panel__actions" data-panel-copy>
+                <a href="#menu" class="foodora-btn foodora-btn--primary foodora-btn--lg">
+                  Taste the difference <i class="bi bi-arrow-right"></i>
+                </a>
+                <a href="#chefs" class="foodora-btn foodora-btn--ghost foodora-btn--lg">Meet our chefs</a>
+              </div>
+              <p class="foodora-panel__note" data-panel-copy><i class="bi bi-emoji-smile-fill"></i> A new favourite awaits</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="foodora-panels__footer">
+        <div class="foodora-panels__pagination">
+          <span class="foodora-panels__count" aria-hidden="true">
+            <span data-panel-current>01</span><i>/</i><span>04</span>
+          </span>
+          <div class="foodora-panels__dots" role="group" aria-label="Choose a featured panel">
+            <button type="button" class="is-active" data-panel-dot aria-label="Show panel 1" aria-current="true"></button>
+            <button type="button" data-panel-dot aria-label="Show panel 2"></button>
+            <button type="button" data-panel-dot aria-label="Show panel 3"></button>
+            <button type="button" data-panel-dot aria-label="Show panel 4"></button>
+          </div>
+          <button class="foodora-panels__play" data-panel-toggle type="button" aria-label="Pause featured panels">
+            <i class="bi bi-pause-fill" aria-hidden="true"></i>
+          </button>
+          <span class="visually-hidden" data-panel-status aria-live="polite" aria-atomic="true">
+            Panel 1 of 4: Taste the tradition. Made fresh daily.
+          </span>
+        </div>
+        <div class="foodora-panels__arrows">
+          <button type="button" data-panel-prev aria-label="Previous featured panel"><i class="bi bi-arrow-left"></i></button>
+          <button type="button" data-panel-next aria-label="Next featured panel"><i class="bi bi-arrow-right"></i></button>
+        </div>
+        <a class="foodora-panels__scroll" href="#offers">
+          <span>Scroll to discover</span><i class="bi bi-arrow-down"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SPECIAL OFFERS
+    ============================================================= -->
+    <section class="foodora-section foodora-offers" id="offers">
+      <div class="container">
+        <div class="foodora-section__head foodora-reveal">
+          <span class="foodora-eyebrow"><i class="bi bi-tag-fill"></i> Limited Time</span>
+          <h2 class="foodora-section__title">Special Offers Just For You</h2>
+          <p class="foodora-section__subtitle">
+            Handpicked deals crafted by our chefs — because great food deserves a great price.
+          </p>
+        </div>
+
+        <div class="foodora-carousel" id="foodoraOffersCarousel" data-autoplay="5000">
+          <div class="foodora-carousel__viewport">
+            <div class="foodora-carousel__track">
+
+              <div class="foodora-carousel__slide">
+                <article class="foodora-offer">
+                  <div class="foodora-offer__media">
+                    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80" alt="Weekend special gourmet burger platter" loading="lazy" />
+                    <span class="foodora-offer__badge">20% OFF</span>
+                  </div>
+                  <div class="foodora-offer__body">
+                    <h3 class="foodora-offer__title">Weekend Special</h3>
+                    <p class="foodora-offer__text">Freshly prepared signature meals with a flat 20% discount every Saturday &amp; Sunday.</p>
+                    <a href="#menu" class="foodora-btn foodora-btn--link">View Offer <i class="bi bi-arrow-right"></i></a>
+                  </div>
+                </article>
+              </div>
+
+              <div class="foodora-carousel__slide">
+                <article class="foodora-offer">
+                  <div class="foodora-offer__media">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80" alt="Family feast pizza combo" loading="lazy" />
+                    <span class="foodora-offer__badge">COMBO</span>
+                  </div>
+                  <div class="foodora-offer__body">
+                    <h3 class="foodora-offer__title">Family Feast</h3>
+                    <p class="foodora-offer__text">Delicious family combo meals — two large pizzas, sides and drinks at special combo pricing.</p>
+                    <a href="#menu" class="foodora-btn foodora-btn--link">View Offer <i class="bi bi-arrow-right"></i></a>
+                  </div>
+                </article>
+              </div>
+
+              <div class="foodora-carousel__slide">
+                <article class="foodora-offer">
+                  <div class="foodora-offer__media">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80" alt="Chef's special signature bowl" loading="lazy" />
+                    <span class="foodora-offer__badge">CHEF'S PICK</span>
+                  </div>
+                  <div class="foodora-offer__body">
+                    <h3 class="foodora-offer__title">Chef's Special</h3>
+                    <p class="foodora-offer__text">Exclusive chef-selected dishes available for a limited time only. Taste the season.</p>
+                    <a href="#menu" class="foodora-btn foodora-btn--link">View Offer <i class="bi bi-arrow-right"></i></a>
+                  </div>
+                </article>
+              </div>
+
+              <div class="foodora-carousel__slide">
+                <article class="foodora-offer">
+                  <div class="foodora-offer__media">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80" alt="Dessert duo offer" loading="lazy" />
+                    <span class="foodora-offer__badge">FREE</span>
+                  </div>
+                  <div class="foodora-offer__body">
+                    <h3 class="foodora-offer__title">Sweet Endings</h3>
+                    <p class="foodora-offer__text">Get a complimentary dessert on every order above ₹999. Because endings matter.</p>
+                    <a href="#menu" class="foodora-btn foodora-btn--link">View Offer <i class="bi bi-arrow-right"></i></a>
+                  </div>
+                </article>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="foodora-carousel__controls">
+            <button class="foodora-carousel__btn" data-carousel-prev aria-label="Previous offer"><i class="bi bi-arrow-left"></i></button>
+            <div class="foodora-carousel__dots" data-carousel-dots></div>
+            <button class="foodora-carousel__btn" data-carousel-next aria-label="Next offer"><i class="bi bi-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FOOD CATEGORIES
+    ============================================================= -->
+    <section class="foodora-section foodora-categories" id="categories">
+      <div class="container">
+        <div class="foodora-section__head foodora-reveal">
+          <span class="foodora-eyebrow"><i class="bi bi-grid-fill"></i> Categories</span>
+          <h2 class="foodora-section__title">Explore Our Delicious Categories</h2>
+          <p class="foodora-section__subtitle">Pick a craving — we will take it from there.</p>
+        </div>
+
+        <div class="row g-4" id="foodoraCategoryGrid">
+          <div class="col-6 col-lg-4 foodora-reveal" style="--d:0ms">
+            <button class="foodora-category" data-category="burgers" type="button">
+              <span class="foodora-category__media">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80" alt="Burgers category" loading="lazy" />
+              </span>
+              <span class="foodora-category__body">
+                <span class="foodora-category__name">Burgers</span>
+                <span class="foodora-category__count">3 dishes available</span>
+              </span>
+              <span class="foodora-category__arrow"><i class="bi bi-arrow-up-right"></i></span>
+            </button>
+          </div>
+
+          <div class="col-6 col-lg-4 foodora-reveal" style="--d:80ms">
+            <button class="foodora-category" data-category="pizza" type="button">
+              <span class="foodora-category__media">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80" alt="Pizza category" loading="lazy" />
+              </span>
+              <span class="foodora-category__body">
+                <span class="foodora-category__name">Pizza</span>
+                <span class="foodora-category__count">2 dishes available</span>
+              </span>
+              <span class="foodora-category__arrow"><i class="bi bi-arrow-up-right"></i></span>
+            </button>
+          </div>
+
+          <div class="col-6 col-lg-4 foodora-reveal" style="--d:160ms">
+            <button class="foodora-category" data-category="pasta" type="button">
+              <span class="foodora-category__media">
+                <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=600&q=80" alt="Pasta category" loading="lazy" />
+              </span>
+              <span class="foodora-category__body">
+                <span class="foodora-category__name">Pasta</span>
+                <span class="foodora-category__count">1 dish available</span>
+              </span>
+              <span class="foodora-category__arrow"><i class="bi bi-arrow-up-right"></i></span>
+            </button>
+          </div>
+
+          <div class="col-6 col-lg-4 foodora-reveal" style="--d:0ms">
+            <button class="foodora-category" data-category="indian" type="button">
+              <span class="foodora-category__media">
+                <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=80" alt="Indian food category" loading="lazy" />
+              </span>
+              <span class="foodora-category__body">
+                <span class="foodora-category__name">Indian Food</span>
+                <span class="foodora-category__count">1 dish available</span>
+              </span>
+              <span class="foodora-category__arrow"><i class="bi bi-arrow-up-right"></i></span>
+            </button>
+          </div>
+
+          <div class="col-6 col-lg-4 foodora-reveal" style="--d:80ms">
+            <button class="foodora-category" data-category="desserts" type="button">
+              <span class="foodora-category__media">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80" alt="Desserts category" loading="lazy" />
+              </span>
+              <span class="foodora-category__body">
+                <span class="foodora-category__name">Desserts</span>
+                <span class="foodora-category__count">2 dishes available</span>
+              </span>
+              <span class="foodora-category__arrow"><i class="bi bi-arrow-up-right"></i></span>
+            </button>
+          </div>
+
+          <div class="col-6 col-lg-4 foodora-reveal" style="--d:160ms">
+            <button class="foodora-category" data-category="beverages" type="button">
+              <span class="foodora-category__media">
+                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=600&q=80" alt="Beverages category" loading="lazy" />
+              </span>
+              <span class="foodora-category__body">
+                <span class="foodora-category__name">Beverages</span>
+                <span class="foodora-category__count">2 dishes available</span>
+              </span>
+              <span class="foodora-category__arrow"><i class="bi bi-arrow-up-right"></i></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         POPULAR MENU
+    ============================================================= -->
+    <section class="foodora-section foodora-menu" id="menu">
+      <div class="container">
+        <div class="foodora-section__head foodora-reveal">
+          <span class="foodora-eyebrow"><i class="bi bi-fire"></i> Most Loved</span>
+          <h2 class="foodora-section__title">Our Most Loved Dishes</h2>
+          <p class="foodora-section__subtitle">Freshly made, generously served and loved by thousands.</p>
+        </div>
+
+        <!-- Toolbar -->
+        <div class="foodora-menu__toolbar foodora-reveal">
+          <div class="foodora-filters" id="foodoraFilters" role="tablist" aria-label="Menu filters">
+            <button class="foodora-filter is-active" data-filter="all" type="button">All</button>
+            <button class="foodora-filter" data-filter="breakfast" type="button">Breakfast</button>
+            <button class="foodora-filter" data-filter="lunch" type="button">Lunch</button>
+            <button class="foodora-filter" data-filter="dinner" type="button">Dinner</button>
+            <button class="foodora-filter" data-filter="vegetarian" type="button">Vegetarian</button>
+            <button class="foodora-filter" data-filter="non-vegetarian" type="button">Non-Vegetarian</button>
+            <button class="foodora-filter" data-filter="desserts" type="button">Desserts</button>
+            <button class="foodora-filter" data-filter="beverages" type="button">Beverages</button>
+          </div>
+
+          <div class="foodora-menu__tools">
+            <div class="foodora-select-wrap foodora-search-wrap">
+              <i class="bi bi-search"></i>
+              <input type="search" id="foodoraMenuSearch" class="foodora-menu__search"
+                     placeholder="Search dishes…" aria-label="Search dishes" autocomplete="off" />
+            </div>
+            <div class="foodora-select-wrap">
+              <i class="bi bi-sort-down"></i>
+              <select id="foodoraSort" class="foodora-select" aria-label="Sort dishes">
+                <option value="default">Recommended</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="popularity">Popularity</option>
+                <option value="rating">Rating</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="foodora-menu__status" id="foodoraMenuStatus" aria-live="polite"></div>
+
+        <!-- Dish grid is rendered by TypeScript -->
+        <div class="row g-4" id="foodoraMenuGrid"></div>
+
+        <div class="foodora-menu__empty" id="foodoraMenuEmpty" hidden>
+          <i class="bi bi-emoji-frown"></i>
+          <h3>No dishes found</h3>
+          <p>Try a different filter or search keyword.</p>
+          <button class="foodora-btn foodora-btn--primary" id="foodoraResetFilters" type="button">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CHEF'S SPECIAL
+    ============================================================= -->
+    <section class="foodora-section foodora-special" id="special">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="foodora-special__media foodora-reveal foodora-reveal--left">
+              <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=80"
+                   alt="Chef's special grilled steak with herbs" loading="lazy" />
+              <div class="foodora-special__price-tag">
+                <small>Only</small>
+                <strong>₹449</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="foodora-special__content foodora-reveal foodora-reveal--right">
+              <span class="foodora-eyebrow"><i class="bi bi-award-fill"></i> Chef Recommendation</span>
+              <h2 class="foodora-section__title">Herb Crusted Signature Steak</h2>
+              <div class="foodora-special__rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                <span>5.0 · 320 reviews</span>
+              </div>
+              <p class="foodora-special__text">
+                Slow-marinated for 24 hours and flame-grilled to perfection, our signature steak is
+                finished with rosemary butter, roasted garlic and a red wine reduction. Served with
+                seasonal vegetables and truffle mash.
+              </p>
+              <ul class="foodora-special__list">
+                <li><i class="bi bi-check-circle-fill"></i> Grass-fed, locally sourced beef</li>
+                <li><i class="bi bi-check-circle-fill"></i> Flame-grilled by our head chef</li>
+                <li><i class="bi bi-check-circle-fill"></i> Paired with truffle mash &amp; greens</li>
+              </ul>
+              <div class="foodora-special__actions">
+                <button class="foodora-btn foodora-btn--primary foodora-btn--lg" data-add="13" type="button">
+                  Order Now <i class="bi bi-bag-plus"></i>
+                </button>
+                <span class="foodora-special__price">₹449 <s>₹599</s></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT
+    ============================================================= -->
+    <section class="foodora-section foodora-about" id="about">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="foodora-about__media foodora-reveal foodora-reveal--left">
+              <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80"
+                   alt="Warm interior of the Foodora restaurant" loading="lazy" />
+              <div class="foodora-about__badge">
+                <strong>10+</strong>
+                <span>Years of<br />flavour</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="foodora-about__content foodora-reveal foodora-reveal--right">
+              <span class="foodora-eyebrow"><i class="bi bi-heart-fill"></i> Our Story</span>
+              <h2 class="foodora-section__title">More Than Just Great Food</h2>
+              <p class="foodora-about__text">
+                Foodora began in 2015 as a small family kitchen with one belief — that a great meal
+                can turn an ordinary evening into a memory. A decade later, that belief still guides
+                everything we do.
+              </p>
+              <p class="foodora-about__text">
+                We source fresh ingredients every morning, prepare each dish to order, and let our
+                experienced chefs do what they love. No shortcuts, no compromises — just honest food
+                served with genuine care.
+              </p>
+
+              <div class="foodora-about__points">
+                <div class="foodora-about__point"><i class="bi bi-basket2-fill"></i><span>Fresh, locally sourced ingredients</span></div>
+                <div class="foodora-about__point"><i class="bi bi-shield-check"></i><span>Hygienic, quality-first preparation</span></div>
+                <div class="foodora-about__point"><i class="bi bi-person-badge-fill"></i><span>Experienced, award-winning chefs</span></div>
+                <div class="foodora-about__point"><i class="bi bi-emoji-smile-fill"></i><span>10,000+ satisfied customers</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated counters -->
+        <div class="foodora-stats foodora-reveal" id="foodoraStats">
+          <div class="foodora-stat">
+            <h3 class="foodora-stat__value"><span class="foodora-counter" data-target="10" data-suffix="+">0</span></h3>
+            <p class="foodora-stat__label">Years Experience</p>
+          </div>
+          <div class="foodora-stat">
+            <h3 class="foodora-stat__value"><span class="foodora-counter" data-target="25" data-suffix="+">0</span></h3>
+            <p class="foodora-stat__label">Expert Chefs</p>
+          </div>
+          <div class="foodora-stat">
+            <h3 class="foodora-stat__value"><span class="foodora-counter" data-target="50" data-suffix="+">0</span></h3>
+            <p class="foodora-stat__label">Delicious Dishes</p>
+          </div>
+          <div class="foodora-stat">
+            <h3 class="foodora-stat__value"><span class="foodora-counter" data-target="10" data-suffix="K+">0</span></h3>
+            <p class="foodora-stat__label">Happy Customers</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WHY CHOOSE FOODORA
+    ============================================================= -->
+    <section class="foodora-section foodora-why">
+      <div class="container">
+        <div class="foodora-section__head foodora-reveal">
+          <span class="foodora-eyebrow"><i class="bi bi-patch-check-fill"></i> Why Foodora</span>
+          <h2 class="foodora-section__title">Why Choose Foodora</h2>
+          <p class="foodora-section__subtitle">Four promises we keep with every single plate.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3 foodora-reveal" style="--d:0ms">
+            <div class="foodora-feature">
+              <span class="foodora-feature__icon"><i class="bi bi-basket2"></i></span>
+              <h3 class="foodora-feature__title">Fresh Ingredients</h3>
+              <p class="foodora-feature__text">Produce delivered daily from local farms — never frozen, never compromised.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3 foodora-reveal" style="--d:90ms">
+            <div class="foodora-feature">
+              <span class="foodora-feature__icon"><i class="bi bi-person-workspace"></i></span>
+              <h3 class="foodora-feature__title">Expert Chefs</h3>
+              <p class="foodora-feature__text">A team of 25+ chefs with decades of combined culinary experience.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3 foodora-reveal" style="--d:180ms">
+            <div class="foodora-feature">
+              <span class="foodora-feature__icon"><i class="bi bi-lightning-charge"></i></span>
+              <h3 class="foodora-feature__title">Fast Service</h3>
+              <p class="foodora-feature__text">Hot food at your door in 30 minutes, or ready at your table in minutes.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3 foodora-reveal" style="--d:270ms">
+            <div class="foodora-feature">
+              <span class="foodora-feature__icon"><i class="bi bi-gem"></i></span>
+              <h3 class="foodora-feature__title">Premium Quality</h3>
+              <p class="foodora-feature__text">Every dish is quality-checked before it leaves our kitchen. Always.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         GALLERY
+    ============================================================= -->
+    <section class="foodora-section foodora-gallery" id="gallery">
+      <div class="container">
+        <div class="foodora-section__head foodora-reveal">
+          <span class="foodora-eyebrow"><i class="bi bi-images"></i> Gallery</span>
+          <h2 class="foodora-section__title">A Taste Through Our Gallery</h2>
+          <p class="foodora-section__subtitle">Moments, plates and people that make Foodora what it is.</p>
+        </div>
+
+        <div class="foodora-gallery__grid" id="foodoraGallery">
+          <button class="foodora-gallery__item foodora-gallery__item--tall foodora-reveal" data-lightbox="0" type="button">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Foodora restaurant interior" loading="lazy" />
+            <span class="foodora-gallery__overlay"><i class="bi bi-arrows-fullscreen"></i><span>Restaurant Interior</span></span>
+          </button>
+
+          <button class="foodora-gallery__item foodora-reveal" data-lightbox="1" type="button">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80" alt="Signature Foodora dish" loading="lazy" />
+            <span class="foodora-gallery__overlay"><i class="bi bi-arrows-fullscreen"></i><span>Signature Dishes</span></span>
+          </button>
+
+          <button class="foodora-gallery__item foodora-reveal" data-lightbox="2" type="button">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=900&q=80" alt="Chef preparing food in the kitchen" loading="lazy" />
+            <span class="foodora-gallery__overlay"><i class="bi bi-arrows-fullscreen"></i><span>Chef at Work</span></span>
+          </button>
+
+          <button class="foodora-gallery__item foodora-gallery__item--wide foodora-reveal" data-lightbox="3" type="button">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=80" alt="Fresh ingredients at the market" loading="lazy" />
+            <span class="foodora-gallery__overlay"><i class="bi bi-arrows-fullscreen"></i><span>Fresh Ingredients</span></span>
+          </button>
+
+          <button class="foodora-gallery__item foodora-reveal" data-lightbox="4" type="button">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="Guests enjoying the dining experience" loading="lazy" />
+            <span class="foodora-gallery__overlay"><i class="bi bi-arrows-fullscreen"></i><span>Dining Experience</span></span>
+          </button>
+
+          <button class="foodora-gallery__item foodora-reveal" data-lightbox="5" type="button">
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=900&q=80" alt="Special desserts from Foodora" loading="lazy" />
+            <span class="foodora-gallery__overlay"><i class="bi bi-arrows-fullscreen"></i><span>Special Desserts</span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TESTIMONIALS
+    ============================================================= -->
+    <section class="foodora-section foodora-testimonials">
+      <div class="container">
+        <div class="foodora-section__head foodora-reveal">
+          <span class="foodora-eyebrow"><i class="bi bi-chat-quote-fill"></i> Testimonials</span>
+          <h2 class="foodora-section__title">What Our Customers Say</h2>
+          <p class="foodora-section__subtitle">Real words from real guests who keep coming back.</p>
+        </div>
+
+        <div id="foodoraTestimonialCarousel" class="carousel slide foodora-testimonial-carousel foodora-reveal"
+             data-bs-ride="carousel" data-bs-interval="5500" data-bs-pause="hover" data-bs-touch="true">
+          <div class="carousel-inner">
+
+            <div class="carousel-item active">
+              <div class="row justify-content-center">
+                <div class="col-lg-8">
+                  <div class="foodora-testimonial">
+                    <i class="bi bi-quote foodora-testimonial__quote"></i>
+                    <div class="foodora-testimonial__stars">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="foodora-testimonial__text">
+                      "The best burger I've had in years. The flavours are bold, the presentation is
+                      beautiful and the staff make you feel genuinely welcome. Foodora has become our
+                      Friday tradition."
+                    </p>
+                    <div class="foodora-testimonial__author">
+                      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="Ananya Sharma" loading="lazy" />
+                      <div>
+                        <strong>Ananya Sharma</strong>
+                        <span>Regular Guest</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row justify-content-center">
+                <div class="col-lg-8">
+                  <div class="foodora-testimonial">
+                    <i class="bi bi-quote foodora-testimonial__quote"></i>
+                    <div class="foodora-testimonial__stars">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="foodora-testimonial__text">
+                      "We booked a table for our anniversary and the team went above and beyond.
+                      The chef's special steak was cooked perfectly, and the dessert was unforgettable.
+                      Highly recommended."
+                    </p>
+                    <div class="foodora-testimonial__author">
+                      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="Rahul Verma" loading="lazy" />
+                      <div>
+                        <strong>Rahul Verma</strong>
+                        <span>Anniversary Dinner</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row justify-content-center">
+                <div class="col-lg-8">
+                  <div class="foodora-testimonial">
+                    <i class="bi bi-quote foodora-testimonial__quote"></i>
+                    <div class="foodora-testimonial__stars">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                    </div>
+                    <p class="foodora-testimonial__text">
+                      "Ordered the family feast for a weekend get-together and it arrived hot, on time
+                      and beautifully packed. Great value for the quality. The kids loved the pizza."
+                    </p>
+                    <div class="foodora-testimonial__author">
+                      <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=120&q=80" alt="Meera Iyer" loading="lazy" />
+                      <div>
+                        <strong>Meera Iyer</strong>
+                        <span>Family Feast Order</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row justify-content-center">
+                <div class="col-lg-8">
+                  <div class="foodora-testimonial">
+                    <i class="bi bi-quote foodora-testimonial__quote"></i>
+                    <div class="foodora-testimonial__stars">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="foodora-testimonial__text">
+                      "Clean, elegant and warm — the ambience alone is worth the visit. Add the
+                      Alfredo pasta and you have a perfect evening. I bring clients here regularly."
+                    </p>
+                    <div class="foodora-testimonial__author">
+                      <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="Arjun Nair" loading="lazy" />
+                      <div>
+                        <strong>Arjun Nair</strong>
+                        <span>Business Diner</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="foodora-testimonial-carousel__controls">
+            <button class="foodora-carousel__btn" type="button" data-bs-target="#foodoraTestimonialCarousel" data-bs-slide="prev" aria-label="Previous testimonial">
+              <i class="bi bi-arrow-left"></i>
+            </button>
+            <div class="carousel-indicators foodora-testimonial-carousel__dots">
+              <button type="button" data-bs-target="#foodoraTestimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Testimonial 1"></button>
+              <button type="button" data-bs-target="#foodoraTestimonialCarousel" data-bs-slide-to="1" aria-label="Testimonial 2"></button>
+              <button type="button" data-bs-target="#foodoraTestimonialCarousel" data-bs-slide-to="2" aria-label="Testimonial 3"></button>
+              <button type="button" data-bs-target="#foodoraTestimonialCarousel" data-bs-slide-to="3" aria-label="Testimonial 4"></button>
+            </div>
+            <button class="foodora-carousel__btn" type="button" data-bs-target="#foodoraTestimonialCarousel" data-bs-slide="next" aria-label="Next testimonial">
+              <i class="bi bi-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CHEFS
+    ============================================================= -->
+    <section class="foodora-section foodora-chefs" id="chefs">
+      <div class="container">
+        <div class="foodora-section__head foodora-reveal">
+          <span class="foodora-eyebrow"><i class="bi bi-people-fill"></i> The Team</span>
+          <h2 class="foodora-section__title">Meet Our Expert Chefs</h2>
+          <p class="foodora-section__subtitle">The hands and hearts behind every plate we serve.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3 foodora-reveal" style="--d:0ms">
+            <article class="foodora-chef">
+              <div class="foodora-chef__media">
+                <img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=700&q=80" alt="Chef Marco Rossi" loading="lazy" />
+                <div class="foodora-chef__social">
+                  <a href="#" aria-label="Chef Marco on Instagram"><i class="bi bi-instagram"></i></a>
+                  <a href="#" aria-label="Chef Marco on Facebook"><i class="bi bi-facebook"></i></a>
+                  <a href="#" aria-label="Chef Marco on X"><i class="bi bi-twitter-x"></i></a>
+                </div>
+              </div>
+              <div class="foodora-chef__body">
+                <h3 class="foodora-chef__name">Marco Rossi</h3>
+                <span class="foodora-chef__role">Executive Chef</span>
+                <p class="foodora-chef__text">Italian-trained, 18 years in fine dining. Master of handmade pasta.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 foodora-reveal" style="--d:90ms">
+            <article class="foodora-chef">
+              <div class="foodora-chef__media">
+                <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=700&q=80" alt="Chef Priya Menon" loading="lazy" />
+                <div class="foodora-chef__social">
+                  <a href="#" aria-label="Chef Priya on Instagram"><i class="bi bi-instagram"></i></a>
+                  <a href="#" aria-label="Chef Priya on Facebook"><i class="bi bi-facebook"></i></a>
+                  <a href="#" aria-label="Chef Priya on X"><i class="bi bi-twitter-x"></i></a>
+                </div>
+              </div>
+              <div class="foodora-chef__body">
+                <h3 class="foodora-chef__name">Priya Menon</h3>
+                <span class="foodora-chef__role">Head of Indian Cuisine</span>
+                <p class="foodora-chef__text">Brings regional Indian flavours to a modern, refined table.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 foodora-reveal" style="--d:180ms">
+            <article class="foodora-chef">
+              <div class="foodora-chef__media">
+                <img src="https://images.unsplash.com/photo-1595273670150-bd0c3c392e46?auto=format&fit=crop&w=700&q=80" alt="Chef Daniel Okafor" loading="lazy" />
+                <div class="foodora-chef__social">
+                  <a href="#" aria-label="Chef Daniel on Instagram"><i class="bi bi-instagram"></i></a>
+                  <a href="#" aria-label="Chef Daniel on Facebook"><i class="bi bi-facebook"></i></a>
+                  <a href="#" aria-label="Chef Daniel on X"><i class="bi bi-twitter-x"></i></a>
+                </div>
+              </div>
+              <div class="foodora-chef__body">
+                <h3 class="foodora-chef__name">Daniel Okafor</h3>
+                <span class="foodora-chef__role">Grill Master</span>
+                <p class="foodora-chef__text">Flame-grilling specialist with a passion for perfect char.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 foodora-reveal" style="--d:270ms">
+            <article class="foodora-chef">
+              <div class="foodora-chef__media">
+                <img src="https://images.unsplash.com/photo-1607631568010-a87245c0daf8?auto=format&fit=crop&w=700&q=80" alt="Chef Sofia Almeida" loading="lazy" />
+                <div class="foodora-chef__social">
+                  <a href="#" aria-label="Chef Sofia on Instagram"><i class="bi bi-instagram"></i></a>
+                  <a href="#" aria-label="Chef Sofia on Facebook"><i class="bi bi-facebook"></i></a>
+                  <a href="#" aria-label="Chef Sofia on X"><i class="bi bi-twitter-x"></i></a>
+                </div>
+              </div>
+              <div class="foodora-chef__body">
+                <h3 class="foodora-chef__name">Sofia Almeida</h3>
+                <span class="foodora-chef__role">Pastry Chef</span>
+                <p class="foodora-chef__text">Creates desserts that look like art and taste like home.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         RESERVATION
+    ============================================================= -->
+    <section class="foodora-section foodora-reservation" id="reservation">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="foodora-reservation__card foodora-reveal">
+              <div class="row g-0">
+                <div class="col-lg-5">
+                  <div class="foodora-reservation__aside">
+                    <span class="foodora-eyebrow foodora-eyebrow--light"><i class="bi bi-calendar-check-fill"></i> Reservations</span>
+                    <h2 class="foodora-reservation__title">Reserve Your Perfect Dining Experience</h2>
+                    <p class="foodora-reservation__text">
+                      Tell us when you're coming and we'll have the table ready — and the kitchen warm.
+                    </p>
+                    <ul class="foodora-reservation__info">
+                      <li><i class="bi bi-clock"></i> Open daily · 10:00 AM – 11:00 PM</li>
+                      <li><i class="bi bi-telephone"></i> +91 98765 43210</li>
+                      <li><i class="bi bi-geo-alt"></i> 24 Gourmet Street, Bengaluru</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="col-lg-7">
+                  <form class="foodora-form" id="foodoraReservationForm" novalidate>
+                    <div class="row g-3">
+                      <div class="col-md-6">
+                        <label class="foodora-form__label" for="resName">Full Name</label>
+                        <input type="text" class="foodora-form__input" id="resName" name="name" placeholder="Your full name" required />
+                        <small class="foodora-form__error" data-error-for="resName"></small>
+                      </div>
+
+                      <div class="col-md-6">
+                        <label class="foodora-form__label" for="resEmail">Email Address</label>
+                        <input type="email" class="foodora-form__input" id="resEmail" name="email" placeholder="you@example.com" required />
+                        <small class="foodora-form__error" data-error-for="resEmail"></small>
+                      </div>
+
+                      <div class="col-md-6">
+                        <label class="foodora-form__label" for="resPhone">Phone Number</label>
+                        <input type="tel" class="foodora-form__input" id="resPhone" name="phone" placeholder="+91 98765 43210" required />
+                        <small class="foodora-form__error" data-error-for="resPhone"></small>
+                      </div>
+
+                      <div class="col-md-6">
+                        <label class="foodora-form__label" for="resGuests">Number of Guests</label>
+                        <select class="foodora-form__input" id="resGuests" name="guests" required>
+                          <option value="">Select guests</option>
+                          <option value="1">1 Guest</option>
+                          <option value="2">2 Guests</option>
+                          <option value="3">3 Guests</option>
+                          <option value="4">4 Guests</option>
+                          <option value="5">5 Guests</option>
+                          <option value="6">6 Guests</option>
+                          <option value="7">7+ Guests</option>
+                        </select>
+                        <small class="foodora-form__error" data-error-for="resGuests"></small>
+                      </div>
+
+                      <div class="col-md-6">
+                        <label class="foodora-form__label" for="resDate">Reservation Date</label>
+                        <input type="date" class="foodora-form__input" id="resDate" name="date" required />
+                        <small class="foodora-form__error" data-error-for="resDate"></small>
+                      </div>
+
+                      <div class="col-md-6">
+                        <label class="foodora-form__label" for="resTime">Reservation Time</label>
+                        <input type="time" class="foodora-form__input" id="resTime" name="time" required />
+                        <small class="foodora-form__error" data-error-for="resTime"></small>
+                      </div>
+
+                      <div class="col-12">
+                        <label class="foodora-form__label" for="resRequest">Special Request</label>
+                        <textarea class="foodora-form__input foodora-form__input--area" id="resRequest" name="request" rows="3" placeholder="Allergies, celebrations, seating preference…"></textarea>
+                      </div>
+
+                      <div class="col-12">
+                        <button type="submit" class="foodora-btn foodora-btn--primary foodora-btn--lg foodora-btn--block">
+                          Confirm Reservation <i class="bi bi-check2-circle"></i>
+                        </button>
+                        <p class="foodora-form__note">
+                          <i class="bi bi-info-circle"></i> Demo form — this is a frontend confirmation only. No reservation is stored.
+                        </p>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT / LOCATION
+    ============================================================= -->
+    <section class="foodora-section foodora-contact" id="contact">
+      <div class="container">
+        <div class="foodora-section__head foodora-reveal">
+          <span class="foodora-eyebrow"><i class="bi bi-geo-alt-fill"></i> Find Us</span>
+          <h2 class="foodora-section__title">Visit Our Restaurant</h2>
+          <p class="foodora-section__subtitle">We'd love to see you. Drop by, call, or send us a message.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <div class="foodora-contact__cards">
+              <div class="foodora-contact__card foodora-reveal" style="--d:0ms">
+                <span class="foodora-contact__icon"><i class="bi bi-geo-alt-fill"></i></span>
+                <div>
+                  <h3>Our Address</h3>
+                  <p>24 Gourmet Street, Indiranagar<br />Bengaluru, Karnataka 560038</p>
+                </div>
+              </div>
+
+              <div class="foodora-contact__card foodora-reveal" style="--d:80ms">
+                <span class="foodora-contact__icon"><i class="bi bi-telephone-fill"></i></span>
+                <div>
+                  <h3>Phone</h3>
+                  <p><a href="tel:+919876543210">+91 98765 43210</a><br /><a href="tel:+918041234567">+91 80 4123 4567</a></p>
+                </div>
+              </div>
+
+              <div class="foodora-contact__card foodora-reveal" style="--d:160ms">
+                <span class="foodora-contact__icon"><i class="bi bi-envelope-fill"></i></span>
+                <div>
+                  <h3>Email</h3>
+                  <p><a href="mailto:hello@foodora.example">hello@foodora.example</a><br /><a href="mailto:orders@foodora.example">orders@foodora.example</a></p>
+                </div>
+              </div>
+
+              <div class="foodora-contact__card foodora-reveal" style="--d:240ms">
+                <span class="foodora-contact__icon"><i class="bi bi-clock-fill"></i></span>
+                <div>
+                  <h3>Opening Hours</h3>
+                  <p>Mon – Fri: 10:00 AM – 11:00 PM<br />Sat – Sun: 9:00 AM – 12:00 AM</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="foodora-contact__right foodora-reveal foodora-reveal--right">
+              <div class="foodora-map">
+                <iframe
+                  title="Foodora restaurant location map"
+                  src="https://www.google.com/maps?q=Indiranagar,Bengaluru,Karnataka&output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen></iframe>
+              </div>
+
+              <form class="foodora-form foodora-form--contact" id="foodoraContactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <input type="text" class="foodora-form__input" id="conName" placeholder="Your name" required />
+                    <small class="foodora-form__error" data-error-for="conName"></small>
+                  </div>
+                  <div class="col-md-6">
+                    <input type="email" class="foodora-form__input" id="conEmail" placeholder="Your email" required />
+                    <small class="foodora-form__error" data-error-for="conEmail"></small>
+                  </div>
+                  <div class="col-12">
+                    <textarea class="foodora-form__input foodora-form__input--area" id="conMessage" rows="4" placeholder="Your message" required></textarea>
+                    <small class="foodora-form__error" data-error-for="conMessage"></small>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="foodora-btn foodora-btn--primary">
+                      Send Message <i class="bi bi-send"></i>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         NEWSLETTER
+    ============================================================= -->
+    <section class="foodora-newsletter">
+      <div class="container">
+        <div class="foodora-newsletter__card foodora-reveal">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <span class="foodora-eyebrow foodora-eyebrow--light"><i class="bi bi-envelope-paper-fill"></i> Newsletter</span>
+              <h2 class="foodora-newsletter__title">Get Delicious Updates</h2>
+              <p class="foodora-newsletter__text">
+                Subscribe to receive exclusive offers, new dishes and special discounts.
+              </p>
+            </div>
+            <div class="col-lg-6">
+              <form class="foodora-newsletter__form" id="foodoraNewsletterForm" novalidate>
+                <div class="foodora-newsletter__field">
+                  <i class="bi bi-envelope"></i>
+                  <input type="email" id="foodoraNewsletterEmail" placeholder="Enter your email address" aria-label="Email address" required />
+                  <button type="submit" class="foodora-btn foodora-btn--primary">Subscribe</button>
+                </div>
+                <small class="foodora-form__error" data-error-for="foodoraNewsletterEmail"></small>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================= -->
+  <footer class="foodora-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4 col-md-6">
+          <a href="#home" class="foodora-logo foodora-logo--footer">
+            <span class="foodora-logo__mark"><i class="bi bi-egg-fried"></i></span>
+            <span class="foodora-logo__text">Food<span>ora</span></span>
+          </a>
+          <p class="foodora-footer__text">
+            Fresh Flavours. Unforgettable Moments. A modern restaurant serving honest food,
+            prepared with care and served with heart since 2015.
+          </p>
+          <div class="foodora-footer__social">
+            <a href="#" aria-label="Foodora on Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Foodora on Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Foodora on X"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="Foodora on YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <h4 class="foodora-footer__title">Quick Links</h4>
+          <ul class="foodora-footer__links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#chefs">Our Chefs</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-6">
+          <h4 class="foodora-footer__title">Our Menu</h4>
+          <ul class="foodora-footer__links">
+            <li><a href="#menu">Burgers</a></li>
+            <li><a href="#menu">Pizza</a></li>
+            <li><a href="#menu">Pasta</a></li>
+            <li><a href="#menu">Indian Food</a></li>
+            <li><a href="#menu">Desserts</a></li>
+            <li><a href="#menu">Beverages</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h4 class="foodora-footer__title">Contact Information</h4>
+          <ul class="foodora-footer__contact">
+            <li><i class="bi bi-geo-alt"></i> 24 Gourmet Street, Indiranagar, Bengaluru 560038</li>
+            <li><i class="bi bi-telephone"></i> <a href="tel:+919876543210">+91 98765 43210</a></li>
+            <li><i class="bi bi-envelope"></i> <a href="mailto:hello@foodora.example">hello@foodora.example</a></li>
+            <li><i class="bi bi-clock"></i> Mon – Sun: 10:00 AM – 11:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="foodora-footer__bottom">
+        <p>&copy; <span id="foodoraYear">2026</span> Foodora. All rights reserved.</p>
+        <ul class="foodora-footer__legal">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms and Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       CART OFFCANVAS
+  ============================================================= -->
+  <div class="offcanvas offcanvas-end foodora-cart" tabindex="-1" id="foodoraCartPanel" aria-labelledby="foodoraCartLabel">
+    <div class="offcanvas-header foodora-cart__header">
+      <h2 class="offcanvas-title" id="foodoraCartLabel">
+        <i class="bi bi-bag"></i> Your Order
+      </h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close cart"></button>
+    </div>
+
+    <div class="offcanvas-body foodora-cart__body">
+      <div class="foodora-cart__empty" id="foodoraCartEmpty">
+        <i class="bi bi-bag-x"></i>
+        <h3>Your cart is empty</h3>
+        <p>Add something delicious from our menu.</p>
+        <button class="foodora-btn foodora-btn--primary" data-bs-dismiss="offcanvas" type="button">Browse Menu</button>
+      </div>
+
+      <div class="foodora-cart__items" id="foodoraCartItems"></div>
+    </div>
+
+    <div class="foodora-cart__footer" id="foodoraCartFooter" hidden>
+      <div class="foodora-cart__row">
+        <span>Subtotal</span>
+        <strong id="foodoraCartSubtotal">₹0</strong>
+      </div>
+      <div class="foodora-cart__row">
+        <span>Delivery</span>
+        <strong id="foodoraCartDelivery">₹0</strong>
+      </div>
+      <div class="foodora-cart__row foodora-cart__row--total">
+        <span>Total</span>
+        <strong id="foodoraCartTotal">₹0</strong>
+      </div>
+      <button class="foodora-btn foodora-btn--primary foodora-btn--block" id="foodoraCheckoutBtn" type="button">
+        Proceed to Checkout <i class="bi bi-arrow-right"></i>
+      </button>
+      <button class="foodora-btn foodora-btn--ghost foodora-btn--block" id="foodoraClearCart" type="button">
+        Clear Cart
+      </button>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       LIGHTBOX
+  ============================================================= -->
+  <div class="foodora-lightbox" id="foodoraLightbox" role="dialog" aria-modal="true" aria-label="Image gallery viewer" hidden>
+    <button class="foodora-lightbox__close" id="foodoraLightboxClose" aria-label="Close gallery"><i class="bi bi-x-lg"></i></button>
+    <button class="foodora-lightbox__nav foodora-lightbox__nav--prev" id="foodoraLightboxPrev" aria-label="Previous image"><i class="bi bi-chevron-left"></i></button>
+    <figure class="foodora-lightbox__figure">
+      <img src="" alt="" id="foodoraLightboxImg" />
+      <figcaption id="foodoraLightboxCaption"></figcaption>
+    </figure>
+    <button class="foodora-lightbox__nav foodora-lightbox__nav--next" id="foodoraLightboxNext" aria-label="Next image"><i class="bi bi-chevron-right"></i></button>
+  </div>
+
+  <!-- Toast notifications -->
+  <div class="foodora-toast-stack" id="foodoraToastStack" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Back to top -->
+  <button class="foodora-backtop" id="foodoraBackTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <noscript>
+    <div class="foodora-noscript">Foodora works best with JavaScript enabled.</div>
+  </noscript>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Observer.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

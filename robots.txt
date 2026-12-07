@@ -9,4 +9,4 @@ Allow: /
 
 # Crawl-delay is intentionally omitted; Cloudflare and Google ignore it.
 
-Sitemap: https://arun12334.github.io/codevexa/sitemap.xml
+Sitemap: https://codevexa.info-codevexa.workers.dev/sitemap.xml

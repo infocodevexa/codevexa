@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#087E8B" />
+  <title>Book a Dental Appointment | SmileCare Dental Clinic</title>
+  <meta name="description" content="Book your dental appointment at SmileCare. Choose your treatment, pick a specialist and select a preferred date and time. We confirm every request by phone." />
+  <link rel="canonical" href="https://www.smilecare-dental.example/appointment.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Book a Dental Appointment | SmileCare" />
+  <meta property="og:description" content="Choose your treatment, pick a specialist and select a time that suits you." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<a class="sc-skip-link" href="#main">Skip to main content</a>
+
+<header class="sc-header" id="scHeader">
+  <div class="container sc-header__inner">
+    <a href="index.html" class="sc-logo" aria-label="SmileCare Dental Clinic — home">
+      <span class="sc-logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2C9.5 2 8.2 3 6.9 3 5.2 3 3.5 4.4 3.5 7.2c0 2.1.6 3.6 1.1 5.4.4 1.4.6 2.7.8 4.4.2 1.9.6 3 1.6 3 1.1 0 1.3-1.2 1.6-3.1.3-1.8.6-3.4 1.9-3.4s1.6 1.6 1.9 3.4c.3 1.9.5 3.1 1.6 3.1 1 0 1.4-1.1 1.6-3 .2-1.7.4-3 .8-4.4.5-1.8 1.1-3.3 1.1-5.4C20.5 4.4 18.8 3 17.1 3 15.8 3 14.5 2 12 2z"/></svg>
+      </span>
+      <span class="sc-logo__text">
+        <span class="sc-logo__name">SmileCare</span>
+        <span class="sc-logo__tag">Dental Clinic</span>
+      </span>
+    </a>
+
+    <nav class="sc-nav" id="scNav" aria-label="Main navigation">
+      <ul class="sc-nav__list">
+        <li><a class="sc-nav__link" href="index.html">Home</a></li>
+        <li><a class="sc-nav__link" href="about.html">About Us</a></li>
+        <li><a class="sc-nav__link" href="treatments.html">Treatments</a></li>
+        <li><a class="sc-nav__link" href="doctors.html">Our Doctors</a></li>
+        <li><a class="sc-nav__link" href="index.html#gallery">Gallery</a></li>
+        <li><a class="sc-nav__link" href="index.html#testimonials">Testimonials</a></li>
+        <li><a class="sc-nav__link" href="contact.html">Contact</a></li>
+      </ul>
+      <a href="appointment.html" class="sc-btn sc-btn--primary sc-nav__cta">Book Appointment</a>
+    </nav>
+
+    <div class="sc-header__actions">
+      <a href="tel:+919876543210" class="sc-header__phone"><i class="bi bi-telephone-fill"></i><span>+91 98765 43210</span></a>
+      <a href="appointment.html" class="sc-btn sc-btn--primary sc-header__cta">Book Appointment</a>
+      <button class="sc-burger" id="scMenuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="scNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="sc-nav-backdrop" id="scNavBackdrop"></div>
+
+<main id="main">
+
+  <section class="sc-page-hero">
+    <div class="container">
+      <span class="sc-eyebrow"><i class="bi bi-calendar2-check-fill"></i> Appointments</span>
+      <h1 class="sc-page-hero__title">Book Your Dental Appointment.</h1>
+      <p class="sc-page-hero__text">
+        Choose your treatment, pick a specialist and select a time that suits you. We confirm every
+        request by phone before the slot is reserved.
+      </p>
+      <ul class="sc-breadcrumb">
+        <li><a href="index.html">Home</a></li>
+        <li>Appointment</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sc-section sc-appointment" style="padding-top:0">
+    <div class="container">
+      <div class="sc-appointment__card sc-reveal">
+        <div class="row g-0">
+          <div class="col-lg-5">
+            <div class="sc-appointment__aside">
+              <span class="sc-eyebrow sc-eyebrow--light"><i class="bi bi-info-circle-fill"></i> Before You Book</span>
+              <h2>What Happens Next.</h2>
+              <p>Your request reaches our front desk immediately. A coordinator calls you to confirm the doctor, the slot and the estimated cost.</p>
+              <ul class="sc-appointment__list">
+                <li><i class="bi bi-clock"></i> Mon – Sat · 9:00 AM – 8:00 PM</li>
+                <li><i class="bi bi-telephone"></i> +91 98765 43210</li>
+                <li><i class="bi bi-geo-alt"></i> 24 Wellness Avenue, Indiranagar</li>
+                <li><i class="bi bi-shield-check"></i> Sterilised, single-use instruments</li>
+                <li><i class="bi bi-credit-card-2-front"></i> Written estimate before treatment</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <form class="sc-form" id="scAppointmentForm" novalidate>
+              <div class="sc-form__success" id="scAppointmentSuccess" hidden>
+                <i class="bi bi-check-circle-fill"></i>
+                <div>
+                  <strong>Request received (demo).</strong><br />
+                  This is a simulated submission — no appointment has been booked. A real booking
+                  requires a backend API and database integration.
+                </div>
+              </div>
+
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="sc-form__label" for="apName">Patient Full Name <span class="req">*</span></label>
+                  <input type="text" class="sc-form__input" id="apName" name="name" placeholder="Your full name" autocomplete="name" required />
+                  <small class="sc-form__error" data-error-for="apName"></small>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="sc-form__label" for="apPhone">Mobile Number <span class="req">*</span></label>
+                  <input type="tel" class="sc-form__input" id="apPhone" name="phone" placeholder="+91 98765 43210" autocomplete="tel" required />
+                  <small class="sc-form__error" data-error-for="apPhone"></small>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="sc-form__label" for="apEmail">Email Address <span class="req">*</span></label>
+                  <input type="email" class="sc-form__input" id="apEmail" name="email" placeholder="you@example.com" autocomplete="email" required />
+                  <small class="sc-form__error" data-error-for="apEmail"></small>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="sc-form__label" for="apTreatment">Select Treatment <span class="req">*</span></label>
+                  <select class="sc-form__input" id="apTreatment" name="treatment" required>
+                    <option value="">Choose a treatment</option>
+                    <option value="general-dentistry">General Dentistry</option>
+                    <option value="teeth-whitening">Teeth Whitening</option>
+                    <option value="dental-implants">Dental Implants</option>
+                    <option value="root-canal">Root Canal Treatment</option>
+                    <option value="orthodontics">Orthodontic Treatment</option>
+                    <option value="braces-aligners">Braces &amp; Aligners</option>
+                    <option value="cosmetic-dentistry">Cosmetic Dentistry</option>
+                    <option value="crowns-bridges">Dental Crowns &amp; Bridges</option>
+                    <option value="pediatric-dentistry">Pediatric Dentistry</option>
+                    <option value="wisdom-tooth">Wisdom Tooth Removal</option>
+                    <option value="gum-treatment">Gum Treatment</option>
+                    <option value="veneers">Dental Veneers</option>
+                  </select>
+                  <small class="sc-form__error" data-error-for="apTreatment"></small>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="sc-form__label" for="apDoctor">Select Doctor <span class="req">*</span></label>
+                  <select class="sc-form__input" id="apDoctor" name="doctor" required>
+                    <option value="">Choose a specialist</option>
+                    <option value="ananya-rao">Dr. Ananya Rao — Senior Dental Surgeon</option>
+                    <option value="meera-krishnan">Dr. Meera Krishnan — Orthodontist</option>
+                    <option value="rohan-mehta">Dr. Rohan Mehta — Cosmetic Dentist</option>
+                    <option value="kabir-shah">Dr. Kabir Shah — Implant Specialist</option>
+                    <option value="sneha-iyer">Dr. Sneha Iyer — Pediatric Dentist</option>
+                    <option value="aditya-nair">Dr. Aditya Nair — Endodontist</option>
+                    <option value="any">Any available specialist</option>
+                  </select>
+                  <small class="sc-form__error" data-error-for="apDoctor"></small>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="sc-form__label" for="apDate">Preferred Date <span class="req">*</span></label>
+                  <input type="date" class="sc-form__input" id="apDate" name="date" required />
+                  <small class="sc-form__error" data-error-for="apDate"></small>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="sc-form__label" for="apTime">Preferred Time <span class="req">*</span></label>
+                  <input type="time" class="sc-form__input" id="apTime" name="time" required />
+                  <small class="sc-form__error" data-error-for="apTime"></small>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="sc-form__label" for="apMessage">Additional Message</label>
+                  <input type="text" class="sc-form__input" id="apMessage" name="message" placeholder="Anything we should know?" />
+                </div>
+
+                <div class="col-12 d-flex flex-wrap gap-2 mt-2">
+                  <button type="submit" class="sc-btn sc-btn--primary" id="scAppointmentSubmit">
+                    <span class="sc-btn__label">Book Appointment</span>
+                    <i class="bi bi-arrow-right"></i>
+                  </button>
+                  <button type="reset" class="sc-btn sc-btn--ghost" id="scAppointmentReset">Reset Form</button>
+                </div>
+
+                <div class="col-12">
+                  <p class="sc-form__note">
+                    <i class="bi bi-info-circle"></i>
+                    Demo form — submissions are simulated in the browser. No appointment is confirmed
+                    until a booking backend verifies it.
+                  </p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What to expect -->
+  <section class="sc-section">
+    <div class="container">
+      <div class="sc-section__head sc-reveal">
+        <span class="sc-eyebrow"><i class="bi bi-signpost-split-fill"></i> Your Visit</span>
+        <h2 class="sc-section__title">What to Expect on the Day.</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3 sc-reveal" style="--d:0ms">
+          <div class="sc-pillar">
+            <span class="sc-pillar__icon"><i class="bi bi-1-circle-fill"></i></span>
+            <h3 class="sc-pillar__title">Arrive &amp; Check In</h3>
+            <p class="sc-pillar__text">Come 10 minutes early. Bring any previous X-rays or reports if you have them.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 sc-reveal" style="--d:80ms">
+          <div class="sc-pillar">
+            <span class="sc-pillar__icon"><i class="bi bi-2-circle-fill"></i></span>
+            <h3 class="sc-pillar__title">Examination</h3>
+            <p class="sc-pillar__text">A full oral examination with digital X-rays where clinically indicated.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 sc-reveal" style="--d:160ms">
+          <div class="sc-pillar">
+            <span class="sc-pillar__icon"><i class="bi bi-3-circle-fill"></i></span>
+            <h3 class="sc-pillar__title">Treatment Plan</h3>
+            <p class="sc-pillar__text">We show you the findings, explain the options and give a written estimate.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 sc-reveal" style="--d:240ms">
+          <div class="sc-pillar">
+            <span class="sc-pillar__icon"><i class="bi bi-4-circle-fill"></i></span>
+            <h3 class="sc-pillar__title">Begin Care</h3>
+            <p class="sc-pillar__text">Treatment starts only when you're ready — same day if you'd like, or scheduled later.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mini FAQ -->
+  <section class="sc-section sc-section--tint sc-faq">
+    <div class="container">
+      <div class="sc-section__head sc-reveal">
+        <span class="sc-eyebrow"><i class="bi bi-question-circle-fill"></i> Booking FAQ</span>
+        <h2 class="sc-section__title">Questions About Booking.</h2>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-9">
+          <div class="accordion sc-reveal" id="scBookingFaq">
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#bfaq1" aria-expanded="true" aria-controls="bfaq1">
+                  How quickly will you confirm my appointment?
+                </button>
+              </h3>
+              <div id="bfaq1" class="accordion-collapse collapse show" data-bs-parent="#scBookingFaq">
+                <div class="accordion-body">
+                  Our front desk calls within one working hour during clinic hours. Requests sent
+                  outside opening hours are confirmed the next morning.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#bfaq2" aria-expanded="false" aria-controls="bfaq2">
+                  Can I choose a specific doctor?
+                </button>
+              </h3>
+              <div id="bfaq2" class="accordion-collapse collapse" data-bs-parent="#scBookingFaq">
+                <div class="accordion-body">
+                  Yes — select them in the form. If their schedule is full we will offer the next
+                  available slot with them, or an equally qualified colleague if you prefer not to wait.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#bfaq3" aria-expanded="false" aria-controls="bfaq3">
+                  What if I need to reschedule?
+                </button>
+              </h3>
+              <div id="bfaq3" class="accordion-collapse collapse" data-bs-parent="#scBookingFaq">
+                <div class="accordion-body">
+                  Call or WhatsApp us at least 24 hours before your slot and we will move it free of
+                  charge. Late cancellations may incur a nominal fee for reserved surgical time.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#bfaq4" aria-expanded="false" aria-controls="bfaq4">
+                  Do you treat dental emergencies?
+                </button>
+              </h3>
+              <div id="bfaq4" class="accordion-collapse collapse" data-bs-parent="#scBookingFaq">
+                <div class="accordion-body">
+                  Yes. We keep same-day slots for severe pain, trauma and broken teeth. Call the clinic
+                  directly rather than using the form so we can prioritise you.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="sc-footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4 col-md-6">
+        <a href="index.html" class="sc-logo">
+          <span class="sc-logo__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2C9.5 2 8.2 3 6.9 3 5.2 3 3.5 4.4 3.5 7.2c0 2.1.6 3.6 1.1 5.4.4 1.4.6 2.7.8 4.4.2 1.9.6 3 1.6 3 1.1 0 1.3-1.2 1.6-3.1.3-1.8.6-3.4 1.9-3.4s1.6 1.6 1.9 3.4c.3 1.9.5 3.1 1.6 3.1 1 0 1.4-1.1 1.6-3 .2-1.7.4-3 .8-4.4.5-1.8 1.1-3.3 1.1-5.4C20.5 4.4 18.8 3 17.1 3 15.8 3 14.5 2 12 2z"/></svg>
+          </span>
+          <span class="sc-logo__text">
+            <span class="sc-logo__name">SmileCare</span>
+            <span class="sc-logo__tag">Dental Clinic</span>
+          </span>
+        </a>
+        <p class="sc-footer__text">A multi-speciality dental clinic delivering comfortable, evidence-based care — from routine check-ups to complete smile makeovers.</p>
+        <div class="sc-socials mt-3">
+          <a href="#" aria-label="SmileCare on Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="SmileCare on Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="SmileCare on YouTube"><i class="bi bi-youtube"></i></a>
+          <a href="#" aria-label="SmileCare on LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6 col-6">
+        <h4 class="sc-footer__title">Quick Links</h4>
+        <ul class="sc-footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="treatments.html">Treatments</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6 col-6">
+        <h4 class="sc-footer__title">Popular Treatments</h4>
+        <ul class="sc-footer__links">
+          <li><a href="treatments.html#dental-implants">Dental Implants</a></li>
+          <li><a href="treatments.html#teeth-whitening">Teeth Whitening</a></li>
+          <li><a href="treatments.html#root-canal">Root Canal</a></li>
+          <li><a href="treatments.html#braces-aligners">Braces</a></li>
+          <li><a href="treatments.html#cosmetic-dentistry">Cosmetic Dentistry</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h4 class="sc-footer__title">Contact Information</h4>
+        <ul class="sc-footer__contact">
+          <li><i class="bi bi-geo-alt"></i> 24 Wellness Avenue, Indiranagar, Bengaluru 560038</li>
+          <li><i class="bi bi-telephone"></i> <a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><i class="bi bi-envelope"></i> <a href="mailto:hello@smilecare-dental.example">hello@smilecare-dental.example</a></li>
+          <li><i class="bi bi-clock"></i> Mon – Sat: 9:00 AM – 8:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sc-footer__bottom">
+      <p>&copy; <span id="scYear">2026</span> SmileCare Dental Clinic. All rights reserved.</p>
+      <ul class="sc-footer__legal">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<div class="sc-toast-stack" id="scToastStack" aria-live="polite" aria-atomic="true"></div>
+<button class="sc-backtop" id="scBackTop" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<noscript><div class="sc-noscript">SmileCare works best with JavaScript enabled.</div></noscript>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

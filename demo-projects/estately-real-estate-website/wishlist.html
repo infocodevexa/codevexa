@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saved Properties | Estately</title>
+<meta name="description" content="Your shortlisted Estately properties, saved in this browser so you can return to them while you decide.">
+<meta name="theme-color" content="#1B2522">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Estately">
+<meta property="og:title" content="Saved Properties | Estately">
+<meta property="og:description" content="Keep your shortlist in one place while you compare options.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=72">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231B2522'/%3E%3Cpath d='M6 14 16 6l10 8v12H6z' fill='none' stroke='%23C7A66A' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="saved" data-page-wishlist>
+
+<div class="page-loader"><div class="loader-inner"><div class="loader-text">Estately</div><div class="loader-bar"><span></span></div></div></div>
+<div class="scroll-progress"></div>
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="page-hero-bg"><img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1800&q=70" alt="" onerror="EST.imgFallback(this)"></div>
+    <div class="container page-hero-inner">
+      <nav class="breadcrumb-est" aria-label="Breadcrumb"><a href="index.html">Home</a><i class="bi bi-chevron-right"></i><span>Saved</span></nav>
+      <h1>Your Shortlist</h1>
+      <p><span id="wishCount">0</span> propert<span id="wishPlural">ies</span> saved in this browser.</p>
+    </div>
+  </section>
+
+  <section class="section-sm">
+    <div class="container">
+      <div id="wishlistEmpty" class="hide"></div>
+      <div class="grid grid-3" id="wishlistGrid"></div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<div id="bottom-nav"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/property-data.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/navigation.js" defer></script>
+<script src="assets/js/animations.js" defer></script>
+<script src="assets/js/wishlist.js" defer></script>
+</body>
+</html>

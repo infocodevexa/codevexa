@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#159447" />
+  <title>Checkout — FreshCart</title>
+  <meta name="description" content="Complete your FreshCart order: choose a delivery address, pick a delivery slot, select a demo payment method and place your order." />
+  <link rel="canonical" href="https://www.freshcart.example/checkout.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Checkout — FreshCart" />
+  <meta property="og:description" content="Choose an address, delivery slot and payment method." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=80" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+<body>
+
+<a class="fc-skip-link" href="#main">Skip to main content</a>
+
+<div class="fc-announce">
+  <div class="container fc-announce__inner">
+    <span><i class="bi bi-truck"></i> Free delivery on orders above ₹499</span>
+    <span class="fc-announce__mid"><i class="bi bi-shield-lock-fill"></i> Secure demo checkout — no real payment</span>
+    <a href="contact.html"><i class="bi bi-headset"></i> +91 98765 43210</a>
+  </div>
+</div>
+
+<header class="fc-header" id="fcHeader">
+  <div class="container">
+    <div class="fc-header__main">
+      <a href="index.html" class="fc-logo" aria-label="FreshCart home">
+        <span class="fc-logo__mark"><i class="bi bi-basket3-fill"></i></span>
+        <span class="fc-logo__text">
+          <span class="fc-logo__name">Fresh<span>Cart</span></span>
+          <span class="fc-logo__tag">Groceries in minutes</span>
+        </span>
+      </a>
+      <form class="fc-search" id="fcSearchForm" role="search">
+        <i class="bi bi-search"></i>
+        <input class="fc-search__input" id="fcSearchInput" type="search"
+               placeholder="Search for vegetables, fruits, groceries..." aria-label="Search products" autocomplete="off" />
+        <button class="fc-search__btn" type="submit">Search</button>
+        <div class="fc-suggest" id="fcSuggest" role="listbox" aria-label="Search suggestions"></div>
+      </form>
+      <div class="fc-header__actions">
+        <button class="fc-loc" type="button" aria-label="Change delivery location">
+          <i class="bi bi-geo-alt-fill"></i>
+          <span class="fc-loc__text">
+            <span class="fc-loc__label">Deliver to</span>
+            <span class="fc-loc__value">Indiranagar 560038</span>
+          </span>
+        </button>
+        <a href="orders.html" class="fc-icon-btn" aria-label="My account"><i class="bi bi-person"></i></a>
+        <a href="wishlist.html" class="fc-icon-btn" aria-label="Wishlist">
+          <i class="bi bi-heart"></i><span class="fc-count" data-wish-count hidden>0</span>
+        </a>
+        <a href="cart.html" class="fc-icon-btn" aria-label="Shopping cart">
+          <i class="bi bi-bag"></i><span class="fc-count" id="fcCartCount" data-cart-count hidden>0</span>
+        </a>
+        <button class="fc-burger" id="fcMenuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="fcNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <nav class="fc-nav" id="fcNav" aria-label="Main navigation">
+    <div class="container fc-nav__inner">
+      <ul class="fc-nav__list">
+        <li><a class="fc-nav__link" href="index.html">Home</a></li>
+        <li class="fc-nav__dropdown" id="fcNavDropdown">
+          <button class="fc-nav__link" id="fcNavDropdownBtn" type="button" aria-expanded="false">
+            All Categories <i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="fc-nav__menu" id="fcNavCategories"></div>
+        </li>
+        <li><a class="fc-nav__link" href="products.html?category=fruits">Fruits &amp; Vegetables</a></li>
+        <li><a class="fc-nav__link" href="products.html?category=dairy">Dairy &amp; Bakery</a></li>
+        <li><a class="fc-nav__link" href="products.html?category=snacks">Snacks</a></li>
+        <li><a class="fc-nav__link" href="products.html?category=beverages">Beverages</a></li>
+        <li><a class="fc-nav__link" href="products.html?category=household">Household</a></li>
+        <li><a class="fc-nav__link" href="index.html#offers">Offers</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<div class="fc-nav-backdrop" id="fcNavBackdrop"></div>
+
+<main id="main">
+
+  <section class="fc-pagehead">
+    <div class="container">
+      <h1>Checkout</h1>
+      <p>Four quick steps. This is a demo checkout — no payment is taken and no order is dispatched.</p>
+      <ul class="fc-breadcrumb">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li>Checkout</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ==================== CHECKOUT ==================== -->
+  <section class="fc-section" id="fcCheckoutMain">
+    <div class="container">
+
+      <div class="fc-steps" role="tablist" aria-label="Checkout steps">
+        <div class="fc-step is-active" data-step-indicator="1">
+          <span class="fc-step__num">1</span><span>Delivery Address</span>
+        </div>
+        <div class="fc-step" data-step-indicator="2">
+          <span class="fc-step__num">2</span><span>Delivery Schedule</span>
+        </div>
+        <div class="fc-step" data-step-indicator="3">
+          <span class="fc-step__num">3</span><span>Payment Method</span>
+        </div>
+        <div class="fc-step" data-step-indicator="4">
+          <span class="fc-step__num">4</span><span>Review &amp; Place</span>
+        </div>
+      </div>
+
+      <div class="fc-checkout-layout">
+
+        <div>
+          <!-- STEP 1: ADDRESS -->
+          <div data-step-panel="1">
+            <div class="fc-panel-card">
+              <h2 class="fc-panel-card__title"><i class="bi bi-geo-alt-fill"></i> Delivery Address</h2>
+
+              <div id="fcAddressList"></div>
+
+              <button class="fc-btn fc-btn--outline fc-btn--sm" id="fcAddAddressBtn" type="button">
+                <i class="bi bi-plus-lg"></i> Add a new address
+              </button>
+
+              <form id="fcAddressForm" hidden novalidate style="margin-top:1rem">
+                <div class="row g-2">
+                  <div class="col-md-6">
+                    <div class="fc-field">
+                      <label class="fc-field__label" for="fcAddrName">Customer Name <span class="req">*</span></label>
+                      <input class="fc-input" id="fcAddrName" type="text" placeholder="Full name" autocomplete="name" />
+                      <small class="fc-field__error" data-error-for="fcAddrName"></small>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="fc-field">
+                      <label class="fc-field__label" for="fcAddrPhone">Mobile Number <span class="req">*</span></label>
+                      <input class="fc-input" id="fcAddrPhone" type="tel" placeholder="10-digit mobile" autocomplete="tel" />
+                      <small class="fc-field__error" data-error-for="fcAddrPhone"></small>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="fc-field">
+                      <label class="fc-field__label" for="fcAddrHouse">House / Flat Number <span class="req">*</span></label>
+                      <input class="fc-input" id="fcAddrHouse" type="text" placeholder="e.g. Flat 402, Block B" />
+                      <small class="fc-field__error" data-error-for="fcAddrHouse"></small>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="fc-field">
+                      <label class="fc-field__label" for="fcAddrStreet">Street / Area <span class="req">*</span></label>
+                      <input class="fc-input" id="fcAddrStreet" type="text" placeholder="e.g. 12th Main Road" />
+                      <small class="fc-field__error" data-error-for="fcAddrStreet"></small>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="fc-field">
+                      <label class="fc-field__label" for="fcAddrLandmark">Landmark</label>
+                      <input class="fc-input" id="fcAddrLandmark" type="text" placeholder="Optional" />
+                      <small class="fc-field__error" data-error-for="fcAddrLandmark"></small>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="fc-field">
+                      <label class="fc-field__label" for="fcAddrCity">City <span class="req">*</span></label>
+                      <input class="fc-input" id="fcAddrCity" type="text" placeholder="Bengaluru" />
+                      <small class="fc-field__error" data-error-for="fcAddrCity"></small>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="fc-field">
+                      <label class="fc-field__label" for="fcAddrState">State <span class="req">*</span></label>
+                      <input class="fc-input" id="fcAddrState" type="text" placeholder="Karnataka" />
+                      <small class="fc-field__error" data-error-for="fcAddrState"></small>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="fc-field">
+                      <label class="fc-field__label" for="fcAddrPin">PIN Code <span class="req">*</span></label>
+                      <input class="fc-input" id="fcAddrPin" type="text" inputmode="numeric" maxlength="6" placeholder="560038" />
+                      <small class="fc-field__error" data-error-for="fcAddrPin"></small>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex gap-2 mt-2">
+                  <button class="fc-btn fc-btn--primary fc-btn--sm" type="submit">Save Address</button>
+                  <button class="fc-btn fc-btn--ghost fc-btn--sm" id="fcAddressCancel" type="button">Cancel</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- STEP 2: SCHEDULE -->
+          <div data-step-panel="2" hidden>
+            <div class="fc-panel-card">
+              <h2 class="fc-panel-card__title"><i class="bi bi-clock-history"></i> Delivery Schedule</h2>
+              <p style="font-size:.82rem;color:var(--fc-muted);margin-bottom:.9rem">
+                Choose when you'd like your groceries delivered. Slots are demo data.
+              </p>
+              <div class="fc-slots" id="fcSlotList"></div>
+            </div>
+          </div>
+
+          <!-- STEP 3: PAYMENT -->
+          <div data-step-panel="3" hidden>
+            <div class="fc-panel-card">
+              <h2 class="fc-panel-card__title"><i class="bi bi-credit-card-2-front"></i> Payment Method</h2>
+              <p style="font-size:.82rem;color:var(--fc-muted);margin-bottom:.9rem">
+                Payment is simulated only. We never collect or store card numbers, CVV or banking credentials.
+              </p>
+              <div id="fcPaymentList"></div>
+            </div>
+          </div>
+
+          <!-- STEP 4: REVIEW -->
+          <div data-step-panel="4" hidden>
+            <div class="fc-panel-card">
+              <h2 class="fc-panel-card__title"><i class="bi bi-clipboard-check"></i> Review Your Order</h2>
+              <p style="font-size:.86rem;color:var(--fc-muted)">
+                Check the delivery address, slot and payment method you selected. Your full order
+                summary — including discounts and the final amount — is shown alongside.
+              </p>
+              <div class="fc-summary__row" style="padding:.5rem 0;border-top:1px solid var(--fc-border);margin-top:.6rem">
+                <span>Items in this order</span><span id="fcSumItemCount">0</span>
+              </div>
+              <p class="fc-summary__note" style="text-align:left;margin-top:.8rem">
+                <i class="bi bi-info-circle"></i>
+                Placing this order creates a <strong>demo record in your browser only</strong>. A real
+                store requires a secure backend, payment gateway and fulfilment integration.
+              </p>
+            </div>
+          </div>
+
+          <div class="fc-checkout-nav">
+            <button class="fc-btn fc-btn--ghost" id="fcStepBack" type="button" hidden>
+              <i class="bi bi-arrow-left"></i> Back
+            </button>
+            <button class="fc-btn fc-btn--primary" id="fcStepNext" type="button">
+              Continue <i class="bi bi-arrow-right"></i>
+            </button>
+            <button class="fc-btn fc-btn--primary" id="fcPlaceOrder" type="button" hidden>
+              <i class="bi bi-bag-check"></i> Place Demo Order
+            </button>
+          </div>
+        </div>
+
+        <!-- SUMMARY -->
+        <aside class="fc-summary">
+          <h2 class="fc-summary__title">Order Summary</h2>
+
+          <div class="fc-summary__row"><span>Subtotal (MRP)</span><span id="fcSumMrp">₹0</span></div>
+          <div class="fc-summary__row fc-summary__row--save"><span>Product discount</span><span id="fcSumProductDiscount">−₹0</span></div>
+          <div class="fc-summary__row"><span>Delivery charge</span><span id="fcSumDelivery">₹0</span></div>
+          <div class="fc-summary__row fc-summary__row--save" id="fcSumCouponRow" hidden>
+            <span>Coupon (<span id="fcSumCouponCode"></span>)</span>
+            <span id="fcSumCoupon">−₹0</span>
+          </div>
+
+          <div class="fc-summary__total"><span>Total payable</span><span id="fcSumTotal">₹0</span></div>
+
+          <div class="fc-freebar" id="fcFreeBar" hidden>
+            <span id="fcFreeBarText">Add ₹499 more for FREE delivery</span>
+            <div class="fc-freebar__track"><div class="fc-freebar__fill" id="fcFreeBarFill" style="width:0%"></div></div>
+          </div>
+
+          <div class="fc-coupon">
+            <form class="fc-coupon__form" id="fcCouponForm">
+              <label class="visually-hidden" for="fcCouponInput">Coupon code</label>
+              <input class="fc-coupon__input" id="fcCouponInput" type="text" placeholder="Enter coupon code" autocomplete="off" />
+              <button class="fc-btn fc-btn--dark fc-btn--sm" type="submit">Apply</button>
+            </form>
+            <div class="fc-coupon__applied" id="fcCouponApplied" hidden>
+              <i class="bi bi-check-circle-fill"></i>
+              <div>
+                <strong id="fcCouponAppliedCode">FRESH10</strong>
+                <div id="fcCouponAppliedDesc" style="font-size:.72rem"></div>
+              </div>
+              <button class="fc-coupon__remove" id="fcCouponRemove" type="button">Remove</button>
+            </div>
+            <p class="fc-coupon__msg" id="fcCouponMsg" role="status"></p>
+            <p class="fc-coupon__hint">Demo codes: <strong>FRESH10</strong> · <strong>SAVE50</strong> · <strong>WELCOME15</strong></p>
+          </div>
+
+          <a href="cart.html" class="fc-btn fc-btn--ghost fc-btn--block" style="margin-top:.8rem">
+            <i class="bi bi-arrow-left"></i> Back to Cart
+          </a>
+          <p class="fc-summary__note">Demo checkout — nothing is charged.</p>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONFIRMATION ==================== -->
+  <section class="fc-section" id="fcCheckoutConfirm" hidden>
+    <div class="container">
+      <div class="fc-confirm">
+        <div class="fc-confirm__icon"><i class="bi bi-check-lg"></i></div>
+        <h2>Demo Order Placed</h2>
+        <p>
+          Your order has been recorded in this browser only. No payment was taken and no delivery
+          has been scheduled.
+        </p>
+        <div class="fc-confirm__ref" id="fcOrderRef">FC-000000</div>
+        <div id="fcOrderConfirmSummary" style="text-align:left;margin-top:.6rem"></div>
+        <div class="fc-confirm__actions">
+          <a href="order-tracking.html" class="fc-btn fc-btn--primary">
+            Track This Order <i class="bi bi-arrow-right"></i>
+          </a>
+          <a href="orders.html" class="fc-btn fc-btn--outline">View All Orders</a>
+          <a href="products.html" class="fc-btn fc-btn--ghost">Continue Shopping</a>
+        </div>
+        <p class="fc-summary__note" style="margin-top:1rem">
+          <i class="bi bi-info-circle"></i> Production requires a secure backend, payment gateway
+          and fulfilment integration before orders can be treated as real.
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="fc-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6">
+        <a href="index.html" class="fc-logo">
+          <span class="fc-logo__mark"><i class="bi bi-basket3-fill"></i></span>
+          <span class="fc-logo__text">
+            <span class="fc-logo__name">Fresh<span>Cart</span></span>
+            <span class="fc-logo__tag">Groceries in minutes</span>
+          </span>
+        </a>
+        <p class="fc-footer__text">Fresh Groceries. Fast Delivery. Everyday Happiness. Your neighbourhood grocery store, now delivered to your door.</p>
+        <div class="fc-socials">
+          <a href="#" aria-label="FreshCart on Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="FreshCart on Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="FreshCart on X"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" aria-label="FreshCart on YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6 col-6">
+        <h4 class="fc-footer__title">Quick Links</h4>
+        <ul class="fc-footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="categories.html">All Categories</a></li>
+          <li><a href="products.html">All Products</a></li>
+          <li><a href="index.html#offers">Offers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-6 col-6">
+        <h4 class="fc-footer__title">Popular Categories</h4>
+        <ul class="fc-footer__links">
+          <li><a href="products.html?category=fruits">Fruits</a></li>
+          <li><a href="products.html?category=vegetables">Vegetables</a></li>
+          <li><a href="products.html?category=dairy">Dairy</a></li>
+          <li><a href="products.html?category=bakery">Bakery</a></li>
+          <li><a href="products.html?category=household">Household</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-6 col-6">
+        <h4 class="fc-footer__title">Customer Support</h4>
+        <ul class="fc-footer__links">
+          <li><a href="orders.html">My Account</a></li>
+          <li><a href="orders.html">My Orders</a></li>
+          <li><a href="order-tracking.html">Track Order</a></li>
+          <li><a href="contact.html">Return Policy</a></li>
+          <li><a href="contact.html">FAQs</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h4 class="fc-footer__title">Contact</h4>
+        <ul class="fc-footer__contact">
+          <li><i class="bi bi-geo-alt"></i> 24 Market Road, Indiranagar, Bengaluru 560038</li>
+          <li><i class="bi bi-telephone"></i> <a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><i class="bi bi-envelope"></i> <a href="mailto:support@freshcart.example">support@freshcart.example</a></li>
+          <li><i class="bi bi-clock"></i> Daily: 8:00 AM – 10:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fc-footer__bottom">
+      <p>&copy; <span id="fcYear">2026</span> FreshCart. All rights reserved.</p>
+      <ul class="fc-footer__legal">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms &amp; Conditions</a></li>
+        <li><a href="#">Refund Policy</a></li>
+      </ul>
+      <div class="fc-payments"><span>VISA</span><span>MASTERCARD</span><span>UPI</span><span>COD</span></div>
+    </div>
+  </div>
+</footer>
+
+<nav class="fc-bottomnav" aria-label="Mobile navigation">
+  <div class="fc-bottomnav__inner">
+    <a href="index.html"><i class="bi bi-house-door-fill"></i><span>Home</span></a>
+    <a href="categories.html"><i class="bi bi-grid-fill"></i><span>Categories</span></a>
+    <a href="wishlist.html"><i class="bi bi-heart-fill"></i><span>Wishlist</span></a>
+    <a href="orders.html"><i class="bi bi-receipt"></i><span>Orders</span></a>
+    <a href="contact.html"><i class="bi bi-person-fill"></i><span>Account</span></a>
+  </div>
+</nav>
+
+<div class="fc-toast-stack" id="fcToastStack" aria-live="polite" aria-atomic="true"></div>
+<button class="fc-backtop" id="fcBackTop" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<noscript><div class="fc-noscript">FreshCart works best with JavaScript enabled.</div></noscript>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

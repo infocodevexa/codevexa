@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>All Properties — Villas, Apartments &amp; Plots | Estately</title>
+<meta name="description" content="Search every Estately listing. Filter by category, location, price, bedrooms, furnishing and amenities, then sort by price, recency or popularity.">
+<meta name="theme-color" content="#1B2522">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Estately">
+<meta property="og:title" content="All Properties | Estately">
+<meta property="og:description" content="Filter and sort curated villas, apartments, penthouses and plots across six Indian cities.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=72">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231B2522'/%3E%3Cpath d='M6 14 16 6l10 8v12H6z' fill='none' stroke='%23C7A66A' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="properties">
+
+<div class="page-loader"><div class="loader-inner"><div class="loader-text">Estately</div><div class="loader-bar"><span></span></div></div></div>
+<div class="scroll-progress"></div>
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="page-hero-bg"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=70" alt="" onerror="EST.imgFallback(this)"></div>
+    <div class="container page-hero-inner">
+      <nav class="breadcrumb-est" aria-label="Breadcrumb"><a href="index.html">Home</a><i class="bi bi-chevron-right"></i><span>Properties</span></nav>
+      <h1>Find Your Perfect Property</h1>
+      <p>Twelve curated listings across six cities. Filter by lifestyle, budget and location.</p>
+    </div>
+  </section>
+
+  <section class="section-sm" id="listingTop">
+    <div class="container">
+      <div class="listing-layout">
+        <aside class="filter-sidebar" id="filterSidebar" aria-label="Property filters"></aside>
+
+        <div>
+          <div class="listing-toolbar">
+            <div style="display:flex;align-items:center;gap:10px;flex:1;min-width:200px">
+              <button class="btn-est-outline btn-sm filter-toggle-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#filterOffcanvas" aria-controls="filterOffcanvas">
+                <i class="bi bi-sliders"></i> Filters
+              </button>
+              <label class="sr-only" for="listingSearch">Search properties</label>
+              <input class="form-input" id="listingSearch" type="search" placeholder="Search location, project or type…" style="max-width:320px">
+            </div>
+            <div class="toolbar-right">
+              <span class="result-count" id="resultCount">Loading…</span>
+              <div class="view-toggle" role="group" aria-label="View mode">
+                <button type="button" id="viewGrid" class="is-active" aria-label="Grid view"><i class="bi bi-grid-3x3-gap"></i></button>
+                <button type="button" id="viewList" aria-label="List view"><i class="bi bi-list-ul"></i></button>
+              </div>
+              <label class="sr-only" for="sortSelect">Sort by</label>
+              <select class="sort-select" id="sortSelect">
+                <option value="popularity">Sort: Popularity</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="latest">Latest Listings</option>
+                <option value="rating">Highest Rated</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="chip-row" id="activeChips" style="margin-bottom:20px"></div>
+          <div class="grid grid-3" id="listingGrid"></div>
+          <div class="pagination-est" id="listingPagination"></div>
+          <div class="text-center" id="loadMoreWrap" style="margin-top:28px"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="offcanvas offcanvas-start filter-offcanvas" tabindex="-1" id="filterOffcanvas" aria-labelledby="filterOffcanvasLabel">
+    <div class="offcanvas-header">
+      <h2 class="offcanvas-title" id="filterOffcanvasLabel" style="font-size:1.1rem">Filters</h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close filters"></button>
+    </div>
+    <div class="offcanvas-body"><div id="filterOffcanvasBody"></div></div>
+    <div class="offcanvas-footer">
+      <button class="btn-est btn-block" type="button" data-bs-dismiss="offcanvas">Apply Filters</button>
+    </div>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+<div id="bottom-nav"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/property-data.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/navigation.js" defer></script>
+<script src="assets/js/animations.js" defer></script>
+<script src="assets/js/property-filters.js" defer></script>
+<script src="assets/js/property-listing.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#087E8B" />
+  <title>Dental Treatments &amp; Services | SmileCare Dental Clinic</title>
+  <meta name="description" content="Explore all dental treatments at SmileCare — general dentistry, teeth whitening, dental implants, root canal, braces, aligners, veneers, crowns, gum treatment and pediatric dentistry." />
+  <link rel="canonical" href="https://www.smilecare-dental.example/treatments.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Dental Treatments &amp; Services | SmileCare" />
+  <meta property="og:description" content="Complete dental care under one roof — 12 specialist treatments." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<a class="sc-skip-link" href="#main">Skip to main content</a>
+
+<header class="sc-header" id="scHeader">
+  <div class="container sc-header__inner">
+    <a href="index.html" class="sc-logo" aria-label="SmileCare Dental Clinic — home">
+      <span class="sc-logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2C9.5 2 8.2 3 6.9 3 5.2 3 3.5 4.4 3.5 7.2c0 2.1.6 3.6 1.1 5.4.4 1.4.6 2.7.8 4.4.2 1.9.6 3 1.6 3 1.1 0 1.3-1.2 1.6-3.1.3-1.8.6-3.4 1.9-3.4s1.6 1.6 1.9 3.4c.3 1.9.5 3.1 1.6 3.1 1 0 1.4-1.1 1.6-3 .2-1.7.4-3 .8-4.4.5-1.8 1.1-3.3 1.1-5.4C20.5 4.4 18.8 3 17.1 3 15.8 3 14.5 2 12 2z"/></svg>
+      </span>
+      <span class="sc-logo__text">
+        <span class="sc-logo__name">SmileCare</span>
+        <span class="sc-logo__tag">Dental Clinic</span>
+      </span>
+    </a>
+
+    <nav class="sc-nav" id="scNav" aria-label="Main navigation">
+      <ul class="sc-nav__list">
+        <li><a class="sc-nav__link" href="index.html">Home</a></li>
+        <li><a class="sc-nav__link" href="about.html">About Us</a></li>
+        <li><a class="sc-nav__link is-active" href="treatments.html">Treatments</a></li>
+        <li><a class="sc-nav__link" href="doctors.html">Our Doctors</a></li>
+        <li><a class="sc-nav__link" href="index.html#gallery">Gallery</a></li>
+        <li><a class="sc-nav__link" href="index.html#testimonials">Testimonials</a></li>
+        <li><a class="sc-nav__link" href="contact.html">Contact</a></li>
+      </ul>
+      <a href="appointment.html" class="sc-btn sc-btn--primary sc-nav__cta">Book Appointment</a>
+    </nav>
+
+    <div class="sc-header__actions">
+      <a href="tel:+919876543210" class="sc-header__phone"><i class="bi bi-telephone-fill"></i><span>+91 98765 43210</span></a>
+      <a href="appointment.html" class="sc-btn sc-btn--primary sc-header__cta">Book Appointment</a>
+      <button class="sc-burger" id="scMenuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="scNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="sc-nav-backdrop" id="scNavBackdrop"></div>
+
+<main id="main">
+
+  <section class="sc-page-hero">
+    <div class="container">
+      <span class="sc-eyebrow"><i class="bi bi-clipboard2-pulse-fill"></i> Our Treatments</span>
+      <h1 class="sc-page-hero__title">Complete Dental Care Under One Roof.</h1>
+      <p class="sc-page-hero__text">
+        Twelve specialist treatments delivered by a single coordinated team — so complex cases are
+        planned together, not handed between practices.
+      </p>
+      <ul class="sc-breadcrumb">
+        <li><a href="index.html">Home</a></li>
+        <li>Treatments</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- All treatments -->
+  <section class="sc-section">
+    <div class="container">
+      <div class="sc-filters sc-reveal" id="scTreatmentFilters" role="group" aria-label="Filter treatments">
+        <button class="sc-filter is-active" type="button" data-filter="all">All Treatments</button>
+        <button class="sc-filter" type="button" data-filter="general">General</button>
+        <button class="sc-filter" type="button" data-filter="cosmetic">Cosmetic</button>
+        <button class="sc-filter" type="button" data-filter="surgical">Surgical</button>
+        <button class="sc-filter" type="button" data-filter="orthodontic">Orthodontic</button>
+        <button class="sc-filter" type="button" data-filter="pediatric">Pediatric</button>
+      </div>
+
+      <div class="row g-4" id="scTreatmentGrid">
+
+        <div class="col-md-6 col-lg-4 sc-treatment-col sc-reveal" data-category="general" id="general-dentistry" style="--d:0ms">
+          <article class="sc-treatment">
+            <div class="sc-treatment__media">
+              <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=700&q=80" alt="General dentistry check-up" loading="lazy" />
+              <span class="sc-treatment__icon"><i class="bi bi-clipboard2-pulse"></i></span>
+            </div>
+            <div class="sc-treatment__body">
+              <h2 class="sc-treatment__title">General Dentistry</h2>
+              <p class="sc-treatment__text">Routine examinations, professional cleaning, fillings and preventive care that keeps problems small.</p>
+              <a href="appointment.html" class="sc-link-btn">Book This Treatment <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 sc-treatment-col sc-reveal" data-category="cosmetic" id="teeth-whitening" style="--d:80ms">
+          <article class="sc-treatment">
+            <div class="sc-treatment__media">
+              <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&fit=crop&w=700&q=80" alt="Teeth whitening treatment" loading="lazy" />
+              <span class="sc-treatment__icon"><i class="bi bi-brightness-high"></i></span>
+            </div>
+            <div class="sc-treatment__body">
+              <h2 class="sc-treatment__title">Teeth Whitening</h2>
+              <p class="sc-treatment__text">Safe, enamel-friendly whitening that lifts stains and brightens your smile in a single visit.</p>
+              <a href="appointment.html" class="sc-link-btn">Book This Treatment <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 sc-treatment-col sc-reveal" data-category="surgical" id="dental-implants" style="--d:160ms">
+          <article class="sc-treatment">
+            <div class="sc-treatment__media">
+              <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=700&q=80" alt="Dental implant treatment" loading="lazy" />
+              <span class="sc-treatment__icon"><i class="bi bi-screwdriver"></i></span>
+            </div>
+            <div class="sc-treatment__body">
+              <h2 class="sc-treatment__title">Dental Implants</h2>
+              <p class="sc-treatment__text">Permanent, natural-looking tooth replacement using titanium implants and custom crowns.</p>
+              <a href="appointment.html" class="sc-link-btn">Book This Treatment <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 sc-treatment-col sc-reveal" data-category="general" id="root-canal" style="--d:0ms">
+          <article class="sc-treatment">
+            <div class="sc-treatment__media">
+              <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=700&q=80" alt="Root canal treatment" loading="lazy" />
+              <span class="sc-treatment__icon"><i class="bi bi-activity"></i></span>
+            </div>
+            <div class="sc-treatment__body">
+              <h2 class="sc-treatment__title">Root Canal Treatment</h2>
+              <p class="sc-treatment__text">Gentle, often single-sitting root canal therapy that saves the tooth and ends the pain.</p>
+              <a href="appointment.html" class="sc-link-btn">Book This Treatment <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 sc-treatment-col sc-reveal" data-category="orthodontic" id="orthodontics" style="--d:80ms">
+          <article class="sc-treatment">
+            <div class="sc-treatment__media">
+              <img src="https://images.unsplash.com/photo-1620331311520-246422fd82f9?auto=format&fit=crop&w=700&q=80" alt="Orthodontic treatment consultation" loading="lazy" />
+              <span class="sc-treatment__icon"><i class="bi bi-align-center"></i></span>
+            </div>
+            <div class="sc-treatment__body">
+              <h2 class="sc-treatment__title">Orthodontic Treatment</h2>
+              <p class="sc-treatment__text">Correct crowding, spacing and bite issues with a plan designed around your facial profile.</p>
+              <a href="appointment.html" class="sc-link-btn">Book This Treatment <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 sc-treatment-col sc-reveal" data-category="orthodontic" id="braces-aligners" style="--d:160ms">
+          <article class="sc-treatment">
+            <div class="sc-treatment__media">
+              <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=700&q=80" alt="Braces and clear aligners" loading="lazy" />
+              <span class="sc-treatment__icon"><i class="bi bi-braces"></i></span>
+            </div>
+            <div class="sc-treatment__body">
+              <h2 class="sc-treatment__title">Braces &amp; Aligners</h2>
+              <p class="sc-treatment__text">Metal, ceramic or clear aligner systems — chosen to fit your lifestyle and budget.</p>
+              <a href="appointment.html" class="sc-link-btn">Book This Treatment <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 sc-treatment-col sc-reveal" data-category="cosmetic" id="cosmetic-dentistry" style="--d:0ms">
+          <article class="sc-treatment">
+            <div class="sc-treatment__media">
+              <img src="https://images.unsplash.com/photo-1584362917165-526a968579e8?auto=format&fit=crop&w=700&q=80" alt="Cosmetic dentistry smile design" loading="lazy" />
+              <span class="sc-treatment__icon"><i class="bi bi-gem"></i></span>
+            </div>
+            <div class="sc-treatment__body">
+              <h2 class="sc-treatment__title">Cosmetic Dentistry</h2>
+              <p class="sc-treatment__text">Veneers, bonding and digital smile design that enhance your natural features — never overdone.</p>
+              <a href="appointment.html" class="sc-link-btn">Book This Treatment <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 sc-treatment-col sc-reveal" data-category="general" id="crowns-bridges" style="--d:80ms">
+          <article class="sc-treatment">
+            <div class="sc-treatment__media">
+              <img src="https://images.unsplash.com/photo-1571772996211-2f02c9727629?auto=format&fit=crop&w=700&q=80" alt="Dental crowns and bridges" loading="lazy" />
+              <span class="sc-treatment__icon"><i class="bi bi-bounding-box"></i></span>
+            </div>
+            <div class="sc-treatment__body">
+              <h2 class="sc-treatment__title">Dental Crowns &amp; Bridges</h2>
+              <p class="sc-treatment__text">Zirconia and ceramic restorations that restore strength, shape and natural colour.</p>
+              <a href="appointment.html" class="sc-link-btn">Book This Treatment <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 sc-treatment-col sc-reveal" data-category="pediatric" id="pediatric-dentistry" style="--d:160ms">
+          <article class="sc-treatment">
+            <div class="sc-treatment__media">
+              <img src="https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?auto=format&fit=crop&w=700&q=80" alt="Pediatric dentistry for children" loading="lazy" />
+              <span class="sc-treatment__icon"><i class="bi bi-emoji-smile"></i></span>
+            </div>
+            <div class="sc-treatment__body">
+              <h2 class="sc-treatment__title">Pediatric Dentistry</h2>
+              <p class="sc-treatment__text">Child-friendly preventive care, sealants and fluoride treatment in a calm setting.</p>
+              <a href="appointment.html" class="sc-link-btn">Book This Treatment <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 sc-treatment-col sc-reveal" data-category="surgical" id="wisdom-tooth" style="--d:0ms">
+          <article class="sc-treatment">
+            <div class="sc-treatment__media">
+              <img src="https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?auto=format&fit=crop&w=700&q=80" alt="Wisdom tooth removal surgery" loading="lazy" />
+              <span class="sc-treatment__icon"><i class="bi bi-scissors"></i></span>
+            </div>
+            <div class="sc-treatment__body">
+              <h2 class="sc-treatment__title">Wisdom Tooth Removal</h2>
+              <p class="sc-treatment__text">Surgical and simple extractions with digital planning to protect nearby nerves.</p>
+              <a href="appointment.html" class="sc-link-btn">Book This Treatment <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 sc-treatment-col sc-reveal" data-category="general" id="gum-treatment" style="--d:80ms">
+          <article class="sc-treatment">
+            <div class="sc-treatment__media">
+              <img src="https://images.unsplash.com/photo-1595003500447-88ce9a0c8f2a?auto=format&fit=crop&w=700&q=80" alt="Gum treatment and periodontal care" loading="lazy" />
+              <span class="sc-treatment__icon"><i class="bi bi-heart-pulse"></i></span>
+            </div>
+            <div class="sc-treatment__body">
+              <h2 class="sc-treatment__title">Gum Treatment</h2>
+              <p class="sc-treatment__text">Scaling, root planing and periodontal therapy to stop bleeding gums and bone loss.</p>
+              <a href="appointment.html" class="sc-link-btn">Book This Treatment <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 sc-treatment-col sc-reveal" data-category="cosmetic" id="veneers" style="--d:160ms">
+          <article class="sc-treatment">
+            <div class="sc-treatment__media">
+              <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&fit=crop&w=700&q=80" alt="Dental veneers smile enhancement" loading="lazy" />
+              <span class="sc-treatment__icon"><i class="bi bi-layers"></i></span>
+            </div>
+            <div class="sc-treatment__body">
+              <h2 class="sc-treatment__title">Dental Veneers</h2>
+              <p class="sc-treatment__text">Ultra-thin porcelain shells that correct chips, gaps and discolouration.</p>
+              <a href="appointment.html" class="sc-link-btn">Book This Treatment <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-5 sc-reveal">
+        <a href="appointment.html" class="sc-btn sc-btn--primary sc-btn--lg">
+          Book a Consultation <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Treatment details -->
+  <section class="sc-section sc-section--tint">
+    <div class="container">
+      <div class="sc-section__head sc-reveal">
+        <span class="sc-eyebrow"><i class="bi bi-journal-medical"></i> In Detail</span>
+        <h2 class="sc-section__title">Understanding Your Treatment.</h2>
+        <p class="sc-section__subtitle">What to expect, how long it takes and what it costs — before you commit.</p>
+      </div>
+
+      <!-- Dental implants -->
+      <div class="sc-detail sc-reveal mb-4">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-5">
+            <div class="sc-detail__media">
+              <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=900&q=80" alt="Dental implant treatment room" loading="lazy" />
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <h3 class="sc-detail__title">Dental Implants</h3>
+            <p class="sc-detail__text">
+              A dental implant is a titanium post placed into the jawbone to replace a missing tooth
+              root. Once it integrates with the bone, a custom crown is fitted on top — restoring
+              both function and appearance without affecting neighbouring teeth.
+            </p>
+            <ul class="sc-detail__list">
+              <li><i class="bi bi-check-circle-fill"></i> No damage to adjacent healthy teeth</li>
+              <li><i class="bi bi-check-circle-fill"></i> Preserves jawbone density over time</li>
+              <li><i class="bi bi-check-circle-fill"></i> Designed to last decades with good hygiene</li>
+              <li><i class="bi bi-check-circle-fill"></i> Planned digitally with 3D imaging</li>
+            </ul>
+            <ol class="sc-steps">
+              <li>Consultation, 3D scan and bone assessment</li>
+              <li>Implant placement under local anaesthesia</li>
+              <li>Healing period of 3–4 months for integration</li>
+              <li>Custom crown fitting and final review</li>
+            </ol>
+            <a href="appointment.html" class="sc-btn sc-btn--primary mt-4">Book Implant Consultation</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Root canal -->
+      <div class="sc-detail sc-reveal mb-4">
+        <div class="row align-items-center g-4 flex-lg-row-reverse">
+          <div class="col-lg-5">
+            <div class="sc-detail__media">
+              <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=900&q=80" alt="Root canal treatment in progress" loading="lazy" />
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <h3 class="sc-detail__title">Root Canal Treatment</h3>
+            <p class="sc-detail__text">
+              When the pulp inside a tooth becomes infected, a root canal removes the infected tissue,
+              disinfects the canals and seals the tooth — saving it instead of extracting it.
+            </p>
+            <ul class="sc-detail__list">
+              <li><i class="bi bi-check-circle-fill"></i> Ends the throbbing pain of an infected tooth</li>
+              <li><i class="bi bi-check-circle-fill"></i> Keeps your natural tooth in place</li>
+              <li><i class="bi bi-check-circle-fill"></i> Usually completed in a single visit</li>
+              <li><i class="bi bi-check-circle-fill"></i> Finished with a protective crown</li>
+            </ul>
+            <ol class="sc-steps">
+              <li>Digital X-ray and pulp diagnosis</li>
+              <li>Local anaesthesia and isolation of the tooth</li>
+              <li>Cleaning, shaping and disinfecting the canals</li>
+              <li>Sealing, then crown restoration</li>
+            </ol>
+            <a href="appointment.html" class="sc-btn sc-btn--primary mt-4">Book Root Canal Consultation</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cosmetic -->
+      <div class="sc-detail sc-reveal">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-5">
+            <div class="sc-detail__media">
+              <img src="https://images.unsplash.com/photo-1584362917165-526a968579e8?auto=format&fit=crop&w=900&q=80" alt="Cosmetic dentistry smile design consultation" loading="lazy" />
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <h3 class="sc-detail__title">Cosmetic Dentistry &amp; Veneers</h3>
+            <p class="sc-detail__text">
+              Cosmetic dentistry is about proportion and balance, not just colour. We design your
+              smile digitally first, so you can see the outcome before any treatment begins.
+            </p>
+            <ul class="sc-detail__list">
+              <li><i class="bi bi-check-circle-fill"></i> Digital smile preview before treatment</li>
+              <li><i class="bi bi-check-circle-fill"></i> Minimal or no-prep veneer options</li>
+              <li><i class="bi bi-check-circle-fill"></i> Shade matched to your natural enamel</li>
+              <li><i class="bi bi-check-circle-fill"></i> Results designed to age well</li>
+            </ul>
+            <ol class="sc-steps">
+              <li>Smile assessment and photographic records</li>
+              <li>Digital design and trial smile</li>
+              <li>Tooth preparation and impressions</li>
+              <li>Veneer fitting, bonding and polish</li>
+            </ol>
+            <a href="appointment.html" class="sc-btn sc-btn--primary mt-4">Book Smile Consultation</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="sc-section" style="padding-bottom:5.5rem">
+    <div class="container">
+      <div class="sc-cta sc-reveal">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-8">
+            <h2>Not sure which treatment you need?</h2>
+            <p>Book a consultation — we'll examine, explain and quote before anything begins.</p>
+          </div>
+          <div class="col-lg-4">
+            <div class="sc-cta__actions justify-content-lg-end">
+              <a href="appointment.html" class="sc-btn sc-btn--white sc-btn--lg">Book Appointment <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="sc-footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4 col-md-6">
+        <a href="index.html" class="sc-logo">
+          <span class="sc-logo__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2C9.5 2 8.2 3 6.9 3 5.2 3 3.5 4.4 3.5 7.2c0 2.1.6 3.6 1.1 5.4.4 1.4.6 2.7.8 4.4.2 1.9.6 3 1.6 3 1.1 0 1.3-1.2 1.6-3.1.3-1.8.6-3.4 1.9-3.4s1.6 1.6 1.9 3.4c.3 1.9.5 3.1 1.6 3.1 1 0 1.4-1.1 1.6-3 .2-1.7.4-3 .8-4.4.5-1.8 1.1-3.3 1.1-5.4C20.5 4.4 18.8 3 17.1 3 15.8 3 14.5 2 12 2z"/></svg>
+          </span>
+          <span class="sc-logo__text">
+            <span class="sc-logo__name">SmileCare</span>
+            <span class="sc-logo__tag">Dental Clinic</span>
+          </span>
+        </a>
+        <p class="sc-footer__text">A multi-speciality dental clinic delivering comfortable, evidence-based care — from routine check-ups to complete smile makeovers.</p>
+        <div class="sc-socials mt-3">
+          <a href="#" aria-label="SmileCare on Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="SmileCare on Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="SmileCare on YouTube"><i class="bi bi-youtube"></i></a>
+          <a href="#" aria-label="SmileCare on LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6 col-6">
+        <h4 class="sc-footer__title">Quick Links</h4>
+        <ul class="sc-footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="treatments.html">Treatments</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6 col-6">
+        <h4 class="sc-footer__title">Popular Treatments</h4>
+        <ul class="sc-footer__links">
+          <li><a href="treatments.html#dental-implants">Dental Implants</a></li>
+          <li><a href="treatments.html#teeth-whitening">Teeth Whitening</a></li>
+          <li><a href="treatments.html#root-canal">Root Canal</a></li>
+          <li><a href="treatments.html#braces-aligners">Braces</a></li>
+          <li><a href="treatments.html#cosmetic-dentistry">Cosmetic Dentistry</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h4 class="sc-footer__title">Contact Information</h4>
+        <ul class="sc-footer__contact">
+          <li><i class="bi bi-geo-alt"></i> 24 Wellness Avenue, Indiranagar, Bengaluru 560038</li>
+          <li><i class="bi bi-telephone"></i> <a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><i class="bi bi-envelope"></i> <a href="mailto:hello@smilecare-dental.example">hello@smilecare-dental.example</a></li>
+          <li><i class="bi bi-clock"></i> Mon – Sat: 9:00 AM – 8:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sc-footer__bottom">
+      <p>&copy; <span id="scYear">2026</span> SmileCare Dental Clinic. All rights reserved.</p>
+      <ul class="sc-footer__legal">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<div class="sc-toast-stack" id="scToastStack" aria-live="polite" aria-atomic="true"></div>
+<button class="sc-backtop" id="scBackTop" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<noscript><div class="sc-noscript">SmileCare works best with JavaScript enabled.</div></noscript>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

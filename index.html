@@ -7,19 +7,29 @@ permalink: /
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <base href="{{ site.baseurl }}/" />
-  <title>CODEVEXA Technologies – Digital Solutions</title>
-  <meta name="description" content="CODEVEXA Technologies – Digital Solutions provides website development, Android and iOS applications, and result-driven digital marketing for growing businesses." />
+  <title>CODEVEXA Technologies | Web &amp; App Development in Coimbatore</title>
+  <meta name="description" content="CODEVEXA Technologies builds websites, Android and iOS apps, UI/UX, SEO, and digital marketing solutions for businesses in Coimbatore, Tamil Nadu." />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
   <meta name="theme-color" content="#635BFF" />
   <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}/" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
   <meta property="og:site_name" content="CODEVEXA Technologies" />
-  <meta property="og:title" content="CODEVEXA Technologies – Digital Solutions" />
-  <meta property="og:description" content="Websites, Android &amp; iOS apps, and digital marketing built by a team that cares about outcomes." />
-  <meta property="og:image" content="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:title" content="CODEVEXA Technologies | Web &amp; App Development in Coimbatore" />
+  <meta property="og:description" content="Websites, mobile apps, UI/UX design, SEO, and digital marketing for growing businesses in Coimbatore." />
+  <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/images/shop-Front-view.png" />
+  <meta property="og:image:alt" content="CODEVEXA Technologies office storefront in Coimbatore" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1672" />
+  <meta property="og:image:height" content="941" />
   <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}/" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CODEVEXA Technologies | Web &amp; App Development in Coimbatore" />
+  <meta name="twitter:description" content="Websites, mobile apps, UI/UX design, SEO, and digital marketing for growing businesses in Coimbatore." />
+  <meta name="twitter:image" content="{{ site.url }}{{ site.baseurl }}/assets/images/shop-Front-view.png" />
+  <meta name="twitter:image:alt" content="CODEVEXA Technologies office storefront in Coimbatore" />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -40,23 +50,40 @@ permalink: /
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "CODEVEXA Technologies",
-    "description": "Digital solutions and IT services agency specialising in website development, Android and iOS app development, and digital marketing.",
+    "description": "Digital solutions agency providing website development, Android and iOS apps, UI/UX design, SEO, and digital marketing in Coimbatore, Tamil Nadu.",
     "url": "{{ site.url }}{{ site.baseurl }}/",
-    "telephone": "+91-98765-43210",
-    "email": "hello@novaedge.example.com",
+    "image": "{{ site.url }}{{ site.baseurl }}/assets/images/shop-Front-view.png",
+    "logo": "{{ site.url }}{{ site.baseurl }}/assets/images/logo.png",
+    "email": "info.codevexa@gmail.com",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "4th Floor, Tech Park One",
-      "addressLocality": "Bengaluru",
-      "addressRegion": "Karnataka",
-      "postalCode": "560103",
+      "streetAddress": "Dr Rajendra Prasad Rd, near Titan World, Cross Cut Road, Ram Nagar",
+      "addressLocality": "Coimbatore",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "641012",
       "addressCountry": "IN"
     },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 11.0170219,
+      "longitude": 76.9620711
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=11.0170219%2C76.9620711",
+    "areaServed": [
+      { "@type": "City", "name": "Coimbatore" },
+      { "@type": "AdministrativeArea", "name": "Tamil Nadu" }
+    ],
+    "knowsAbout": [
+      "Website development",
+      "Android app development",
+      "iOS app development",
+      "UI/UX design",
+      "Search engine optimization",
+      "Digital marketing"
+    ],
     "sameAs": [
-      "https://facebook.com/",
-      "https://instagram.com/",
-      "https://linkedin.com/",
-      "https://youtube.com/"
+      "https://www.facebook.com/share/1A6pRAHiNb/",
+      "https://www.instagram.com/codev_exa?dmpr=MWhmdzFuYmdkeG4xaw=="
     ]
   }
   </script>
@@ -140,7 +167,7 @@ permalink: /
     </a>
     <div class="mobile-nav__contact">
       <a href="tel:+919876543210"><i class="bi bi-telephone-fill" aria-hidden="true"></i> +91 98765 43210</a>
-      <a href="mailto:hello@novaedge.example.com"><i class="bi bi-envelope-fill" aria-hidden="true"></i> hello@novaedge.example.com</a>
+      <a href="mailto:info.codevexa@gmail.com"><i class="bi bi-envelope-fill" aria-hidden="true"></i> info.codevexa@gmail.com</a>
     </div>
   </div>
 </aside>
@@ -166,8 +193,8 @@ permalink: /
           </h1>
 
           <p class="hero__desc hero-anim hero-anim--3">
-            We help businesses grow with modern websites, powerful mobile applications,
-            and result-driven digital marketing solutions.
+            Coimbatore-based CODEVEXA builds modern websites, Android and iOS apps, and
+            result-driven UI/UX, SEO, and digital marketing solutions.
           </p>
 
           <div class="hero__cta hero-anim hero-anim--4">
@@ -432,9 +459,14 @@ permalink: /
         <p>Explore some of our creative digital solutions and development projects.</p>
       </div>
 
+      <div class="filter-bar" role="group" aria-label="Filter featured projects">
+        <button class="filter-btn is-active" type="button" data-filter="website" aria-pressed="true">Website <span class="count">6</span></button>
+        <button class="filter-btn" type="button" data-filter="3d-website" aria-pressed="false">3D Website <span class="count">3</span></button>
+      </div>
+
       <div class="projects-grid" data-stagger="90">
 
-        <article class="project-card" data-reveal="up">
+        <article class="project-item project-card" data-reveal="up" data-category="website">
           <div class="project-card__media">
             <span class="project-card__cat">Construction Website</span>
             <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Active construction site featured in the Krishna Developers demo" width="800" height="550" loading="lazy" />
@@ -453,7 +485,7 @@ permalink: /
           </div>
         </article>
 
-        <article class="project-card" data-reveal="up">
+        <article class="project-item project-card" data-reveal="up" data-category="website">
           <div class="project-card__media">
             <span class="project-card__cat">Travel Booking Website</span>
             <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="TripVista tropical travel destination" width="800" height="550" loading="lazy" />
@@ -472,7 +504,7 @@ permalink: /
           </div>
         </article>
 
-        <article class="project-card" data-reveal="up">
+        <article class="project-item project-card" data-reveal="up" data-category="website">
           <div class="project-card__media">
             <span class="project-card__cat">Gym &amp; Fitness Website</span>
             <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="IronForge Fitness gym training space" width="800" height="550" loading="lazy" />
@@ -491,7 +523,7 @@ permalink: /
           </div>
         </article>
 
-        <article class="project-card" data-reveal="up">
+        <article class="project-item project-card" data-reveal="up" data-category="website">
           <div class="project-card__media">
             <span class="project-card__cat">E-commerce Website</span>
             <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Shopora online fashion and lifestyle store" width="800" height="550" loading="lazy" />
@@ -510,7 +542,7 @@ permalink: /
           </div>
         </article>
 
-        <article class="project-card" data-reveal="up">
+        <article class="project-item project-card" data-reveal="up" data-category="website">
           <div class="project-card__media">
             <span class="project-card__cat">Makeup Studio</span>
             <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="GlowBy bridal makeup and beauty studio" width="800" height="550" loading="lazy" />
@@ -529,7 +561,7 @@ permalink: /
           </div>
         </article>
 
-        <article class="project-card" data-reveal="up">
+        <article class="project-item project-card" data-reveal="up" data-category="website">
           <div class="project-card__media">
             <span class="project-card__cat">Mobile Repair Website</span>
             <img src="demo-projects/Fix_It-_Mobile_Service-Website/assets/images/shop_outdoor_font_view.webp" alt="Fix It Mobile Service Center storefront" width="800" height="550" loading="lazy" />
@@ -544,6 +576,63 @@ permalink: /
             <p>Phone repair, accessories, sales and online service booking.</p>
             <div class="tags">
               <span class="tag">Mobile Service</span><span class="tag">Booking</span><span class="tag">Sales</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-item project-card" data-reveal="up" data-category="3d-website">
+          <div class="project-card__media">
+            <span class="project-card__cat">3D Website</span>
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Contemporary property featured in the Estately real estate demo" width="800" height="550" loading="lazy" />
+            <div class="project-card__overlay">
+              <div class="project-card__overlay-actions">
+                <a class="btn btn-light-cf" href="{{ site.baseurl }}/demo-projects/estately-real-estate-website/" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <h3>Estately</h3>
+            <p>Interactive property showcase with immersive real-estate listings and home tours.</p>
+            <div class="tags">
+              <span class="tag">Real Estate</span><span class="tag">Property Listings</span><span class="tag">3D Experience</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-item project-card" data-reveal="up" data-category="3d-website">
+          <div class="project-card__media">
+            <span class="project-card__cat">3D Website</span>
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Seasonal flowers featured by Stem and Story" width="800" height="550" loading="lazy" />
+            <div class="project-card__overlay">
+              <div class="project-card__overlay-actions">
+                <a class="btn btn-light-cf" href="{{ site.baseurl }}/demo-projects/flower-shop-website/" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <h3>Stem &amp; Story</h3>
+            <p>Seasonal flower shop with an immersive, motion-led bouquet browsing experience.</p>
+            <div class="tags">
+              <span class="tag">Florist</span><span class="tag">E-commerce</span><span class="tag">3D Experience</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-item project-card" data-reveal="up" data-category="3d-website">
+          <div class="project-card__media">
+            <span class="project-card__cat">3D Website</span>
+            <img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Chocolate bar featured in the Stride protein bar product demo" width="800" height="550" loading="lazy" />
+            <div class="project-card__overlay">
+              <div class="project-card__overlay-actions">
+                <a class="btn btn-light-cf" href="{{ site.baseurl }}/demo-projects/chocolate-bar-website/" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span>View Demo</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <h3>Stride Plant Protein Bars</h3>
+            <p>Interactive 3D product showcase featuring plant-protein bars and five bold flavours.</p>
+            <div class="tags">
+              <span class="tag">Chocolate</span><span class="tag">Product Experience</span><span class="tag">3D Animation</span>
             </div>
           </div>
         </article>
@@ -564,7 +653,7 @@ permalink: /
       <div class="section-head" data-reveal="up">
         <span class="eyebrow"><i class="bi bi-diagram-3-fill" aria-hidden="true"></i> How We Work</span>
         <h2>Our Development <span class="gradient-text">Process</span></h2>
-        <p>A transparent five-step workflow that keeps you informed from kick-off to launch — and long after.</p>
+        <p>A transparent five-step workflow covering discovery, design, development, launch, and ongoing growth.</p>
       </div>
 
       <div class="process">
@@ -574,15 +663,15 @@ permalink: /
           <div class="process__dot"><i class="bi bi-search" aria-hidden="true"></i><span class="process__num">01</span></div>
           <div>
             <h4>Discover</h4>
-            <p>Understand the client's business, requirements, and goals.</p>
+            <p>Understand the client's business, requirements, audience, and search goals.</p>
           </div>
         </div>
 
         <div class="process__step">
           <div class="process__dot"><i class="bi bi-pencil-square" aria-hidden="true"></i><span class="process__num">02</span></div>
           <div>
-            <h4>Plan &amp; Design</h4>
-            <p>Create the project structure, user experience, and visual design.</p>
+            <h4>Plan &amp; UI Design</h4>
+            <p>Shape the project structure, user experience, page layouts, and visual design.</p>
           </div>
         </div>
 
@@ -590,7 +679,7 @@ permalink: /
           <div class="process__dot"><i class="bi bi-code-square" aria-hidden="true"></i><span class="process__num">03</span></div>
           <div>
             <h4>Develop</h4>
-            <p>Build the website or mobile application using modern technologies.</p>
+            <p>Build responsive websites and apps with the required API integrations.</p>
           </div>
         </div>
 
@@ -598,7 +687,7 @@ permalink: /
           <div class="process__dot"><i class="bi bi-clipboard2-check" aria-hidden="true"></i><span class="process__num">04</span></div>
           <div>
             <h4>Test &amp; Launch</h4>
-            <p>Test functionality, performance, and responsiveness before launch.</p>
+            <p>Test functionality, performance, and responsiveness, then apply on-page SEO before launch.</p>
           </div>
         </div>
 
@@ -606,7 +695,7 @@ permalink: /
           <div class="process__dot"><i class="bi bi-life-preserver" aria-hidden="true"></i><span class="process__num">05</span></div>
           <div>
             <h4>Support</h4>
-            <p>Provide maintenance, improvements, and technical support.</p>
+            <p>Provide maintenance, ongoing SEO optimization, digital marketing, and technical support.</p>
           </div>
         </div>
       </div>
@@ -1169,8 +1258,8 @@ permalink: /
           and marketing campaigns that actually convert.
         </p>
         <div class="footer__social">
-          <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="CODEVEXA Technologies on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
-          <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="CODEVEXA Technologies on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+          <a href="https://www.facebook.com/share/1A6pRAHiNb/" target="_blank" rel="noopener noreferrer" aria-label="CODEVEXA Technologies on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+          <a href="https://www.instagram.com/codev_exa?dmpr=MWhmdzFuYmdkeG4xaw==" target="_blank" rel="noopener noreferrer" aria-label="CODEVEXA Technologies on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
           <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="CODEVEXA Technologies on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
           <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="CODEVEXA Technologies on YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
         </div>
@@ -1200,20 +1289,16 @@ permalink: /
         <h4 class="footer__title">Get In Touch</h4>
         <ul class="footer__contact">
           <li>
-            <i class="bi bi-telephone-fill" aria-hidden="true"></i>
-            <div><a href="tel:+919876543210">+91 98765 43210</a></div>
+            <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+            <div><a href="mailto:info.codevexa@gmail.com">info.codevexa@gmail.com</a></div>
           </li>
           <li>
-            <i class="bi bi-envelope-fill" aria-hidden="true"></i>
-            <div><a href="mailto:hello@novaedge.example.com">hello@novaedge.example.com</a></div>
+            <i class="bi bi-globe" aria-hidden="true"></i>
+            <div><a href="https://codevexa.info-codevexa.workers.dev/">codevexa.info-codevexa.workers.dev</a></div>
           </li>
           <li>
             <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
-            <div>4th Floor, Tech Park One,<br />Bengaluru, Karnataka 560103</div>
-          </li>
-          <li>
-            <i class="bi bi-whatsapp" aria-hidden="true"></i>
-            <div><a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></div>
+            <div><a href="https://www.google.com/maps/search/?api=1&amp;query=11.0170219%2C76.9620711" target="_blank" rel="noopener noreferrer">Dr Rajendra Prasad Rd, near Titan World,<br />Cross Cut Road, Ram Nagar,<br />Gandhipuram, Coimbatore, Tamil Nadu 641012</a></div>
           </li>
         </ul>
       </div>
@@ -1248,7 +1333,7 @@ permalink: /
   </a>
 </nav>
 
-<a class="instagram-float" href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit CODEVEXA Technologies on Instagram">
+<a class="instagram-float" href="https://www.instagram.com/codev_exa?dmpr=MWhmdzFuYmdkeG4xaw==" target="_blank" rel="noopener noreferrer" aria-label="Visit CODEVEXA Technologies on Instagram">
   <i class="bi bi-instagram" aria-hidden="true"></i>
 </a>
 

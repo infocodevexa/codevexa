@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>List Your Property | Estately</title>
+<meta name="description" content="List your property with Estately. Share the details and photographs, and an advisor will review the mandate and come back with a pricing view.">
+<meta name="theme-color" content="#1B2522">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Estately">
+<meta property="og:title" content="List Your Property | Estately">
+<meta property="og:description" content="Connect with qualified buyers through a platform built for considered purchases.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=72">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231B2522'/%3E%3Cpath d='M6 14 16 6l10 8v12H6z' fill='none' stroke='%23C7A66A' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="sell">
+
+<div class="page-loader"><div class="loader-inner"><div class="loader-text">Estately</div><div class="loader-bar"><span></span></div></div></div>
+<div class="scroll-progress"></div>
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="page-hero-bg"><img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1800&q=70" alt="" onerror="EST.imgFallback(this)"></div>
+    <div class="container page-hero-inner">
+      <nav class="breadcrumb-est" aria-label="Breadcrumb"><a href="index.html">Home</a><i class="bi bi-chevron-right"></i><span>Sell</span></nav>
+      <h1>Ready To Sell Your Property?</h1>
+      <p>Connect with qualified buyers and showcase your property through our real estate platform.</p>
+    </div>
+  </section>
+
+  <section class="section-sm">
+    <div class="container">
+      <div class="grid" style="grid-template-columns:1.4fr 1fr;gap:48px;align-items:start">
+        <div class="step-card" style="background:var(--white);border:1px solid var(--border);border-radius:var(--radius-lg);padding:34px">
+          <div class="eyebrow">Property details</div>
+          <h2 class="h3" style="margin-bottom:22px">Tell us about your property</h2>
+          <form data-sell-form novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="sellName">Owner name</label>
+                <input class="form-input" id="sellName" type="text" placeholder="Full name" required>
+                <span class="form-error"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="sellMobile">Mobile number</label>
+                <input class="form-input" id="sellMobile" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit mobile" required>
+                <span class="form-error"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="sellEmail">Email address</label>
+                <input class="form-input" id="sellEmail" type="email" placeholder="you@example.com" required>
+                <span class="form-error"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="sellType">Property type</label>
+                <select class="form-select" id="sellType" required>
+                  <option value="">Select a type</option>
+                  <option>Luxury Villa</option><option>Apartment</option><option>Independent House</option>
+                  <option>Penthouse</option><option>Plot / Land</option><option>Commercial Space</option>
+                </select>
+                <span class="form-error"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="sellLocation">Property location</label>
+                <input class="form-input" id="sellLocation" type="text" placeholder="Area, city" required>
+                <span class="form-error"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="sellPrice">Expected price (₹)</label>
+                <input class="form-input" id="sellPrice" type="text" inputmode="numeric" placeholder="e.g. 18500000" required>
+                <span class="form-error"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="sellSize">Property size (sq ft)</label>
+                <input class="form-input" id="sellSize" type="text" inputmode="numeric" placeholder="e.g. 3200" required>
+                <span class="form-error"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="sellBeds">Bedrooms</label>
+                <select class="form-select" id="sellBeds">
+                  <option>Not applicable</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option>
+                </select>
+              </div>
+              <div class="form-field full">
+                <label class="form-label" for="sellDesc">Property description</label>
+                <textarea class="form-textarea" id="sellDesc" rows="4" placeholder="Describe the property, its condition and anything a buyer should know." required></textarea>
+                <span class="form-error"></span>
+              </div>
+              <div class="form-field full">
+                <label class="form-label">Property photographs</label>
+                <div class="dropzone" data-dropzone role="button" tabindex="0" aria-label="Upload property photographs">
+                  <i class="bi bi-cloud-arrow-up"></i>
+                  <b>Drag and drop photographs here</b>
+                  <span>or click to browse — JPG or PNG, up to 6 images</span>
+                </div>
+                <input type="file" accept="image/*" multiple hidden data-file-input>
+                <div class="upload-preview" data-upload-preview></div>
+              </div>
+            </div>
+            <button class="btn-est btn-lg" type="submit" style="margin-top:12px">Submit Property <i class="bi bi-arrow-right"></i></button>
+            <p class="form-hint" style="margin-top:14px">Demo form. Images are previewed locally in your browser and are never uploaded to a server.</p>
+          </form>
+        </div>
+
+        <div>
+          <div class="eyebrow">What happens next</div>
+          <h2 class="h3" style="margin-bottom:18px">A considered process, not a listing dump.</h2>
+          <ul class="check-list">
+            <li><i class="bi bi-1-circle"></i><span><strong>Advisor review.</strong> We call within one working day to understand the property and your timeline.</span></li>
+            <li><i class="bi bi-2-circle"></i><span><strong>Pricing view.</strong> You receive three comparable registered sales from your micro-market.</span></li>
+            <li><i class="bi bi-3-circle"></i><span><strong>Presentation.</strong> Professional photography and a written property summary at our cost.</span></li>
+            <li><i class="bi bi-4-circle"></i><span><strong>Qualified viewings only.</strong> We screen buyers before bringing them to your door.</span></li>
+          </ul>
+          <div class="form-success" style="margin-top:24px">
+            <i class="bi bi-shield-check"></i>
+            <span>We never publish a listing without written owner consent and a document check.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<div id="bottom-nav"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/property-data.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/navigation.js" defer></script>
+<script src="assets/js/animations.js" defer></script>
+<script src="assets/js/enquiry.js" defer></script>
+</body>
+</html>
