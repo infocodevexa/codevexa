@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "codevexa",
+  "compatibility_date": "2026-12-07",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "./_site"
+  },
+  "build": {
+    "command": "bundle exec jekyll build --baseurl \"\""
+  }
+}
