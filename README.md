@@ -16,6 +16,8 @@ For a local preview with the same routes, install Jekyll and run `jekyll serve` 
 
 The site uses Jekyll permalinks so pages are published without `.html`, for example `/codevexa/about/` and `/codevexa/projects/`. In the repository, open **Settings → Pages** and publish from the `main` branch and `/` folder. The repository prefix and Pages hostname are set in `_config.yml`; update them if you use a custom domain.
 
+For Cloudflare **Workers Builds**, set the build command to `bundle exec jekyll build --baseurl ""` and the deploy command to `npx wrangler deploy`. Do not prefix the Jekyll command with `npx`; `bundle` is a Ruby command, not an npm executable. The empty base URL serves the site from the Worker domain root rather than the GitHub Pages `/codevexa` path. The `Gemfile` declares Jekyll for the build environment.
+
 ### Rebuilding the TypeScript
 
 `assets/ts/main.ts` is the source of truth for all behaviour. `assets/js/main.js` is its compiled output.
