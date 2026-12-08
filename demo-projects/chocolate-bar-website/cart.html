@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review your Stride plant protein bar bag.">
+  <title>Your Bag | Stride Plant Protein Bars</title>
+  <link rel="stylesheet" href="shop-pages.css">
+</head>
+<body>
+  <header class="shop-header">
+    <a class="shop-brand" href="index.html" aria-label="Stride home">
+      <span class="shop-mark" aria-hidden="true"></span><span>STRIDE</span>
+    </a>
+    <nav class="shop-nav" aria-label="Main navigation">
+      <a href="index.html#shop">Shop</a>
+      <a href="offers.html">Offers</a>
+    </nav>
+    <a class="shop-bag" href="cart.html" aria-current="page">
+      Bag <span class="shop-bag-count" id="headerCount" aria-live="polite">0</span>
+    </a>
+  </header>
+
+  <main class="shop-main">
+    <p class="eyebrow">Your bag</p>
+    <h1>Good choices.</h1>
+    <p class="shop-intro">Adjust your bars or your custom 3-pack before you go.</p>
+
+    <div class="cart-layout">
+      <section class="cart-list" id="cartList" aria-label="Items in your bag" aria-live="polite"></section>
+      <aside class="cart-summary" aria-label="Order summary">
+        <h2>Order summary</h2>
+        <div class="summary-row"><span>Subtotal</span><strong id="subtotal">$0.00</strong></div>
+        <div class="summary-row"><span>Shipping</span><span>Calculated at checkout</span></div>
+        <div class="summary-row summary-total"><span>Total</span><strong id="total">$0.00</strong></div>
+        <p class="summary-note">This demo bag is saved on this device. No payment is processed.</p>
+        <button class="checkout-button" id="checkout" type="button" disabled>Continue to checkout</button>
+        <p class="demo-note" id="checkoutNote" role="status" hidden>
+          Checkout is not connected in this demo yet. Your bag is saved here.
+        </p>
+        <a class="continue-link" href="index.html#shop">Continue shopping</a>
+      </aside>
+    </div>
+  </main>
+
+  <script src="cart.js" defer></script>
+</body>
+</html>

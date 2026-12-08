@@ -117,6 +117,7 @@ Hero → Who We Are → Mission → Vision → Core Values (6) → Why Choose Us
 ### `projects.html` — Portfolio
 - Fourteen standalone website demos, including FreshCart, Foodora, SmileCare Dental Clinic, Estately, Stem & Story, and Stride Plant Protein Bars
 - Each "View Demo" link opens its corresponding local demo in a new tab
+- The Stride demo includes a responsive flavour shop, a saved shopping bag, and a 3-pack offers page; checkout is demo-only
 
 ### `enquiry.html` — Enquiry
 - Two-column layout: contact panel (phone, email, WhatsApp, location, hours, socials) + form

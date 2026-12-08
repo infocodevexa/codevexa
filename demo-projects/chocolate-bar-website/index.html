@@ -249,10 +249,11 @@ body.entered #auto{opacity:1;transition-delay:.74s}
   width:calc(121 * var(--w));height:calc(255 * var(--w));
   margin-left:calc(-60.5 * var(--w));transform:translateZ(30px);
   filter:drop-shadow(0 calc(12 * var(--w)) calc(12 * var(--w)) rgba(30,18,40,.28))}
-.card .add{position:absolute;right:calc(16 * var(--w));bottom:calc(15 * var(--w));
-  width:calc(44 * var(--w));height:calc(44 * var(--w));min-width:34px;min-height:34px;
-  border-radius:50%;background:var(--ink);border:2px solid #fff;transform:translateZ(40px);
-  display:flex;align-items:center;justify-content:center;color:#fff;
+.card .add{position:absolute;left:calc(16 * var(--w));right:calc(16 * var(--w));
+  bottom:calc(15 * var(--w));height:44px;padding:0 15px;
+  border-radius:99px;background:var(--ink);border:2px solid #fff;transform:translateZ(40px);
+  display:flex;align-items:center;justify-content:center;gap:8px;color:#fff;
+  font-size:12px;font-weight:700;white-space:nowrap;
   transition:transform .2s var(--ease)}
 .card .add:hover{transform:translateZ(40px) scale(1.1)}
 .card .add svg{width:calc(16 * var(--w));height:calc(16 * var(--w));stroke:currentColor;
@@ -328,13 +329,20 @@ body.gl .card.live .pk{visibility:hidden}
 @media (max-width:819px){
   :root{--u:min(calc(100vw / 560), calc(100svh / 980))}
   .frame{width:390px;height:780px}
-  #nav{height:64px;padding:0 16px}
-  #nav .pill{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));
-    transform:translateX(-50%);padding:4px;background:rgba(255,255,255,.55);
-    border-color:rgba(255,255,255,.8);gap:0}
-  #nav .pill a{padding:0 12px;height:34px;display:flex;align-items:center;font-size:13px}
-  #nav .pill .hl{top:4px;height:34px}
-  #nav .chip.off{display:none}
+  #nav{top:env(safe-area-inset-top);height:58px;padding:0 12px;
+    background:rgba(240,232,224,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+    box-shadow:0 5px 22px rgba(28,26,31,.08);color:var(--ink)}
+  #nav.dark{color:var(--ink)}
+  #nav .brand .mark{width:30px;height:30px}
+  #nav .brand .wm{display:none}
+  #nav .pill{position:relative;left:auto;bottom:auto;transform:none;flex:0 1 auto;
+    padding:3px;background:rgba(255,255,255,.56);border-color:rgba(28,26,31,.12);gap:0}
+  #nav .pill a{padding:0 clamp(4px,1.8vw,8px);height:32px;display:flex;
+    align-items:center;font-size:clamp(10px,2.8vw,12px)}
+  #nav .pill .hl{top:3px;height:calc(100% - 6px)}
+  #nav .right{gap:6px}
+  #nav .chip.off{display:flex;width:37px;height:36px;padding:0;font-size:9px;letter-spacing:0}
+  #nav .chip.basket{width:38px;height:38px}
   #nav .firstdibs{display:none}
   #title{top:auto;bottom:calc(120px + env(safe-area-inset-bottom));
     font-size:clamp(40px,12.5vw,64px);white-space:normal;width:calc(100% - 36px)}
@@ -356,39 +364,50 @@ body.gl .card.live .pk{visibility:hidden}
     bottom:80px;font-size:11.5px}
   #shop{padding:64px 18px 60px}
   #shop h2{font-size:62px}
-  #shop .cap{position:static;width:auto;margin-top:18px;font-size:13.5px;
+  #shop .cap{position:static;width:auto;margin-top:18px;font-size:15px;
     opacity:1;transform:none}
-  #cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;
-    gap:14px;margin-top:24px;padding-bottom:8px;-webkit-overflow-scrolling:touch}
-  .card{flex:0 0 auto;width:68vw;max-width:300px;height:min(108vw,440px);
-    border-radius:18px;scroll-snap-align:center}
-  .card .cname{font-size:26px;top:20px}
-  .card .pk{width:31%;height:60%;top:28%;margin-left:-15.5%}
-  .card .add{width:44px;height:44px;right:14px;bottom:14px}
+  #cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:8vw;
+    gap:14px;margin:26px -18px 0;padding:0 8vw 14px;-webkit-overflow-scrolling:touch;
+    scrollbar-width:none}
+  #cards::-webkit-scrollbar{display:none}
+  .card{flex:0 0 min(84vw,360px);height:min(112vw,440px);max-height:440px;
+    border-radius:20px;scroll-snap-align:center}
+  .card .cname{font-size:clamp(27px,7vw,32px);top:24px}
+  .card .pk{width:36%;height:62%;top:26%;margin-left:-18%}
+  .card .add{height:48px;left:14px;right:14px;bottom:14px;width:calc(100% - 28px);
+    font-size:14px}
+  .card .add svg{width:18px;height:18px}
   #range{padding:70px 18px 60px}
-  #range h2{font-size:44px;max-width:none}
-  #thumbs{max-width:none}
+  #range h2{font-size:clamp(42px,12vw,50px);max-width:none}
+  #thumbs{max-width:none;gap:10px;justify-content:flex-start;overflow-x:auto;
+    padding:2px 2px 10px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+    scrollbar-width:thin}
+  .thumb{width:70px;flex:0 0 70px;gap:8px;scroll-snap-align:start}
+  .thumb .sw{width:70px;height:70px}
+  .thumb .sw .spr{width:34%;height:72%}
+  .thumb .nm{font-size:11px;line-height:1.25;min-height:2.5em}
+  .thumb .cnt{width:26px;height:26px;font-size:12px}
   #buy{max-width:none}
   #range h2 .box{width:44px;height:44px;border-radius:9px}
   #glow{position:relative;left:auto;top:auto;width:min(100%,360px);height:auto;
     aspect-ratio:1;margin:26px auto 0;border-radius:24px;pointer-events:auto}
   .slot{width:90px;height:130px}
   .slot .bar{width:52px;height:110px}
-  .slot .x{width:40px;height:40px}
+  .slot .x{width:44px;height:44px}
   .slot.filled .x{transform:translateY(-64px) scale(.85)}
-  #thumbs{gap:0;justify-content:space-between;margin-top:26px}
-  .thumb{width:18.4%}
-  .thumb .sw{width:100%;aspect-ratio:1;height:auto}
-  .thumb .sw .spr{width:34%;height:72%}
-  .thumb .nm{font-size:9px}
-  #buy{width:100%;justify-content:center;margin-top:26px;height:52px;font-size:15px}
+  #thumbs{margin-top:26px}
+  #buy{width:100%;justify-content:center;margin-top:26px;height:56px;font-size:16px}
 }
 @media (max-width:359px){
-  .brand .wm{display:none}
-  #nav .pill a{padding:0 11px;font-size:13px}
-  .thumb .nm{font-size:8px}
-  #range h2{font-size:40px}
-  #glow{width:88%}
+  #nav{padding:0 8px}
+  #nav .brand .mark{width:27px;height:27px}
+  #nav .pill a{padding:0 4px;font-size:10px}
+  #nav .right{gap:4px}
+  #nav .chip.off{width:33px}
+  #nav .chip.basket{width:35px}
+  .thumb{width:66px;flex-basis:66px}
+  .thumb .sw{width:66px;height:66px}
+  #glow{width:92%}
 }
 @media (max-width:819px) and (orientation:landscape){
   #title{bottom:12px;font-size:36px}
@@ -429,15 +448,15 @@ body.gl .card.live .pk{visibility:hidden}
     <a href="#range" data-sec="range">Range</a>
   </div>
   <div class="right">
-    <div class="chip off">% OFF</div>
-    <div class="chip basket" id="basket">
+    <a class="chip off" href="offers.html" aria-label="View current offers">% OFF</a>
+    <a class="chip basket" id="basket" href="cart.html" aria-label="Open shopping bag">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
         stroke-linecap="round" stroke-linejoin="round">
         <path d="M4 7h16l-1.6 12.2a2 2 0 0 1-2 1.8H7.6a2 2 0 0 1-2-1.8L4 7Z"/>
         <path d="M9 7V5.5a3 3 0 0 1 6 0V7"/>
       </svg>
       <span id="badge">0</span>
-    </div>
+    </a>
     <a class="firstdibs" href="#range">First dibs</a>
   </div>
 </nav>
@@ -513,17 +532,20 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
 /* ============================ data ============================ */
 const FLAV = [
-  {name:'Peanut Cocoa',   color:'#b79474', box:[98,145,403,849],   bit:1,
+  {id:'peanut-cocoa', name:'Peanut Cocoa',   color:'#b79474', box:[98,145,403,849],   bit:1,
    ing:'Peanuts, oats, dates, cocoa, pea protein, sea salt.'},
-  {name:'Berry Oat',      color:'#ab9ac4', box:[620,145,402,849],  bit:0,
+  {id:'berry-oat', name:'Berry Oat',      color:'#ab9ac4', box:[620,145,402,849],  bit:0,
    ing:'Oats, blueberries, raspberries, dates, pea protein, almonds.'},
-  {name:'Salted Caramel', color:'#d1ad6c', box:[1137,145,402,849], bit:2,
+  {id:'salted-caramel', name:'Salted Caramel', color:'#d1ad6c', box:[1137,145,402,849], bit:2,
    ing:'Dates, cashews, oats, pea protein, sea salt, vanilla.'},
-  {name:'Mint Chip',      color:'#94bdb4', box:[1661,145,402,849], bit:3,
+  {id:'mint-chip', name:'Mint Chip',      color:'#94bdb4', box:[1661,145,402,849], bit:3,
    ing:'Oats, dark chocolate, almonds, pea protein, peppermint oil.'},
-  {name:'Strawberry',     color:'#d396a7', box:[2184,145,403,849], bit:4,
+  {id:'strawberry', name:'Strawberry',     color:'#d396a7', box:[2184,145,403,849], bit:4,
    ing:'Oats, strawberries, dates, cashews, pea protein, lemon.'}
 ];
+const SINGLE_PRICE=2.99;
+const PACK_PRICE=7.48;
+const CART_STORAGE_KEY='stride-cart-v1';
 const BITS = [[650,1090,340,305],[110,1125,280,255],[1175,1110,320,285],
               [1680,1085,380,305],[2280,1095,250,295]];
 const SW=2688, SH=1520;
@@ -1350,6 +1372,7 @@ function buildShop(){
       <div class="pk spr"></div>
       <button class="add" aria-label="Add a bag of ${f.name} to the cart">
         <svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14"/></svg>
+        <span>Add to cart</span>
       </button>`;
     cardsEl.appendChild(card);
     const pk=card.querySelector('.pk');
@@ -1393,21 +1416,54 @@ function buildShop(){
 
     card.querySelector('.add').addEventListener('click',e=>{
       e.stopPropagation();
-      flyToCart([pk],()=>{ addCart(1); });
+      flyToCart([pk],()=>addCart({
+        id:`bar-${f.id}`,
+        name:f.name,
+        price:SINGLE_PRICE,
+        quantity:1,
+        type:'bar'
+      }));
     });
   });
 }
 
 /* ============================ cart ============================ */
-let cartCount=0;
-function addCart(n){
-  cartCount+=n;
-  badgeEl.textContent=cartCount;
-  badgeEl.classList.add('show');
-  badgeEl.classList.remove('bump');
-  void badgeEl.offsetWidth;
-  badgeEl.classList.add('bump');
+function readCart(){
+  const saved=localStorage.getItem(CART_STORAGE_KEY);
+  if(!saved) return [];
+  try{
+    const parsed=JSON.parse(saved);
+    if(!Array.isArray(parsed)) return [];
+    return parsed.filter(item=>item&&typeof item.id==='string'&&
+      typeof item.name==='string'&&Number.isFinite(item.price)&&
+      Number.isInteger(item.quantity)&&item.quantity>0);
+  }catch(error){
+    console.error('Unable to read the saved shopping bag.',error);
+    return [];
+  }
 }
+let cartItems=readCart();
+function saveCart(){
+  localStorage.setItem(CART_STORAGE_KEY,JSON.stringify(cartItems));
+}
+function updateCartBadge(animate=false){
+  const count=cartItems.reduce((total,item)=>total+item.quantity,0);
+  badgeEl.textContent=String(count);
+  badgeEl.classList.toggle('show',count>0);
+  if(animate&&count>0){
+    badgeEl.classList.remove('bump');
+    void badgeEl.offsetWidth;
+    badgeEl.classList.add('bump');
+  }
+}
+function addCart(entry){
+  const existing=cartItems.find(item=>item.id===entry.id);
+  if(existing) existing.quantity+=entry.quantity;
+  else cartItems.push(entry);
+  saveCart();
+  updateCartBadge(true);
+}
+updateCartBadge();
 function bumpBasket(){
   basketEl.animate([
     {transform:'scale(1)'},{transform:'scale(1.18)',offset:.45},{transform:'scale(1)'}
@@ -1537,9 +1593,18 @@ function setGlow(color){
 buyEl.addEventListener('click',()=>{
   if(pack.filter(v=>v!=null).length<3) return;
   packTouched=true;
+  const selectedFlavors=pack.map(i=>FLAV[i].name);
+  const packId=pack.map(i=>FLAV[i].id).join('-');
   const slots=[...glowEl.querySelectorAll('.slot')];
   const sources=slots.map(s=>s.querySelector('.bar'));
-  flyToCart(sources,()=>{ addCart(1); });
+  flyToCart(sources,()=>addCart({
+    id:`three-pack-${packId}`,
+    name:'Custom 3-Pack',
+    price:PACK_PRICE,
+    quantity:1,
+    type:'pack',
+    flavors:selectedFlavors
+  }));
   setTimeout(()=>{
     pack=[null,null,null];
     renderPack();
