@@ -55,7 +55,7 @@ digital-agency/
 ├── enquiry.html            # Contact details + validated enquiry form
 ├── privacy.html            # Privacy policy
 ├── terms.html              # Terms and conditions
-├── demo-projects/           # Fourteen standalone website demos
+├── demo-projects/           # Fifteen standalone website demos
 │
 ├── assets/
 │   ├── css/
@@ -115,7 +115,7 @@ All tokens live at the top of `style.css` under `:root` — change them there an
 Hero → Who We Are → Mission → Vision → Core Values (6) → Why Choose Us → Services Overview → Technology Expertise → Development Process → CTA.
 
 ### `projects.html` — Portfolio
-- Fourteen standalone website demos, including FreshCart, Foodora, SmileCare Dental Clinic, Estately, Stem & Story, and Stride Plant Protein Bars
+- Fifteen standalone website demos, including FreshCart, Foodora, SmileCare Dental Clinic, Estately, Stem & Story, Stride Plant Protein Bars, and Nocturne Cold Brew
 - Each "View Demo" link opens its corresponding local demo in a new tab
 - The Stride demo includes a responsive flavour shop, a saved shopping bag, and a 3-pack offers page; checkout is demo-only
 

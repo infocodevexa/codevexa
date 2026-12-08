@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11110f">
+  <title>Your Cart | Nocturne</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-logo" href="index.html">Nocturne</a>
+    <nav class="site-links" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="products.html">Shop</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <div class="site-actions"><input class="site-search" type="search" placeholder="Search the shop" aria-label="Search products"><a class="site-cart cart" href="cart.html" aria-current="page">Cart</a></div>
+  </header>
+  <main class="page-main">
+    <section class="cart-wrap">
+      <span class="page-eyebrow">A good choice</span>
+      <h1>Your cart</h1>
+      <div class="cart-layout">
+        <div class="cart-items" data-cart-items aria-live="polite"></div>
+        <aside class="cart-summary" data-cart-summary>
+          <h2>Order summary</h2>
+          <div class="summary-line"><span>Subtotal</span><span data-subtotal>$0.00</span></div>
+          <div class="summary-line"><span>Shipping</span><span>Calculated at checkout</span></div>
+          <div class="summary-line summary-total"><span>Total</span><span data-total>$0.00</span></div>
+          <a class="page-button" href="#" data-checkout>Continue to checkout</a>
+          <p data-checkout-feedback role="status" aria-live="polite"></p>
+        </aside>
+      </div>
+    </section>
+    <section class="cart-recommendations">
+      <div class="products-intro"><h2>Something to sip next</h2><p>Explore the slow-steeped favourites and find another flavour for your fridge.</p></div>
+      <div class="product-grid" data-recommendation-grid aria-live="polite"></div>
+    </section>
+    <section class="cart-photo-story">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Coffee served beside a book and a quiet moment" loading="lazy" width="1000" height="700">
+      <div><span class="page-eyebrow">Take the long way around</span><h2>Cold brew, no rush.</h2><p>Make a little room for a coffee break that’s all your own.</p><a href="products.html">Browse all brews →</a></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand-block"><a class="footer-brand" href="index.html">Nocturne</a><p>Cold brew for the hours that belong to you. Made slowly, enjoyed whenever.</p></div>
+      <div class="footer-column"><h3>Explore</h3><a href="products.html">Shop all</a><a href="about.html">Our story</a><a href="about.html#journal">Journal</a></div>
+      <div class="footer-column"><h3>Here to help</h3><a href="contact.html">Contact us</a><a href="cart.html">Your cart</a></div>
+    </div>
+    <div class="footer-bottom">© 2026 Nocturne Coffee. Take it slow.</div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
