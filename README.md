@@ -121,13 +121,13 @@ Hero → Who We Are → Mission → Vision → Core Values (6) → Why Choose Us
 
 ### `enquiry.html` — Enquiry
 - Two-column layout: contact panel (phone, email, WhatsApp, location, hours, socials) + form
-- 9 fields with required/email/mobile/min-length validation
+- Seven fields with required/email/mobile/min-length validation; package, budget, and consent inputs are not collected
 - Success, error, and "not connected" status messages
 - WhatsApp fallback with the form contents prefilled
-- Package/service auto-selected from the URL query string
+- Service can be preselected from the URL query string
 
 ### `privacy.html` and `terms.html`
-- Plain-language policy pages linked from the site footers and enquiry consent
+- Plain-language policy pages linked from the site footers
 
 ---
 
@@ -145,7 +145,7 @@ A visible note explains that final pricing depends on scope and features. Hostin
 
 A separate dark panel offers a **custom quotation** for Android apps, iOS apps, and digital marketing, making clear that mobile and marketing work is **not** included in the three website packages.
 
-**Pricing buttons** link to the matching package in `enquiry.html`, where the selected option is pre-filled.
+**Pricing buttons** link to the enquiry form so visitors can describe their requirements without selecting a fixed package.
 
 ---
 
@@ -164,7 +164,7 @@ A separate dark panel offers a **custom quotation** for Android apps, iOS apps, 
 | 9 | Image fallback | Inline SVG gradient placeholder on any `img` error |
 | 10 | Project showcase | Static project cards link directly to their demos |
 | 11 | Enquiry form | Live + submit validation, payload builder, API integration point |
-| 12 | Pricing links | Appends `?package=` to enquiry URLs |
+| 12 | Pricing links | Open the enquiry form |
 | 13 | Footer year | Auto-updates |
 | 14 | Tooltips | Bootstrap tooltips for any `data-bs-toggle="tooltip"` |
 
@@ -183,47 +183,11 @@ All imagery is loaded from **Unsplash** with explicit `width`/`height`, `alt` te
 
 ---
 
-## 8. Enquiry form — email delivery
+## 8. Enquiry form — Google Forms and Sheets
 
-The enquiry form uses FormSubmit's AJAX endpoint to deliver submissions to `info.codevexa@gmail.com`; no custom backend is required. The endpoint is configured in `assets/ts/main.ts`, and `assets/js/main.js` is the compiled file used by the site.
+The enquiry form posts directly to the published Google Form `Website Response`. Its response destination is the linked Google Sheets workbook. The form entry IDs are mapped in `assets/ts/main.ts`; compile it to `assets/js/main.js` after changing the fields. Google Forms submissions use a cross-origin `no-cors` request, so the browser cannot inspect Google's response body. The site shows a short success toast after the request completes; confirm actual rows in the linked response sheet when validating a deployment.
 
-On the first submission, FormSubmit may send a verification email to the recipient address. Confirm it to activate delivery. The form sends the submitted name, email, phone, company, service, package, budget, and project description by JSON POST. FormSubmit processes these details as a third-party service; see the Privacy Policy for the site's data-handling notice.
-
-```json
-{
-  "name": "Aarav Sharma",
-  "email": "aarav@company.com",
-  "mobile": "+91 98765 43210",
-  "company": "Sharma Retail",
-  "service": "Website Development",
-  "package": "Professional",
-  "budget": "₹5,000 – ₹10,000",
-  "message": "We need a 5-page site with a product catalogue…",
-  "submittedAt": "2026-12-04T10:15:00.000Z"
-}
-```
-
-If the endpoint is intentionally cleared, submitting a valid form shows an explicit notice instead of pretending the enquiry was sent.
-
-### Google Sheets destination
-
-The Apps Script receiver source is in `_apps_script/Code.gs`. To connect the supplied spreadsheet:
-
-1. Open the spreadsheet and choose **Extensions → Apps Script**.
-2. Replace the editor contents with `_apps_script/Code.gs` and save.
-3. Choose **Deploy → New deployment → Web app**. Set **Execute as** to your account and **Who has access** to **Anyone**, then deploy and authorize.
-4. Copy the deployed Web App URL ending in `/exec` and provide it so the site can be connected to the sheet.
-
-The script creates an `Enquiries` tab and adds a header row on the first submission. Until its Web App URL is configured in the site’s receiving endpoint, form submissions continue to use email delivery only.
-
-### Backend options
-
-- **Cloudflare Workers** — a small Worker with a `fetch` handler that forwards to email or D1.
-- **FormSubmit** — the current email delivery service; no server needed.
-- **Formspree / Getform / Basin** — alternative hosted form services.
-- **Your own API** — any endpoint accepting `POST` with `Content-Type: application/json`.
-
-Remember to add CORS headers if the endpoint is on a different origin.
+The submitted fields are name, email, mobile, company, service, preferred timeline, and project description. Google Forms records its own submission timestamp. See the Privacy Policy for the site's data-handling notice.
 
 ---
 

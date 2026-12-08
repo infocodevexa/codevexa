@@ -9,6 +9,7 @@ const HEADERS = [
   "Service",
   "Package",
   "Budget",
+  "Timeline",
   "Project Description",
   "Consent",
   "Submission ID",
@@ -41,8 +42,8 @@ function doPost(event) {
   const service = cleanText(data.service, 100);
   const packageName = cleanText(data.package, 100);
   const budget = cleanText(data.budget, 100);
+  const timeline = cleanText(data.timeline, 100);
   const message = cleanText(data.message, 5000);
-  const consent = data.consent === true || data.consent === "yes";
   const submissionId = cleanText(data.submissionId, 120) || Utilities.getUuid();
 
   if (
@@ -50,9 +51,7 @@ function doPost(event) {
     !/^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/.test(email) ||
     !/^\d{10,15}$/.test(mobile.replace(/\D/g, "")) ||
     !service ||
-    !packageName ||
-    message.length < 15 ||
-    !consent
+    message.length < 15
   ) {
     return jsonResponse({ success: false, message: "Please provide all required enquiry details." });
   }
@@ -81,8 +80,9 @@ function doPost(event) {
       safeCell(service),
       safeCell(packageName),
       safeCell(budget),
+      safeCell(timeline),
       safeCell(message),
-      "Yes",
+      "",
       safeCell(submissionId),
     ]);
 

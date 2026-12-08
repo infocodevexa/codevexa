@@ -2919,6 +2919,40 @@ textarea.form-control { min-height: 130px; resize: vertical; }
 
 .form-alert i { font-size: 1.1rem; flex-shrink: 0; margin-top: 1px; }
 
+.form-toast {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  z-index: 1200;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: min(420px, calc(100vw - 32px));
+  padding: 16px 18px;
+  border: 1px solid #a8ece1;
+  border-left: 4px solid #138a72;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 16px 44px rgba(18, 30, 55, .18);
+  color: var(--text);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: opacity .25s ease, transform .25s ease, visibility .25s;
+}
+
+.form-toast.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.form-toast > i { flex: 0 0 auto; margin-top: 2px; color: #138a72; font-size: 1.25rem; }
+.form-toast strong,
+.form-toast span { display: block; }
+.form-toast strong { margin-bottom: 3px; font-size: .95rem; }
+.form-toast span { color: var(--muted); font-size: .86rem; line-height: 1.45; }
+
 .form-alert--success {
   background: var(--accent-soft);
   border: 1px solid #a8ece1;
@@ -3371,6 +3405,7 @@ textarea.form-control { min-height: 130px; resize: vertical; }
 
   .form-panel { padding: 22px 18px; }
   .contact-panel { padding: 24px 20px; }
+  .form-toast { top: 12px; right: 12px; width: calc(100vw - 24px); }
 
   .testimonial-card { padding: 22px; }
   .testimonial-card__quote { font-size: 2rem; top: 14px; right: 16px; }

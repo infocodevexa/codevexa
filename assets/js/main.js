@@ -364,38 +364,20 @@ function initProjectModal() {
 /* --------------------------------------------------------------------------
    12. Enquiry form
    -------------------------------------------------------------------------- */
-/**
- * ---------------------------------------------------------------------------
- * API INTEGRATION POINT
- * ---------------------------------------------------------------------------
- * FormSubmit handles email delivery; no custom backend is required.
- *
- * The recipient must confirm FormSubmit's verification email after the first
- * submission before enquiries can be delivered to the inbox.
- *
- * FormSubmit accepts JSON at its AJAX endpoint.
- */
-const ENQUIRY_ENDPOINT = "https://formsubmit.co/ajax/info.codevexa@gmail.com";
+const GOOGLE_FORM_ENDPOINT = "https://docs.google.com/forms/d/e/1FAIpQLSfqzsaL8RPkt79lCZTSQ0-566kEdz3h9OhMUiWujWOgxK6c9A/formResponse";
 function initEnquiryForm() {
     const form = qs("#enquiryForm");
     if (!form)
         return;
     const successBox = qs("#formSuccess");
     const errorBox = qs("#formError");
-    const infoBox = qs("#formInfo");
     const submitBtn = qs("#enquirySubmit");
     const mobileInput = qs("#mobile");
     const emailInput = qs("#email");
-    /* ---- Pre-select package / service from URL query ---- */
+    let successTimer = 0;
+    /* ---- Pre-select service from URL query ---- */
     const params = new URLSearchParams(window.location.search);
-    const pkg = params.get("package");
     const service = params.get("service");
-    const packageSelect = qs("#package");
-    if (pkg && packageSelect) {
-        const match = Array.from(packageSelect.options).find((opt) => opt.value.toLowerCase() === pkg.toLowerCase());
-        if (match)
-            packageSelect.value = match.value;
-    }
     const serviceSelect = qs("#service");
     if (service && serviceSelect) {
         const match = Array.from(serviceSelect.options).find((opt) => opt.value.toLowerCase() === service.toLowerCase());
@@ -411,7 +393,7 @@ function initEnquiryForm() {
     const hideAll = () => {
         show(successBox, false);
         show(errorBox, false);
-        show(infoBox, false);
+        window.clearTimeout(successTimer);
     };
     const emailValid = (value) => /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/.test(value.trim());
     const mobileValid = (value) => {
@@ -443,46 +425,16 @@ function initEnquiryForm() {
                 validateField(field);
         });
     });
-    const consentBox = qs("#consent");
-    if (consentBox) {
-        consentBox.addEventListener("change", () => {
-            const consentError = qs("#consentError");
-            if (consentBox.checked) {
-                consentBox.classList.remove("is-invalid");
-                if (consentError) {
-                    consentError.hidden = true;
-                    consentError.classList.remove("d-block");
-                }
-            }
-        });
-    }
     /* ---- Submit ---- */
     form.addEventListener("submit", async (event) => {
-        var _a, _b, _c, _d, _e, _f;
+        var _a, _b, _c, _d, _e;
         event.preventDefault();
         hideAll();
-        const consent = qs("#consent");
         let allValid = true;
         fields.forEach((field) => {
             if (!validateField(field))
                 allValid = false;
         });
-        const consentError = qs("#consentError");
-        if (consent && !consent.checked) {
-            allValid = false;
-            consent.classList.add("is-invalid");
-            if (consentError) {
-                consentError.hidden = false;
-                consentError.classList.add("d-block");
-            }
-        }
-        else if (consent) {
-            consent.classList.remove("is-invalid");
-            if (consentError) {
-                consentError.hidden = true;
-                consentError.classList.remove("d-block");
-            }
-        }
         form.classList.add("was-validated");
         if (!allValid) {
             show(errorBox, true);
@@ -493,47 +445,31 @@ function initEnquiryForm() {
             }
             return;
         }
-        const payload = {
-            _subject: "New CODEVEXA website enquiry",
-            _template: "table",
-            _replyto: ((emailInput === null || emailInput === void 0 ? void 0 : emailInput.value) || "").trim(),
-            name: (((_a = qs("#name")) === null || _a === void 0 ? void 0 : _a.value) || "").trim(),
-            email: ((emailInput === null || emailInput === void 0 ? void 0 : emailInput.value) || "").trim(),
-            mobile: ((mobileInput === null || mobileInput === void 0 ? void 0 : mobileInput.value) || "").trim(),
-            company: (((_b = qs("#company")) === null || _b === void 0 ? void 0 : _b.value) || "").trim(),
-            service: ((_c = qs("#service")) === null || _c === void 0 ? void 0 : _c.value) || "",
-            package: ((_d = qs("#package")) === null || _d === void 0 ? void 0 : _d.value) || "",
-            budget: ((_e = qs("#budget")) === null || _e === void 0 ? void 0 : _e.value) || "",
-            message: (((_f = qs("#message")) === null || _f === void 0 ? void 0 : _f.value) || "").trim(),
-            submittedAt: new Date().toISOString(),
-        };
-        /* ---- No email service configured: be explicit, never fake success ---- */
-        if (!ENQUIRY_ENDPOINT) {
-            show(infoBox, true);
-            infoBox === null || infoBox === void 0 ? void 0 : infoBox.scrollIntoView({ behavior: prefersReducedMotion() ? "auto" : "smooth", block: "center" });
-            return;
-        }
-        /* ---- Backend configured: POST the payload ---- */
+        const formData = new URLSearchParams({
+            "entry.1325116948": (((_a = qs("#name")) === null || _a === void 0 ? void 0 : _a.value) || "").trim(),
+            "entry.733575070": ((emailInput === null || emailInput === void 0 ? void 0 : emailInput.value) || "").trim(),
+            "entry.1669118232": ((mobileInput === null || mobileInput === void 0 ? void 0 : mobileInput.value) || "").trim(),
+            "entry.318084750": (((_b = qs("#company")) === null || _b === void 0 ? void 0 : _b.value) || "").trim(),
+            "entry.397962299": ((_c = qs("#service")) === null || _c === void 0 ? void 0 : _c.value) || "",
+            "entry.1193314893": ((_d = qs("#timeline")) === null || _d === void 0 ? void 0 : _d.value) || "",
+            "entry.2008951154": (((_e = qs("#message")) === null || _e === void 0 ? void 0 : _e.value) || "").trim(),
+        });
         if (submitBtn) {
             submitBtn.disabled = true;
             submitBtn.dataset.label = submitBtn.innerHTML;
             submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm" aria-hidden="true"></span> Sending…';
         }
         try {
-            const response = await fetch(ENQUIRY_ENDPOINT, {
+            await fetch(GOOGLE_FORM_ENDPOINT, {
                 method: "POST",
-                headers: { "Content-Type": "application/json", Accept: "application/json" },
-                body: JSON.stringify(payload),
+                mode: "no-cors",
+                body: formData,
             });
-            const result = await response.json();
-            if (!response.ok || (result.success !== true && result.success !== "true")) {
-                throw new Error(result.message || `Request failed with status ${response.status}`);
-            }
             form.reset();
             form.classList.remove("was-validated");
             qsa(".is-valid, .is-invalid", form).forEach((el) => el.classList.remove("is-valid", "is-invalid"));
             show(successBox, true);
-            successBox === null || successBox === void 0 ? void 0 : successBox.scrollIntoView({ behavior: prefersReducedMotion() ? "auto" : "smooth", block: "center" });
+            successTimer = window.setTimeout(() => show(successBox, false), 6000);
         }
         catch (error) {
             show(errorBox, true);
@@ -545,20 +481,6 @@ function initEnquiryForm() {
                 submitBtn.innerHTML = submitBtn.dataset.label || "Submit Enquiry";
             }
         }
-    });
-}
-/* --------------------------------------------------------------------------
-   13. Pricing buttons -> enquiry page with package preselected
-   -------------------------------------------------------------------------- */
-function initPricingLinks() {
-    qsa("[data-package-link]").forEach((link) => {
-        const pkg = link.dataset.packageLink;
-        if (!pkg)
-            return;
-        const base = link.getAttribute("href") || "enquiry.html";
-        const url = new URL(base, window.location.href);
-        url.searchParams.set("package", pkg);
-        link.href = url.pathname + url.search + url.hash;
     });
 }
 /* --------------------------------------------------------------------------
@@ -593,7 +515,6 @@ function boot() {
     initProjectFilters();
     initProjectModal();
     initEnquiryForm();
-    initPricingLinks();
     initYear();
     initTooltips();
 }
