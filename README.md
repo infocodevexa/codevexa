@@ -8,7 +8,7 @@ Built with **HTML5, CSS3, Bootstrap 5, and TypeScript** — no React, Vue, Angul
 
 ## 1. Quick start
 
-No frontend build step is required; the compiled JavaScript is included. GitHub Pages uses Jekyll to render the clean routes and the repository `baseurl`.
+No frontend build step is required; the compiled JavaScript is included. Jekyll renders the clean routes.
 
 For a local preview from the project root, run:
 
@@ -16,11 +16,11 @@ For a local preview from the project root, run:
 bundle exec jekyll serve --baseurl=
 ```
 
-`_config.yml` sets `/codevexa` for GitHub Pages, while local and Cloudflare deployments serve from the domain root. The empty base URL is therefore required for local asset links to resolve. If `bundle` is not recognized after installing Ruby, restart the terminal (or add `C:\Ruby34-x64\bin` to its `PATH`) and run the command again. Opening the source HTML files directly does not render their Jekyll front matter.
+`_config.yml` uses an empty base URL because the Cloudflare Worker serves from the domain root. If `bundle` is not recognized after installing Ruby, restart the terminal (or add `C:\Ruby34-x64\bin` to its `PATH`) and run the command again. Opening the source HTML files directly does not render their Jekyll front matter.
 
 ### GitHub Pages and clean URLs
 
-The site uses Jekyll permalinks so pages are published without `.html`, for example `/codevexa/about/` and `/codevexa/projects/`. In the repository, open **Settings → Pages** and publish from the `main` branch and `/` folder. The repository prefix and Pages hostname are set in `_config.yml`; update them if you use a custom domain.
+The site uses Jekyll permalinks so pages are published without `.html`, for example `/about/` and `/projects/`. For a GitHub Pages project site, build with `--baseurl /codevexa` and set `url` to the Pages hostname (or your custom domain) so links and canonical URLs match that deployment.
 
 For Cloudflare **Workers Builds**, keep the build command unset and use `npx wrangler deploy` as the deploy command. `wrangler.jsonc` defines the Jekyll build that Wrangler runs before deployment and uploads the generated `_site` directory. Do not prefix the Jekyll command with `npx`; `bundle` is a Ruby command, not an npm executable. The empty base URL serves the site from the Worker domain root rather than the GitHub Pages `/codevexa` path. The `Gemfile` declares Jekyll for the build environment.
 
@@ -121,7 +121,7 @@ Hero → Who We Are → Mission → Vision → Core Values (6) → Why Choose Us
 
 ### `enquiry.html` — Enquiry
 - Two-column layout: contact panel (phone, email, WhatsApp, location, hours, socials) + form
-- Seven fields with required/email/mobile/min-length validation; package, budget, and consent inputs are not collected
+- Seven enquiry fields with required/email/mobile/min-length validation, plus a required client-side Privacy Policy confirmation; its checkbox state is not sent to Google Forms. No marketing opt-in is requested
 - Success, error, and "not connected" status messages
 - WhatsApp fallback with the form contents prefilled
 - Service can be preselected from the URL query string
@@ -226,8 +226,10 @@ Tested at **320, 375, 425, 768, 1024, 1440, and 1920 px**.
 - Unique `<title>` and `<meta name="description">` per page
 - Open Graph + Twitter Card metadata
 - Canonical URLs
-- `ProfessionalService` JSON-LD with Coimbatore service area and offerings
+- `WebSite` and `ProfessionalService` JSON-LD with consistent CODEVEXA naming, Coimbatore service area, and offerings
+- Page-specific copy targets website development, web design, e-commerce, mobile apps, SEO, and digital marketing without keyword lists
 - Homepage Open Graph/Twitter previews and business structured data use the CODEVEXA storefront image
+- Demo project pages use `noindex,follow` because they represent sample businesses, not live CODEVEXA service pages
 - `robots.txt` and `sitemap.xml` point to the deployed Cloudflare Workers host
 - Lazy-loaded images, `width`/`height` on every image to prevent layout shift
 - CSS and JS loaded once and cached; Bootstrap via CDN
@@ -242,6 +244,8 @@ Tested at **320, 375, 425, 768, 1024, 1440, and 1920 px**.
 
 Search Console can report crawling and indexing status, but Google decides whether and when to index pages and how they rank. Metadata alone cannot guarantee a search result or ranking.
 
+For local/off-page SEO, keep the business name, address, phone, and website consistent on the Google Business Profile and reputable local directories. Add real project case studies with client permission, ask customers for honest reviews without incentives, and seek relevant local partnerships and links. Keep service pages useful and specific; Google ignores the `meta keywords` tag, and keyword stuffing can harm readability and trust.
+
 ---
 
 ## 12. Browser support
@@ -252,7 +256,7 @@ Chrome, Edge, Firefox, and Safari — current and previous two major versions. U
 
 ## 13. Content disclaimer
 
-- The **testimonials are sample content**, clearly labelled as such in the UI. Replace them with real, permissioned client quotes before launch.
+- The homepage testimonial carousel uses Google review excerpts supplied for the business.
 - The **projects are demo entries** used to illustrate capabilities. Swap in real case studies and screenshots when available.
 - Company name, contact details, and statistics are placeholders for a template build.
 

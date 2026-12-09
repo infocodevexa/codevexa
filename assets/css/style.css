@@ -1788,22 +1788,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* ==========================================================================
    15. TESTIMONIALS
    ========================================================================== */
-.testimonial-note {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin: 0 auto 30px;
-  padding: 8px 16px;
-  border-radius: var(--radius-pill);
-  background: #fff8e6;
-  border: 1px solid #ffe6a8;
-  color: #8a6100;
-  font-size: 0.78rem;
-  font-weight: 700;
-}
-
-.testimonial-note i { font-size: 0.95rem; }
-
 #testimonialCarousel { padding-bottom: 8px; }
 
 .testimonial-card {
@@ -1825,13 +1809,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   color: var(--primary-soft);
 }
 
-.testimonial-card__stars {
-  color: #ffb020;
-  font-size: 0.9rem;
-  letter-spacing: 2px;
-  margin-bottom: 16px;
-}
-
 .testimonial-card__text {
   font-size: clamp(0.95rem, 1.3vw, 1.0625rem);
   line-height: 1.8;
@@ -1846,14 +1823,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   gap: 14px;
   padding-top: 20px;
   border-top: 1px solid var(--border);
-}
-
-.testimonial-card__person img {
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 2px solid var(--primary-soft);
 }
 
 .testimonial-card__person strong {
@@ -2991,6 +2960,14 @@ textarea.form-control { min-height: 130px; resize: vertical; }
 .form-consent .form-check-input:checked {
   background-color: var(--primary);
   border-color: var(--primary);
+}
+
+.form-consent.is-invalid .form-check-input {
+  border-color: #e5484d;
+}
+
+.form-consent.is-invalid + .invalid-feedback {
+  display: block;
 }
 
 .form-check-input:focus {

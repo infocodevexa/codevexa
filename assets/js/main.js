@@ -401,10 +401,13 @@ function initEnquiryForm() {
         return /^\d{10,15}$/.test(digits);
     };
     const validateField = (input) => {
+        var _a;
         const value = input.value.trim();
+        const isCheckbox = input instanceof HTMLInputElement && input.type === "checkbox";
         let ok = true;
-        if (input.hasAttribute("required") && !value)
-            ok = false;
+        if (input.hasAttribute("required")) {
+            ok = isCheckbox ? input.checked : value.length > 0;
+        }
         if (ok && input.id === "email" && value)
             ok = emailValid(value);
         if (ok && input.id === "mobile" && value)
@@ -414,7 +417,10 @@ function initEnquiryForm() {
         if (ok && input.id === "name" && value.length < 2)
             ok = false;
         input.classList.toggle("is-invalid", !ok);
-        input.classList.toggle("is-valid", ok && value.length > 0);
+        input.classList.toggle("is-valid", !isCheckbox && ok && value.length > 0);
+        if (isCheckbox) {
+            (_a = input.closest(".form-consent")) === null || _a === void 0 ? void 0 : _a.classList.toggle("is-invalid", !ok);
+        }
         return ok;
     };
     const fields = qsa("input, select, textarea", form).filter((el) => el.type !== "checkbox" || el.hasAttribute("required"));
@@ -424,6 +430,9 @@ function initEnquiryForm() {
             if (field.classList.contains("is-invalid"))
                 validateField(field);
         });
+        if (field instanceof HTMLInputElement && field.type === "checkbox") {
+            field.addEventListener("change", () => validateField(field));
+        }
     });
     /* ---- Submit ---- */
     form.addEventListener("submit", async (event) => {

@@ -500,9 +500,12 @@ function initEnquiryForm(): void {
 
   const validateField = (input: HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement): boolean => {
     const value = input.value.trim();
+    const isCheckbox = input instanceof HTMLInputElement && input.type === "checkbox";
     let ok = true;
 
-    if (input.hasAttribute("required") && !value) ok = false;
+    if (input.hasAttribute("required")) {
+      ok = isCheckbox ? input.checked : value.length > 0;
+    }
 
     if (ok && input.id === "email" && value) ok = emailValid(value);
     if (ok && input.id === "mobile" && value) ok = mobileValid(value);
@@ -510,7 +513,10 @@ function initEnquiryForm(): void {
     if (ok && input.id === "name" && value.length < 2) ok = false;
 
     input.classList.toggle("is-invalid", !ok);
-    input.classList.toggle("is-valid", ok && value.length > 0);
+    input.classList.toggle("is-valid", !isCheckbox && ok && value.length > 0);
+    if (isCheckbox) {
+      input.closest(".form-consent")?.classList.toggle("is-invalid", !ok);
+    }
     return ok;
   };
 
@@ -524,6 +530,9 @@ function initEnquiryForm(): void {
     field.addEventListener("input", () => {
       if (field.classList.contains("is-invalid")) validateField(field);
     });
+    if (field instanceof HTMLInputElement && field.type === "checkbox") {
+      field.addEventListener("change", () => validateField(field));
+    }
   });
 
   /* ---- Submit ---- */

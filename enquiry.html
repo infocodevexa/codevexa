@@ -7,18 +7,24 @@ permalink: /enquiry/
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <base href="{{ site.baseurl }}/" />
-  <title>Enquiry — Let's Discuss Your Project | CODEVEXA Technologies – Digital Solutions</title>
-  <meta name="description" content="Tell us about your project. Get a free quotation for website development, Android and iOS app development, or digital marketing from CODEVEXA Technologies." />
+  <title>Contact CODEVEXA | Web Developers in Coimbatore</title>
+  <meta name="description" content="Contact CODEVEXA in Coimbatore for website design, e-commerce, mobile apps, SEO, or digital marketing. Tell us about your project and request a quote." />
   <meta name="theme-color" content="#635BFF" />
   <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}/enquiry/" />
 
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
   <meta property="og:site_name" content="CODEVEXA Technologies" />
-  <meta property="og:title" content="Let's Discuss Your Next Big Idea — CODEVEXA Technologies" />
-  <meta property="og:description" content="Tell us about your project. Our team will help you find the right digital solution for your business." />
+  <meta property="og:title" content="Contact CODEVEXA | Web Developers in Coimbatore" />
+  <meta property="og:description" content="Talk to CODEVEXA in Coimbatore about website design, e-commerce, mobile apps, SEO, and digital marketing." />
   <meta property="og:image" content="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:image:alt" content="Business team discussing a project" />
   <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}/enquiry/" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Contact CODEVEXA | Web Developers in Coimbatore" />
+  <meta name="twitter:description" content="Talk to CODEVEXA in Coimbatore about website design, e-commerce, mobile apps, SEO, and digital marketing." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1200&q=80" />
+  <meta name="twitter:image:alt" content="Business team discussing a project" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -125,7 +131,8 @@ permalink: /enquiry/
       </nav>
       <h1 class="hero-anim hero-anim--1">Let's Discuss Your <span class="gradient-text">Next Big Idea</span></h1>
       <p class="page-hero__desc hero-anim hero-anim--2">
-        Tell us about your project. Our team will help you find the right digital solution for your business.
+        Contact our Coimbatore team about website design, e-commerce development, mobile apps, SEO, or digital marketing.
+        Tell us what your business needs and request a project quote.
       </p>
       <div class="d-flex flex-wrap gap-3 justify-content-center hero-anim hero-anim--3">
         <a class="btn btn-primary-cf btn-lg-cf" href="{{ site.baseurl }}{{ page.url }}#enquiryForm">
@@ -263,6 +270,14 @@ permalink: /enquiry/
                 <label class="form-label" for="message">Project Description <span class="req">*</span></label>
                 <textarea class="form-control" id="message" name="message" rows="5" placeholder="Tell us about your business, what you need built, any features you have in mind, and any reference sites you like…" required minlength="15"></textarea>
                 <div class="invalid-feedback">Please describe your project in at least 15 characters.</div>
+              </div>
+
+              <div class="col-12">
+                <div class="form-consent">
+                  <input class="form-check-input" type="checkbox" id="privacyConsent" name="privacyConsent" value="agreed" required aria-describedby="privacyConsentFeedback" />
+                  <label for="privacyConsent">I have read the <a href="{{ site.baseurl }}/privacy/">Privacy Policy</a> and agree to CODEVEXA using my details to respond to this enquiry. <span class="req">*</span></label>
+                </div>
+                <div class="invalid-feedback" id="privacyConsentFeedback">Please confirm the Privacy Policy before submitting.</div>
               </div>
 
               <div class="col-12">
