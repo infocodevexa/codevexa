@@ -121,7 +121,7 @@ Hero → Who We Are → Mission → Vision → Core Values (6) → Why Choose Us
 
 ### `enquiry.html` — Enquiry
 - Two-column layout: contact panel (phone, email, WhatsApp, location, hours, socials) + form
-- Seven enquiry fields with required/email/mobile/min-length validation, plus a required client-side Privacy Policy confirmation; its checkbox state is not sent to Google Forms. No marketing opt-in is requested
+- Seven enquiry fields with required/email/mobile/min-length validation. A Privacy Policy link is provided below the form; no consent checkbox or marketing opt-in is requested
 - Success, error, and "not connected" status messages
 - WhatsApp fallback with the form contents prefilled
 - Service can be preselected from the URL query string

@@ -2942,39 +2942,6 @@ textarea.form-control { min-height: 130px; resize: vertical; }
 
 .form-alert strong { display: block; margin-bottom: 2px; }
 
-.form-consent {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  font-size: 0.8rem;
-  color: var(--muted);
-  line-height: 1.6;
-}
-
-.form-consent .form-check-input {
-  margin-top: 3px;
-  flex-shrink: 0;
-  border-color: var(--border-strong);
-}
-
-.form-consent .form-check-input:checked {
-  background-color: var(--primary);
-  border-color: var(--primary);
-}
-
-.form-consent.is-invalid .form-check-input {
-  border-color: #e5484d;
-}
-
-.form-consent.is-invalid + .invalid-feedback {
-  display: block;
-}
-
-.form-check-input:focus {
-  border-color: var(--primary);
-  box-shadow: 0 0 0 4px rgba(99, 91, 255, 0.12);
-}
-
 /* Instagram contact block */
 .instagram-card {
   margin-top: 22px;

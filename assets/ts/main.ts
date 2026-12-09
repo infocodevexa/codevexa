@@ -514,9 +514,6 @@ function initEnquiryForm(): void {
 
     input.classList.toggle("is-invalid", !ok);
     input.classList.toggle("is-valid", !isCheckbox && ok && value.length > 0);
-    if (isCheckbox) {
-      input.closest(".form-consent")?.classList.toggle("is-invalid", !ok);
-    }
     return ok;
   };
 

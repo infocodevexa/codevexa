@@ -401,7 +401,6 @@ function initEnquiryForm() {
         return /^\d{10,15}$/.test(digits);
     };
     const validateField = (input) => {
-        var _a;
         const value = input.value.trim();
         const isCheckbox = input instanceof HTMLInputElement && input.type === "checkbox";
         let ok = true;
@@ -418,9 +417,6 @@ function initEnquiryForm() {
             ok = false;
         input.classList.toggle("is-invalid", !ok);
         input.classList.toggle("is-valid", !isCheckbox && ok && value.length > 0);
-        if (isCheckbox) {
-            (_a = input.closest(".form-consent")) === null || _a === void 0 ? void 0 : _a.classList.toggle("is-invalid", !ok);
-        }
         return ok;
     };
     const fields = qsa("input, select, textarea", form).filter((el) => el.type !== "checkbox" || el.hasAttribute("required"));
